@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kemenkeu",
+    "nama": "Kementerian Keuangan (Kemenkeu)",
+    "kategori": "Ekonomi & Keuangan",
+    "web": "https://www.kemenkeu.go.id/informasi-publik/publikasi/siaran-pers",
+    "feed": "https://www.kemenkeu.go.id/rss"
+  },
+  {
+    "id": "bi",
+    "nama": "Bank Indonesia (BI)",
+    "kategori": "Ekonomi & Keuangan",
+    "web": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Default.aspx",
+    "feed": "https://www.bi.go.id/id/rss/news-release.xml"
+  },
+  {
+    "id": "esdm",
+    "nama": "Kementerian ESDM",
+    "kategori": "Energi & SDA",
+    "web": "https://www.esdm.go.id/id/media-center/arsip-berita",
+    "feed": "https://www.esdm.go.id/id/rss"
+  },
+  {
+    "id": "kemlu",
+    "nama": "Kementerian Luar Negeri (Kemlu)",
+    "kategori": "Politik & Luar Negeri",
+    "web": "https://kemlu.go.id/portal/id/list/siaran_pers",
+    "feed": "https://kemlu.go.id/portal/id/rss/siaran_pers"
+  },
+  {
+    "id": "komdigi",
+    "nama": "Kementerian Komdigi",
+    "kategori": "Teknologi & Informasi",
+    "web": "https://www.komdigi.go.id/berita/siaran-pers",
+    "feed": "https://www.komdigi.go.id/feed"
+  },
+  {
+    "id": "ekon",
+    "nama": "Kemenko Perekonomian",
+    "kategori": "Ekonomi & Keuangan",
+    "web": "https://www.ekon.go.id/publikasi",
+    "feed": "https://www.ekon.go.id/rss"
+  }
+]
