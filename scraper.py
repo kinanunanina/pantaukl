@@ -46,10 +46,10 @@ def ambil_konten(url):
             'Accept': 'application/rss+xml, application/xml, text/xml, text/html, */*'
         }
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
+    with urllib.request.urlopen(req, timeout=12) as resp:
         return resp.read()
 
-def ekstrak_rss(xml_bytes, max_item=25):
+def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
     hasil = []
     if not xml_bytes:
         return hasil
@@ -77,79 +77,55 @@ def ekstrak_rss(xml_bytes, max_item=25):
                 tgl_raw = child.text or ""
             elif tag in ('description', 'summary', 'content'):
                 if not ringkasan:
-                    ringkasan = bersihkan_teks(child.text)[:240]
+                    ringkasan = bersihkan_teks(child.text)[:220]
 
         dt = parse_tanggal(tgl_raw)
-        if dt and dt < BATAS_7_HARI:
+        if wajib_7_hari and dt and dt < BATAS_7_HARI:
             continue
 
         if judul and link:
             hasil.append({
                 "judul": judul,
                 "link": link,
-                "tanggal": dt.strftime("%d %b %Y, %H:%M WIB") if dt else "7 hari terakhir",
+                "tanggal": dt.strftime("%d %b %Y, %H:%M WIB") if dt else "Terbaru",
                 "timestamp": int(dt.timestamp()) if dt else int(SEKARANG.timestamp()),
                 "ringkasan": ringkasan
             })
     return hasil
 
-def ekstrak_html_link(html_bytes, base_url, max_item=15):
-    hasil = []
-    if not html_bytes:
-        return hasil
-    teks_html = html_bytes.decode("utf-8", errors="ignore")
-    domain_dasar = urllib.parse.urlparse(base_url).netloc.lower()
-    for match in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', teks_html, flags=re.IGNORECASE | re.DOTALL):
-        href = html.unescape(match.group(1)).strip()
-        judul = bersihkan_teks(match.group(2))
-        if len(judul) < 25 or len(judul) > 220:
-            continue
-        if href.startswith("#") or href.lower().startswith("javascript:") or href.lower().startswith("mailto:"):
-            continue
-        full_url = urllib.parse.urljoin(base_url, href)
-        parsed = urllib.parse.urlparse(full_url)
-        if parsed.netloc.lower() != domain_dasar:
-            continue
-        path_bawah = parsed.path.lower()
-        if any(k in path_bawah for k in ("/berita/", "/siaran-pers/", "/press-release/", "/news/", "/publikasi/", "/artikel/", "/detail/")):
-            if not any(x["link"] == full_url for x in hasil):
-                hasil.append({
-                    "judul": judul,
-                    "link": full_url,
-                    "tanggal": "7 hari terakhir",
-                    "timestamp": int(SEKARANG.timestamp()),
-                    "ringkasan": ""
-                })
-        if len(hasil) >= max_item:
-            break
-    return hasil
+def ambil_google_news(query, max_item=12):
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=id&gl=ID&ceid=ID:id"
+    try:
+        xml_data = ambil_konten(url)
+        return ekstrak_rss(xml_data, max_item=max_item, wajib_7_hari=False)
+    except Exception as e:
+        print(f"[Info] Google News gagal ({query}): {e}")
+        return []
 
 def ambil_rilis_kl(kl):
     rilis = []
+
+    # 1. Coba RSS resmi jika ada
     if kl.get("feed"):
         try:
             xml_data = ambil_konten(kl["feed"])
-            rilis = ekstrak_rss(xml_data)
+            rilis = ekstrak_rss(xml_data, max_item=15, wajib_7_hari=True)
+            if not rilis:
+                rilis = ekstrak_rss(xml_data, max_item=10, wajib_7_hari=False)
         except Exception as e:
             print(f"[Info] Feed {kl.get('id')} gagal: {e}")
 
-    if not rilis and kl.get("web"):
-        try:
+    # 2. Jalur utama/cadangan via Google News berdasarkan kata kunci resmi & domain
+    if not rilis:
+        kunci = kl.get("query") or kl.get("nama") or ""
+        if kl.get("web"):
             domain = urllib.parse.urlparse(kl["web"]).netloc
-            if domain:
-                query = urllib.parse.quote(f'site:{domain} when:7d')
-                fallback_url = f"https://news.google.com/rss/search?q={query}&hl=id&gl=ID&ceid=ID:id"
-                xml_data = ambil_konten(fallback_url)
-                rilis = ekstrak_rss(xml_data)
-        except Exception as e:
-            print(f"[Info] Cadangan RSS {kl.get('id')} gagal: {e}")
-
-    if not rilis and kl.get("web"):
-        try:
-            html_data = ambil_konten(kl["web"])
-            rilis = ekstrak_html_link(html_data, kl["web"])
-        except Exception as e:
-            print(f"[Info] Cadangan Web {kl.get('id')} gagal: {e}")
+            if domain and not domain.startswith("www."):
+                kunci = f'"{kl.get("nama", "")}" OR site:{domain}'
+            elif domain:
+                kunci = f'"{kl.get("nama", "")}" OR site:{domain}'
+        if kunci:
+            rilis = ambil_google_news(kunci, max_item=12)
 
     rilis.sort(key=lambda x: x["timestamp"], reverse=True)
     return rilis
@@ -175,11 +151,12 @@ def main():
     }
 
     for kl in daftar_kl:
-        print(f"Memeriksa: {kl.get('nama', 'Instansi')}...")
+        nama = kl.get("nama", "Instansi")
+        print(f"Memeriksa: {nama}...")
         daftar_rilis = ambil_rilis_kl(kl)
         output["instansi"].append({
             "id": kl.get("id", ""),
-            "nama": kl.get("nama", ""),
+            "nama": nama,
             "kategori": kl.get("kategori", ""),
             "web": kl.get("web", ""),
             "jumlah_rilis": len(daftar_rilis),
