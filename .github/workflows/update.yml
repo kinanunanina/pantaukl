@@ -1,0 +1,26 @@
+name: Update Rilis KL
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode terbaru
+        uses: actions/checkout@v4
+
+      - name: Jalankan scraper rilis
+        run: python scraper.py
+
+      - name: Simpan hasil ke repositori
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data_rilis.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update rilis otomatis" && git push)
