@@ -10,6 +10,7 @@ import html
 WIB = timezone(timedelta(hours=7))
 SEKARANG = datetime.now(WIB)
 AWAL_HARI_INI = SEKARANG.replace(hour=0, minute=0, second=0, microsecond=0)
+AWAL_KEMARIN = AWAL_HARI_INI - timedelta(days=1)
 BATAS_7_HARI = SEKARANG - timedelta(days=7)
 
 KATA_MENDESAK = {
@@ -206,6 +207,7 @@ def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
             continue
 
         hari_ini = bool(dt and dt >= AWAL_HARI_INI)
+        kemarin = bool(dt and AWAL_KEMARIN <= dt < AWAL_HARI_INI)
         skor, terpenting, tag_isu = nilai_prioritas(judul, ringkasan)
         luar_negeri, skor_ln, tag_ln = deteksi_luar_negeri(judul, ringkasan, nama_kl)
 
@@ -216,6 +218,7 @@ def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
                 "tanggal": dt.strftime("%d %b %Y, %H:%M WIB") if dt else "Terbaru",
                 "timestamp": int(dt.timestamp()) if dt else int(SEKARANG.timestamp()),
                 "hari_ini": hari_ini,
+                "kemarin": kemarin,
                 "terpenting": terpenting,
                 "skor_prioritas": skor,
                 "tag_isu": tag_isu,
@@ -293,6 +296,7 @@ def main():
             "web": kl.get("web", ""),
             "jumlah_rilis": len(daftar_rilis),
             "jumlah_hari_ini": sum(1 for r in daftar_rilis if r.get("hari_ini")),
+            "jumlah_kemarin": sum(1 for r in daftar_rilis if r.get("kemarin")),
             "jumlah_terpenting": sum(1 for r in daftar_rilis if r.get("terpenting")),
             "jumlah_luar_negeri": sum(1 for r in daftar_rilis if r.get("luar_negeri")),
             "rilis": daftar_rilis
