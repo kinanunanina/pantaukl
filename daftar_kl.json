@@ -1,429 +1,374 @@
 [
   {
-    "id": "kemenko-polkam",
-    "nama": "Kemenko Politik dan Keamanan",
-    "kategori": "Politik & Keamanan",
-    "web": "https://polkam.go.id/",
-    "feed": "https://polkam.go.id/feed/"
-  },
-  {
-    "id": "kemenko-kumham-imipas",
-    "nama": "Kemenko Hukum, HAM, Imigrasi, dan Pemasyarakatan",
-    "kategori": "Hukum & HAM",
-    "web": "https://kemenkoyankumham.go.id/",
-    "feed": "https://kemenkoyankumham.go.id/feed/"
-  },
-  {
-    "id": "ekon",
-    "nama": "Kemenko Perekonomian",
-    "kategori": "Ekonomi & Keuangan",
-    "web": "https://www.ekon.go.id/publikasi",
-    "feed": "https://www.ekon.go.id/rss"
-  },
-  {
-    "id": "kemenko-pmk",
-    "nama": "Kemenko Pembangunan Manusia dan Kebudayaan",
-    "kategori": "Sosial & Budaya",
-    "web": "https://www.kemenkopmk.go.id/",
-    "feed": "https://www.kemenkopmk.go.id/feed/"
-  },
-  {
-    "id": "kemenko-infra",
-    "nama": "Kemenko Infrastruktur dan Pembangunan Kewilayahan",
-    "kategori": "Infrastruktur & Wilayah",
-    "web": "https://kemenkoinfra.go.id/",
-    "feed": "https://kemenkoinfra.go.id/feed/"
-  },
-  {
-    "id": "kemenko-pangan",
-    "nama": "Kemenko Pangan",
-    "kategori": "Pangan & Pertanian",
-    "web": "https://kemenkopangan.go.id/",
-    "feed": "https://kemenkopangan.go.id/feed/"
-  },
-  {
-    "id": "kemenko-pemberdayaan",
-    "nama": "Kemenko Pemberdayaan Masyarakat",
-    "kategori": "Sosial & Pemberdayaan",
-    "web": "https://kemenkopm.go.id/",
-    "feed": "https://kemenkopm.go.id/feed/"
-  },
-  {
-    "id": "kemensetneg",
-    "nama": "Kementerian Sekretariat Negara",
-    "kategori": "Pemerintahan",
-    "web": "https://www.setneg.go.id/",
-    "feed": "https://www.setneg.go.id/feed/"
-  },
-  {
-    "id": "kemendagri",
-    "nama": "Kementerian Dalam Negeri",
-    "kategori": "Pemerintahan",
-    "web": "https://www.kemendagri.go.id/",
-    "feed": "https://www.kemendagri.go.id/feed/"
-  },
-  {
-    "id": "kemlu",
-    "nama": "Kementerian Luar Negeri",
-    "kategori": "Politik & Luar Negeri",
-    "web": "https://kemlu.go.id/portal/id/list/siaran_pers",
-    "feed": "https://kemlu.go.id/portal/id/rss/siaran_pers"
-  },
-  {
-    "id": "kemhan",
-    "nama": "Kementerian Pertahanan",
-    "kategori": "Pertahanan & Keamanan",
-    "web": "https://www.kemhan.go.id/",
-    "feed": "https://www.kemhan.go.id/feed/"
-  },
-  {
-    "id": "kemenag",
-    "nama": "Kementerian Agama",
-    "kategori": "Sosial & Keagamaan",
-    "web": "https://kemenag.go.id/",
-    "feed": "https://kemenag.go.id/feed/"
-  },
-  {
-    "id": "kemenkum",
-    "nama": "Kementerian Hukum",
-    "kategori": "Hukum & Perizinan",
-    "web": "https://www.kemenkum.go.id/",
-    "feed": "https://www.kemenkum.go.id/feed/"
-  },
-  {
-    "id": "kemenham",
-    "nama": "Kementerian Hak Asasi Manusia",
-    "kategori": "Hukum & HAM",
-    "web": "https://www.kemenham.go.id/",
-    "feed": "https://www.kemenham.go.id/feed/"
-  },
-  {
-    "id": "kemenimipas",
-    "nama": "Kementerian Imigrasi dan Pemasyarakatan",
-    "kategori": "Hukum & Keimigrasian",
-    "web": "https://www.kemenimipas.go.id/",
-    "feed": "https://www.kemenimipas.go.id/feed/"
-  },
-  {
     "id": "kemenkeu",
     "nama": "Kementerian Keuangan",
     "kategori": "Ekonomi & Keuangan",
-    "web": "https://www.kemenkeu.go.id/informasi-publik/publikasi/siaran-pers",
-    "feed": "https://www.kemenkeu.go.id/rss"
-  },
-  {
-    "id": "kemendikdasmen",
-    "nama": "Kementerian Pendidikan Dasar dan Menengah",
-    "kategori": "Pendidikan",
-    "web": "https://kemendikdasmen.go.id/",
-    "feed": "https://kemendikdasmen.go.id/feed/"
-  },
-  {
-    "id": "kemdiktisaintek",
-    "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
-    "kategori": "Pendidikan & Riset",
-    "web": "https://kemdiktisaintek.go.id/",
-    "feed": "https://kemdiktisaintek.go.id/feed/"
-  },
-  {
-    "id": "kemenbud",
-    "nama": "Kementerian Kebudayaan",
-    "kategori": "Sosial & Budaya",
-    "web": "https://www.kemenbud.go.id/",
-    "feed": "https://www.kemenbud.go.id/feed/"
-  },
-  {
-    "id": "kemenkes",
-    "nama": "Kementerian Kesehatan",
-    "kategori": "Kesehatan",
-    "web": "https://www.kemkes.go.id/",
-    "feed": "https://www.kemkes.go.id/feed/"
-  },
-  {
-    "id": "kemnaker",
-    "nama": "Kementerian Ketenagakerjaan",
-    "kategori": "Ketenagakerjaan",
-    "web": "https://kemnaker.go.id/",
-    "feed": "https://kemnaker.go.id/feed/"
-  },
-  {
-    "id": "kemenp2mi",
-    "nama": "Kementerian Pelindungan Pekerja Migran Indonesia",
-    "kategori": "Ketenagakerjaan",
-    "web": "https://kp2mi.go.id/",
-    "feed": "https://kp2mi.go.id/feed/"
-  },
-  {
-    "id": "kemenperin",
-    "nama": "Kementerian Perindustrian",
-    "kategori": "Industri & Perdagangan",
-    "web": "https://kemenperin.go.id/",
-    "feed": "https://kemenperin.go.id/feed/"
-  },
-  {
-    "id": "kemendag",
-    "nama": "Kementerian Perdagangan",
-    "kategori": "Industri & Perdagangan",
-    "web": "https://www.kemendag.go.id/",
-    "feed": "https://www.kemendag.go.id/feed/"
-  },
-  {
-    "id": "esdm",
-    "nama": "Kementerian ESDM",
-    "kategori": "Energi & SDA",
-    "web": "https://www.esdm.go.id/id/media-center/arsip-berita",
-    "feed": "https://www.esdm.go.id/id/rss"
-  },
-  {
-    "id": "kemenhub",
-    "nama": "Kementerian Perhubungan",
-    "kategori": "Transportasi & Infrastruktur",
-    "web": "https://dephub.go.id/",
-    "feed": "https://dephub.go.id/feed/"
-  },
-  {
-    "id": "komdigi",
-    "nama": "Kementerian Komunikasi dan Digital",
-    "kategori": "Teknologi & Informasi",
-    "web": "https://www.komdigi.go.id/berita/siaran-pers",
-    "feed": "https://www.komdigi.go.id/feed"
-  },
-  {
-    "id": "kementan",
-    "nama": "Kementerian Pertanian",
-    "kategori": "Pangan & Pertanian",
-    "web": "https://pertanian.go.id/",
-    "feed": "https://pertanian.go.id/feed/"
-  },
-  {
-    "id": "kemenhut",
-    "nama": "Kementerian Kehutanan",
-    "kategori": "Lingkungan & Kehutanan",
-    "web": "https://www.menhut.go.id/",
-    "feed": "https://www.menhut.go.id/feed/"
-  },
-  {
-    "id": "kemenlh",
-    "nama": "Kementerian Lingkungan Hidup / BPLH",
-    "kategori": "Lingkungan & Kehutanan",
-    "web": "https://www.menlhk.go.id/",
-    "feed": "https://www.menlhk.go.id/feed/"
-  },
-  {
-    "id": "kkp",
-    "nama": "Kementerian Kelautan dan Perikanan",
-    "kategori": "Kelautan & Perikanan",
-    "web": "https://kkp.go.id/",
-    "feed": "https://kkp.go.id/feed/"
-  },
-  {
-    "id": "atr-bpn",
-    "nama": "Kementerian ATR / BPN",
-    "kategori": "Pertanahan & Tata Ruang",
-    "web": "https://www.atrbpn.go.id/",
-    "feed": "https://www.atrbpn.go.id/feed/"
-  },
-  {
-    "id": "bappenas",
-    "nama": "Kementerian PPN / Bappenas",
-    "kategori": "Perencanaan Pembangunan",
-    "web": "https://www.bappenas.go.id/",
-    "feed": "https://www.bappenas.go.id/feed/"
-  },
-  {
-    "id": "kemenpanrb",
-    "nama": "Kementerian PANRB",
-    "kategori": "Aparatur & Reformasi Birokrasi",
-    "web": "https://www.menpan.go.id/",
-    "feed": "https://www.menpan.go.id/site/feed"
-  },
-  {
-    "id": "kemenkop",
-    "nama": "Kementerian Koperasi",
-    "kategori": "UMKM & Koperasi",
-    "web": "https://www.kemenkop.go.id/",
-    "feed": "https://www.kemenkop.go.id/feed/"
-  },
-  {
-    "id": "kemenumkm",
-    "nama": "Kementerian Usaha Mikro, Kecil, dan Menengah",
-    "kategori": "UMKM & Koperasi",
-    "web": "https://www.umkm.go.id/",
-    "feed": "https://www.umkm.go.id/feed/"
-  },
-  {
-    "id": "kemenparekraf",
-    "nama": "Kementerian Pariwisata",
-    "kategori": "Pariwisata & Ekonomi Kreatif",
-    "web": "https://www.kemenpar.go.id/",
-    "feed": "https://www.kemenpar.go.id/feed/"
-  },
-  {
-    "id": "kemekraf",
-    "nama": "Kementerian Ekonomi Kreatif",
-    "kategori": "Pariwisata & Ekonomi Kreatif",
-    "web": "https://ekraf.go.id/",
-    "feed": "https://ekraf.go.id/feed/"
-  },
-  {
-    "id": "kemendukbangga",
-    "nama": "Kementerian Kependudukan dan Pembangunan Keluarga / BKKBN",
-    "kategori": "Sosial & Kependudukan",
-    "web": "https://kemendukbangga.go.id/",
-    "feed": "https://kemendukbangga.go.id/feed/"
-  },
-  {
-    "id": "kemsos",
-    "nama": "Kementerian Sosial",
-    "kategori": "Sosial & Kesejahteraan",
-    "web": "https://kemensos.go.id/",
-    "feed": "https://kemensos.go.id/feed/"
-  },
-  {
-    "id": "kemenpppa",
-    "nama": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak",
-    "kategori": "Sosial & Perlindungan",
-    "web": "https://www.kemenpppa.go.id/",
-    "feed": "https://www.kemenpppa.go.id/feed/"
-  },
-  {
-    "id": "kemenpora",
-    "nama": "Kementerian Pemuda dan Olahraga",
-    "kategori": "Pemuda & Olahraga",
-    "web": "https://www.kemenpora.go.id/",
-    "feed": "https://www.kemenpora.go.id/feed/"
-  },
-  {
-    "id": "kemenpu",
-    "nama": "Kementerian Pekerjaan Umum",
-    "kategori": "Infrastruktur & Pekerjaan Umum",
-    "web": "https://pu.go.id/",
-    "feed": "https://pu.go.id/feed/"
-  },
-  {
-    "id": "kemenpkp",
-    "nama": "Kementerian Perumahan dan Kawasan Permukiman",
-    "kategori": "Infrastruktur & Permukiman",
-    "web": "https://pkp.go.id/",
-    "feed": "https://pkp.go.id/feed/"
-  },
-  {
-    "id": "kemendes",
-    "nama": "Kementerian Desa dan Pembangunan Daerah Tertinggal",
-    "kategori": "Pembangunan Desa & Wilayah",
-    "web": "https://kemendesa.go.id/",
-    "feed": "https://kemendesa.go.id/feed/"
-  },
-  {
-    "id": "kementrans",
-    "nama": "Kementerian Transmigrasi",
-    "kategori": "Pembangunan Desa & Wilayah",
-    "web": "https://transmigrasi.go.id/",
-    "feed": "https://transmigrasi.go.id/feed/"
-  },
-  {
-    "id": "kemeninvest",
-    "nama": "Kementerian Investasi dan Hilirisasi / BKPM",
-    "kategori": "Investasi & Ekonomi",
-    "web": "https://www.bkpm.go.id/",
-    "feed": "https://www.bkpm.go.id/feed/"
+    "web": "https://www.kemenkeu.go.id/"
   },
   {
     "id": "bi",
     "nama": "Bank Indonesia",
     "kategori": "Ekonomi & Keuangan",
-    "web": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Default.aspx",
-    "feed": "https://www.bi.go.id/id/rss/news-release.xml"
+    "web": "https://www.bi.go.id/"
   },
   {
     "id": "ojk",
-    "nama": "Otoritas Jasa Keuangan (OJK)",
+    "nama": "Otoritas Jasa Keuangan",
     "kategori": "Ekonomi & Keuangan",
-    "web": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Default.aspx",
-    "feed": "https://www.ojk.go.id/id/rss/siaran-pers.xml"
+    "web": "https://www.ojk.go.id/"
+  },
+  {
+    "id": "esdm",
+    "nama": "Kementerian ESDM",
+    "kategori": "Energi & SDA",
+    "web": "https://www.esdm.go.id/"
+  },
+  {
+    "id": "kemlu",
+    "nama": "Kementerian Luar Negeri",
+    "kategori": "Politik & Luar Negeri",
+    "web": "https://kemlu.go.id/"
+  },
+  {
+    "id": "kemendag",
+    "nama": "Kementerian Perdagangan",
+    "kategori": "Industri & Perdagangan",
+    "web": "https://www.kemendag.go.id/"
+  },
+  {
+    "id": "kemenperin",
+    "nama": "Kementerian Perindustrian",
+    "kategori": "Industri & Perdagangan",
+    "web": "https://kemenperin.go.id/"
+  },
+  {
+    "id": "komdigi",
+    "nama": "Kementerian Komunikasi dan Digital",
+    "kategori": "Teknologi & Informasi",
+    "web": "https://www.komdigi.go.id/"
   },
   {
     "id": "bps",
-    "nama": "Badan Pusat Statistik (BPS)",
+    "nama": "Badan Pusat Statistik",
     "kategori": "Statistik & Ekonomi",
-    "web": "https://www.bps.go.id/id/pressrelease",
-    "feed": "https://www.bps.go.id/rss"
+    "web": "https://www.bps.go.id/"
   },
   {
     "id": "bmkg",
     "nama": "BMKG",
     "kategori": "Kebencanaan & Cuaca",
-    "web": "https://www.bmkg.go.id/press-release/",
-    "feed": "https://www.bmkg.go.id/feed/"
-  },
-  {
-    "id": "bnpb",
-    "nama": "BNPB",
-    "kategori": "Kebencanaan & Cuaca",
-    "web": "https://bnpb.go.id/berita",
-    "feed": "https://bnpb.go.id/feed/"
-  },
-  {
-    "id": "bpom",
-    "nama": "BPOM",
-    "kategori": "Kesehatan & Pengawasan",
-    "web": "https://www.pom.go.id/siaran-pers",
-    "feed": "https://www.pom.go.id/feed/"
-  },
-  {
-    "id": "bgn",
-    "nama": "Badan Gizi Nasional",
-    "kategori": "Pangan & Gizi",
-    "web": "https://www.bgn.go.id/",
-    "feed": "https://www.bgn.go.id/feed/"
-  },
-  {
-    "id": "kpk",
-    "nama": "Komisi Pemberantasan Korupsi (KPK)",
-    "kategori": "Hukum & Pengawasan",
-    "web": "https://www.kpk.go.id/id/berita/siaran-pers",
-    "feed": "https://www.kpk.go.id/feed/"
-  },
-  {
-    "id": "kejagung",
-    "nama": "Kejaksaan Agung",
-    "kategori": "Hukum & Peradilan",
-    "web": "https://www.kejaksaan.go.id/berita",
-    "feed": "https://www.kejaksaan.go.id/feed/"
+    "web": "https://www.bmkg.go.id/"
   },
   {
     "id": "polri",
     "nama": "Kepolisian Negara Republik Indonesia (Polri)",
     "kategori": "Pertahanan & Keamanan",
-    "web": "https://humas.polri.go.id/",
-    "feed": "https://humas.polri.go.id/feed/"
+    "web": "https://humas.polri.go.id/"
+  },
+  {
+    "id": "setpres",
+    "nama": "Sekretariat Presiden",
+    "kategori": "Pemerintahan",
+    "web": "https://www.setneg.go.id/"
+  },
+  {
+    "id": "kemenko-polkam",
+    "nama": "Kemenko Politik dan Keamanan",
+    "kategori": "Politik & Keamanan",
+    "web": "https://polkam.go.id/"
+  },
+  {
+    "id": "kemenko-kumham-imipas",
+    "nama": "Kemenko Hukum, HAM, Imigrasi, dan Pemasyarakatan",
+    "kategori": "Hukum & HAM",
+    "web": "https://kemenkoyankumham.go.id/"
+  },
+  {
+    "id": "ekon",
+    "nama": "Kemenko Perekonomian",
+    "kategori": "Ekonomi & Keuangan",
+    "web": "https://www.ekon.go.id/publikasi"
+  },
+  {
+    "id": "kemenko-pmk",
+    "nama": "Kemenko Pembangunan Manusia dan Kebudayaan",
+    "kategori": "Sosial & Budaya",
+    "web": "https://www.kemenkopmk.go.id/"
+  },
+  {
+    "id": "kemenko-infra",
+    "nama": "Kemenko Infrastruktur dan Pembangunan Kewilayahan",
+    "kategori": "Infrastruktur & Wilayah",
+    "web": "https://kemenkoinfra.go.id/"
+  },
+  {
+    "id": "kemenko-pangan",
+    "nama": "Kemenko Pangan",
+    "kategori": "Pangan & Pertanian",
+    "web": "https://kemenkopangan.go.id/"
+  },
+  {
+    "id": "kemenko-pemberdayaan",
+    "nama": "Kemenko Pemberdayaan Masyarakat",
+    "kategori": "Sosial & Pemberdayaan",
+    "web": "https://kemenkopm.go.id/"
+  },
+  {
+    "id": "kemensetneg",
+    "nama": "Kementerian Sekretariat Negara",
+    "kategori": "Pemerintahan",
+    "web": "https://www.setneg.go.id/"
+  },
+  {
+    "id": "kemendagri",
+    "nama": "Kementerian Dalam Negeri",
+    "kategori": "Pemerintahan",
+    "web": "https://www.kemendagri.go.id/"
+  },
+  {
+    "id": "kemhan",
+    "nama": "Kementerian Pertahanan",
+    "kategori": "Pertahanan & Keamanan",
+    "web": "https://www.kemhan.go.id/"
+  },
+  {
+    "id": "kemenag",
+    "nama": "Kementerian Agama",
+    "kategori": "Sosial & Keagamaan",
+    "web": "https://kemenag.go.id/"
+  },
+  {
+    "id": "kemenkum",
+    "nama": "Kementerian Hukum",
+    "kategori": "Hukum & Perizinan",
+    "web": "https://www.kemenkum.go.id/"
+  },
+  {
+    "id": "kemenham",
+    "nama": "Kementerian Hak Asasi Manusia",
+    "kategori": "Hukum & HAM",
+    "web": "https://www.kemenham.go.id/"
+  },
+  {
+    "id": "kemenimipas",
+    "nama": "Kementerian Imigrasi dan Pemasyarakatan",
+    "kategori": "Hukum & Keimigrasian",
+    "web": "https://www.kemenimipas.go.id/"
+  },
+  {
+    "id": "kemendikdasmen",
+    "nama": "Kementerian Pendidikan Dasar dan Menengah",
+    "kategori": "Pendidikan",
+    "web": "https://kemendikdasmen.go.id/"
+  },
+  {
+    "id": "kemdiktisaintek",
+    "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "kategori": "Pendidikan & Riset",
+    "web": "https://kemdiktisaintek.go.id/"
+  },
+  {
+    "id": "kemenbud",
+    "nama": "Kementerian Kebudayaan",
+    "kategori": "Sosial & Budaya",
+    "web": "https://www.kemenbud.go.id/"
+  },
+  {
+    "id": "kemenkes",
+    "nama": "Kementerian Kesehatan",
+    "kategori": "Kesehatan",
+    "web": "https://www.kemkes.go.id/"
+  },
+  {
+    "id": "kemnaker",
+    "nama": "Kementerian Ketenagakerjaan",
+    "kategori": "Ketenagakerjaan",
+    "web": "https://kemnaker.go.id/"
+  },
+  {
+    "id": "kemenp2mi",
+    "nama": "Kementerian Pelindungan Pekerja Migran Indonesia",
+    "kategori": "Ketenagakerjaan",
+    "web": "https://kp2mi.go.id/"
+  },
+  {
+    "id": "kemenhub",
+    "nama": "Kementerian Perhubungan",
+    "kategori": "Transportasi & Infrastruktur",
+    "web": "https://dephub.go.id/"
+  },
+  {
+    "id": "kementan",
+    "nama": "Kementerian Pertanian",
+    "kategori": "Pangan & Pertanian",
+    "web": "https://pertanian.go.id/"
+  },
+  {
+    "id": "kemenhut",
+    "nama": "Kementerian Kehutanan",
+    "kategori": "Lingkungan & Kehutanan",
+    "web": "https://www.menhut.go.id/"
+  },
+  {
+    "id": "kemenlh",
+    "nama": "Kementerian Lingkungan Hidup / BPLH",
+    "kategori": "Lingkungan & Kehutanan",
+    "web": "https://www.menlhk.go.id/"
+  },
+  {
+    "id": "kkp",
+    "nama": "Kementerian Kelautan dan Perikanan",
+    "kategori": "Kelautan & Perikanan",
+    "web": "https://kkp.go.id/"
+  },
+  {
+    "id": "atr-bpn",
+    "nama": "Kementerian ATR / BPN",
+    "kategori": "Pertanahan & Tata Ruang",
+    "web": "https://www.atrbpn.go.id/"
+  },
+  {
+    "id": "bappenas",
+    "nama": "Kementerian PPN / Bappenas",
+    "kategori": "Perencanaan Pembangunan",
+    "web": "https://www.bappenas.go.id/"
+  },
+  {
+    "id": "kemenpanrb",
+    "nama": "Kementerian PANRB",
+    "kategori": "Aparatur & Reformasi Birokrasi",
+    "web": "https://www.menpan.go.id/"
+  },
+  {
+    "id": "kemenkop",
+    "nama": "Kementerian Koperasi",
+    "kategori": "UMKM & Koperasi",
+    "web": "https://www.kemenkop.go.id/"
+  },
+  {
+    "id": "kemenumkm",
+    "nama": "Kementerian Usaha Mikro, Kecil, dan Menengah",
+    "kategori": "UMKM & Koperasi",
+    "web": "https://www.umkm.go.id/"
+  },
+  {
+    "id": "kemenparekraf",
+    "nama": "Kementerian Pariwisata",
+    "kategori": "Pariwisata & Ekonomi Kreatif",
+    "web": "https://www.kemenpar.go.id/"
+  },
+  {
+    "id": "kemekraf",
+    "nama": "Kementerian Ekonomi Kreatif",
+    "kategori": "Pariwisata & Ekonomi Kreatif",
+    "web": "https://ekraf.go.id/"
+  },
+  {
+    "id": "kemendukbangga",
+    "nama": "Kementerian Kependudukan dan Pembangunan Keluarga / BKKBN",
+    "kategori": "Sosial & Kependudukan",
+    "web": "https://kemendukbangga.go.id/"
+  },
+  {
+    "id": "kemsos",
+    "nama": "Kementerian Sosial",
+    "kategori": "Sosial & Kesejahteraan",
+    "web": "https://kemensos.go.id/"
+  },
+  {
+    "id": "kemenpppa",
+    "nama": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak",
+    "kategori": "Sosial & Perlindungan",
+    "web": "https://www.kemenpppa.go.id/"
+  },
+  {
+    "id": "kemenpora",
+    "nama": "Kementerian Pemuda dan Olahraga",
+    "kategori": "Pemuda & Olahraga",
+    "web": "https://www.kemenpora.go.id/"
+  },
+  {
+    "id": "kemenpu",
+    "nama": "Kementerian Pekerjaan Umum",
+    "kategori": "Infrastruktur & Pekerjaan Umum",
+    "web": "https://pu.go.id/"
+  },
+  {
+    "id": "kemenpkp",
+    "nama": "Kementerian Perumahan dan Kawasan Permukiman",
+    "kategori": "Infrastruktur & Permukiman",
+    "web": "https://pkp.go.id/"
+  },
+  {
+    "id": "kemendes",
+    "nama": "Kementerian Desa dan Pembangunan Daerah Tertinggal",
+    "kategori": "Pembangunan Desa & Wilayah",
+    "web": "https://kemendesa.go.id/"
+  },
+  {
+    "id": "kementrans",
+    "nama": "Kementerian Transmigrasi",
+    "kategori": "Pembangunan Desa & Wilayah",
+    "web": "https://transmigrasi.go.id/"
+  },
+  {
+    "id": "kemeninvest",
+    "nama": "Kementerian Investasi dan Hilirisasi / BKPM",
+    "kategori": "Investasi & Ekonomi",
+    "web": "https://www.bkpm.go.id/"
+  },
+  {
+    "id": "bnpb",
+    "nama": "BNPB",
+    "kategori": "Kebencanaan & Cuaca",
+    "web": "https://bnpb.go.id/berita"
+  },
+  {
+    "id": "bpom",
+    "nama": "BPOM",
+    "kategori": "Kesehatan & Pengawasan",
+    "web": "https://www.pom.go.id/siaran-pers"
+  },
+  {
+    "id": "bgn",
+    "nama": "Badan Gizi Nasional",
+    "kategori": "Pangan & Gizi",
+    "web": "https://www.bgn.go.id/"
+  },
+  {
+    "id": "kpk",
+    "nama": "Komisi Pemberantasan Korupsi (KPK)",
+    "kategori": "Hukum & Pengawasan",
+    "web": "https://www.kpk.go.id/id/berita/siaran-pers"
+  },
+  {
+    "id": "kejagung",
+    "nama": "Kejaksaan Agung",
+    "kategori": "Hukum & Peradilan",
+    "web": "https://www.kejaksaan.go.id/berita"
   },
   {
     "id": "tni",
     "nama": "Tentara Nasional Indonesia (TNI)",
     "kategori": "Pertahanan & Keamanan",
-    "web": "https://tni.mil.id/",
-    "feed": "https://tni.mil.id/feed/"
+    "web": "https://tni.mil.id/"
   },
   {
     "id": "kpu",
     "nama": "Komisi Pemilihan Umum (KPU)",
     "kategori": "Politik & Pemilu",
-    "web": "https://www.kpu.go.id/",
-    "feed": "https://www.kpu.go.id/feed/"
+    "web": "https://www.kpu.go.id/"
   },
   {
     "id": "bawaslu",
     "nama": "Badan Pengawas Pemilihan Umum (Bawaslu)",
     "kategori": "Politik & Pemilu",
-    "web": "https://www.bawaslu.go.id/",
-    "feed": "https://www.bawaslu.go.id/feed/"
+    "web": "https://www.bawaslu.go.id/"
   },
   {
     "id": "danantara",
     "nama": "BPI Danantara",
     "kategori": "Investasi & BUMN",
-    "web": "https://www.danantara.id/",
-    "feed": "https://www.danantara.id/feed/"
+    "web": "https://www.danantara.id/"
   }
 ]
