@@ -106,30 +106,34 @@ def ambil_rilis_kl(kl):
     return rilis
 
 def main():
+  try:
     with open("daftar_kl.json", "r", encoding="utf-8") as f:
-        daftar_kl = json.load(f)
+      daftar_kl = json.loads(f.read(), strict=False)
+  except Exception as e:
+    print(f"[Error] Gagal membaca daftar_kl.json: {e}")
+    daftar_kl = []
 
-    output = {
-        "terakhir_diperbarui": SEKARANG.strftime("%d %b %Y, %H:%M WIB"),
-        "instansi": []
-    }
+  output = {
+      "terakhir_diperbarui": SEKARANG.strftime("%d %b %Y, %H:%M WIB"),
+      "instansi": [],
+  }
 
-    for kl in daftar_kl:
-        print(f"Memeriksa: {kl['nama']}...")
-        daftar_rilis = ambil_rilis_kl(kl)
-        output["instansi"].append({
-            "id": kl["id"],
-            "nama": kl["nama"],
-            "kategori": kl["kategori"],
-            "web": kl["web"],
-            "jumlah_rilis": len(daftar_rilis),
-            "rilis": daftar_rilis
-        })
+  for kl in daftar_kl:
+    print(f"Memeriksa: {kl.get('nama', 'Instansi')}...")
+    daftar_rilis = ambil_rilis_kl(kl)
+    output["instansi"].append({
+        "id": kl.get("id", ""),
+        "nama": kl.get("nama", ""),
+        "kategori": kl.get("kategori", ""),
+        "web": kl.get("web", ""),
+        "jumlah_rilis": len(daftar_rilis),
+        "rilis": daftar_rilis,
+    })
 
-    with open("data_rilis.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+  with open("data_rilis.json", "w", encoding="utf-8") as f:
+    json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print("Selesai memperbarui data_rilis.json!")
+  print("Selesai memperbarui data_rilis.json!")
 
 if __name__ == "__main__":
     main()
