@@ -129,7 +129,6 @@ def deteksi_luar_negeri(judul, ringkasan="", nama_kl=""):
     tag_ln = []
 
     for kata, bobot in NEGARA_PRIORITAS_TINGGI.items():
-        cocok = False
         if kata.strip() == "as":
             cocok = bool(re.search(r'\bas\b', teks))
         else:
