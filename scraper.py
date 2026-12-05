@@ -38,6 +38,36 @@ POLA_SEREMONIAL = [
     "terima kunjungan", "menerima kunjungan", "ramah tamah", "apel pagi"
 ]
 
+# Prioritas tinggi: Asia Tenggara, Singapura, China, Amerika Serikat, Asia
+NEGARA_PRIORITAS_TINGGI = {
+    "singapura": 4, "singapore": 4,
+    "china": 4, "tiongkok": 4, "rrc": 4, "beijing": 4,
+    "amerika serikat": 4, "amerika": 3, "as ": 3, "washington": 3,
+    "asia tenggara": 4, "asean": 4,
+    "asia": 3, "indo-pasifik": 3, "indopasifik": 3,
+    "malaysia": 3, "thailand": 3, "vietnam": 3, "filipina": 3, "brunei": 3,
+    "myanmar": 3, "laos": 3, "kamboja": 3, "timor leste": 3
+}
+
+# Negara / kawasan / istilah hubungan luar negeri lainnya
+NEGARA_DAN_KAWASAN_LAIN = [
+    "jepang", "korea selatan", "korea utara", "india", "australia", "selandia baru",
+    "inggris", "prancis", "jerman", "belanda", "rusia", "ukraina", "timur tengah",
+    "arab saudi", "uni emirat arab", "uae", "qatar", "turki", "iran", "israel",
+    "palestina", "mesir", "afrika selatan", "brasil", "kanada", "eropa", "uni eropa",
+    "pbb", "perserikatan bangsa-bangsa", "g20", "brics", "apec", "wto"
+]
+
+ISTILAH_HUBUNGAN_LN = [
+    "hubungan luar negeri", "luar negeri", "diplomasi", "diplomatik", "bilateral",
+    "multilateral", "kerja sama internasional", "kerjasama internasional", "kerja sama luar negeri",
+    "duta besar", "dubes", "konsulat", "kjri", "kbri", "menlu", "menteri luar negeri",
+    "kunjungan kenegaraan", "pertemuan bilateral", "ktt", "summit", "perjanjian internasional",
+    "nota kesepahaman", "mou", "perdagangan internasional", "ekspor impor", "impor ekspor",
+    "bebas visa", "wni di luar negeri", "perlindungan wni", "sengketa perbatasan", "zee",
+    "laut china selatan", "laut tiongkok selatan"
+]
+
 def bersihkan_teks(teks):
     if not teks:
         return ""
@@ -92,6 +122,45 @@ def nilai_prioritas(judul, ringkasan=""):
     terpenting = skor >= 3
     return skor, terpenting, alasan
 
+def deteksi_luar_negeri(judul, ringkasan="", nama_kl=""):
+    teks = f"{judul} {ringkasan}".lower()
+    nama_bawah = (nama_kl or "").lower()
+    skor_ln = 0
+    tag_ln = []
+
+    for kata, bobot in NEGARA_PRIORITAS_TINGGI.items():
+        cocok = False
+        if kata.strip() == "as":
+            cocok = bool(re.search(r'\bas\b', teks))
+        else:
+            cocok = kata in teks
+        if cocok:
+            skor_ln += bobot
+            label = kata.strip().upper() if kata.strip() in ("asean", "rrc", "as") else kata.strip().title()
+            if label not in tag_ln:
+                tag_ln.append(label)
+
+    for negara in NEGARA_DAN_KAWASAN_LAIN:
+        if re.search(r'\b' + re.escape(negara) + r'\b', teks):
+            skor_ln += 2
+            label = negara.upper() if len(negara) <= 4 else negara.title()
+            if label not in tag_ln:
+                tag_ln.append(label)
+
+    ada_istilah_ln = False
+    for istilah in ISTILAH_HUBUNGAN_LN:
+        if re.search(r'\b' + re.escape(istilah) + r'\b', teks):
+            skor_ln += 2
+            ada_istilah_ln = True
+            if istilah.upper() in ("MOU", "KTT", "ZEE") and istilah.upper() not in tag_ln:
+                tag_ln.append(istilah.upper())
+
+    if "luar negeri" in nama_bawah and not tag_ln:
+        skor_ln += 1
+
+    luar_negeri = skor_ln >= 3 or (skor_ln >= 2 and ada_istilah_ln)
+    return luar_negeri, skor_ln, tag_ln[:3]
+
 def ambil_konten(url):
     req = urllib.request.Request(
         url,
@@ -103,7 +172,7 @@ def ambil_konten(url):
     with urllib.request.urlopen(req, timeout=12) as resp:
         return resp.read()
 
-def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
+def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
     hasil = []
     if not xml_bytes:
         return hasil
@@ -139,6 +208,7 @@ def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
 
         hari_ini = bool(dt and dt >= AWAL_HARI_INI)
         skor, terpenting, tag_isu = nilai_prioritas(judul, ringkasan)
+        luar_negeri, skor_ln, tag_ln = deteksi_luar_negeri(judul, ringkasan, nama_kl)
 
         if judul and link:
             hasil.append({
@@ -150,15 +220,18 @@ def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
                 "terpenting": terpenting,
                 "skor_prioritas": skor,
                 "tag_isu": tag_isu,
+                "luar_negeri": luar_negeri,
+                "skor_ln": skor_ln,
+                "tag_ln": tag_ln,
                 "ringkasan": ringkasan
             })
     return hasil
 
-def ambil_google_news(query, max_item=12):
+def ambil_google_news(query, nama_kl="", max_item=12):
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=id&gl=ID&ceid=ID:id"
     try:
         xml_data = ambil_konten(url)
-        return ekstrak_rss(xml_data, max_item=max_item, wajib_7_hari=False)
+        return ekstrak_rss(xml_data, nama_kl=nama_kl, max_item=max_item, wajib_7_hari=False)
     except Exception as e:
         print(f"[Info] Google News gagal ({query}): {e}")
         return []
@@ -173,19 +246,19 @@ def ambil_rilis_kl(kl):
     if kl.get("feed"):
         try:
             xml_data = ambil_konten(kl["feed"])
-            rilis = ekstrak_rss(xml_data, max_item=15, wajib_7_hari=True)
+            rilis = ekstrak_rss(xml_data, nama_kl=nama, max_item=15, wajib_7_hari=True)
             if not rilis:
-                rilis = ekstrak_rss(xml_data, max_item=10, wajib_7_hari=False)
+                rilis = ekstrak_rss(xml_data, nama_kl=nama, max_item=10, wajib_7_hari=False)
         except Exception as e:
             print(f"[Info] Feed {kl.get('id')} gagal: {e}")
 
     if not rilis and domain_bersih:
         query_situs = f'site:{domain_bersih} (berita OR "siaran pers" OR publikasi OR rilis OR news)'
-        rilis = ambil_google_news(query_situs, max_item=12)
+        rilis = ambil_google_news(query_situs, nama_kl=nama, max_item=12)
 
     if not rilis and nama:
         query_umum = f'"{nama}" ("siaran pers" OR berita OR rilis)'
-        rilis = ambil_google_news(query_umum, max_item=10)
+        rilis = ambil_google_news(query_umum, nama_kl=nama, max_item=10)
 
     rilis.sort(key=lambda x: (x["skor_prioritas"], x["timestamp"]), reverse=True)
     return rilis
@@ -222,6 +295,7 @@ def main():
             "jumlah_rilis": len(daftar_rilis),
             "jumlah_hari_ini": sum(1 for r in daftar_rilis if r.get("hari_ini")),
             "jumlah_terpenting": sum(1 for r in daftar_rilis if r.get("terpenting")),
+            "jumlah_luar_negeri": sum(1 for r in daftar_rilis if r.get("luar_negeri")),
             "rilis": daftar_rilis
         })
 
