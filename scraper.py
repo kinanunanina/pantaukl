@@ -9,7 +9,34 @@ import html
 
 WIB = timezone(timedelta(hours=7))
 SEKARANG = datetime.now(WIB)
+AWAL_HARI_INI = SEKARANG.replace(hour=0, minute=0, second=0, microsecond=0)
 BATAS_7_HARI = SEKARANG - timedelta(days=7)
+
+KATA_MENDESAK = {
+    # Kebijakan, regulasi, dan keputusan strategis (bobot 3)
+    "perppu": 3, "peraturan pemerintah": 3, "permen": 3, "peraturan menteri": 3,
+    "keputusan": 3, "instruksi": 3, "darurat": 3, "peringatan dini": 3, "status siaga": 3,
+    "larangan": 3, "pencabutan": 3, "sanksi": 3, "tarif": 3, "cukai": 3, "pajak": 3,
+    "suku bunga": 3, "bi-rate": 3, "inflasi": 3, "kurs": 3, "nilai tukar": 3, "defisit": 3,
+    "apbn": 3, "subsidi": 3, "bantuan sosial": 3, "bansos": 3, "kuota": 3, "impor": 3, "ekspor": 3,
+
+    # Hukum, penindakan, keamanan, dan kebencanaan (bobot 3)
+    "tersangka": 3, "ditahan": 3, "ott": 3, "operasi tangkap tangan": 3, "korupsi": 3,
+    "penyidikan": 3, "sidang": 3, "vonis": 3, "buronan": 3, "evakuasi": 3, "banjir": 3,
+    "gempa": 3, "tsunami": 3, "erupsi": 3, "longsor": 3, "kebakaran": 3, "kecelakaan": 3,
+
+    # Topik berdampak luas / indikator ekonomi & publik (bobot 2)
+    "harga": 2, "pangan": 2, "beras": 2, "bbm": 2, "listrik": 2, "gas": 2, "lpg": 2, "elpiji": 2,
+    "upah": 2, "ump": 2, "phk": 2, "tenaga kerja": 2, "investasi": 2, "anggaran": 2,
+    "wabah": 2, "klb": 2, "vaksin": 2, "bpjs": 2, "pemilu": 2, "pilkada": 2, "sengketa": 2
+}
+
+POLA_SEREMONIAL = [
+    "kunjungan kerja", "kunker", "audiensi", "silaturahmi", "peresmian", "resmikan",
+    "meresmikan", "upacara", "peringatan hari", "hut ke-", "ulang tahun", "pameran",
+    "festival", "lomba", "buka puasa", "halal bihalal", "penyerahan simbolis",
+    "terima kunjungan", "menerima kunjungan", "ramah tamah", "apel pagi"
+]
 
 def bersihkan_teks(teks):
     if not teks:
@@ -37,6 +64,33 @@ def parse_tanggal(tgl_str):
         except Exception:
             continue
     return None
+
+def nilai_prioritas(judul, ringkasan=""):
+    teks = f"{judul} {ringkasan}".lower()
+    skor = 0
+    alasan = []
+
+    if re.search(r'\bpp\b', teks):
+        skor += 3
+        alasan.append("pp")
+
+    for kata, bobot in KATA_MENDESAK.items():
+        if kata in teks:
+            skor += bobot
+            label_bersih = kata.strip()
+            if label_bersih not in alasan and len(alasan) < 3:
+                alasan.append(label_bersih)
+
+    penalti_seremonial = 0
+    for pola in POLA_SEREMONIAL:
+        if pola in teks:
+            penalti_seremonial += 2
+
+    if penalti_seremonial > 0 and skor < 3:
+        skor -= penalti_seremonial
+
+    terpenting = skor >= 3
+    return skor, terpenting, alasan
 
 def ambil_konten(url):
     req = urllib.request.Request(
@@ -77,11 +131,14 @@ def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
                 tgl_raw = child.text or ""
             elif tag in ('description', 'summary', 'content'):
                 if not ringkasan:
-                    ringkasan = bersihkan_teks(child.text)[:220]
+                    ringkasan = bersihkan_teks(child.text)[:260]
 
         dt = parse_tanggal(tgl_raw)
         if wajib_7_hari and dt and dt < BATAS_7_HARI:
             continue
+
+        hari_ini = bool(dt and dt >= AWAL_HARI_INI)
+        skor, terpenting, tag_isu = nilai_prioritas(judul, ringkasan)
 
         if judul and link:
             hasil.append({
@@ -89,6 +146,10 @@ def ekstrak_rss(xml_bytes, max_item=15, wajib_7_hari=True):
                 "link": link,
                 "tanggal": dt.strftime("%d %b %Y, %H:%M WIB") if dt else "Terbaru",
                 "timestamp": int(dt.timestamp()) if dt else int(SEKARANG.timestamp()),
+                "hari_ini": hari_ini,
+                "terpenting": terpenting,
+                "skor_prioritas": skor,
+                "tag_isu": tag_isu,
                 "ringkasan": ringkasan
             })
     return hasil
@@ -107,12 +168,8 @@ def ambil_rilis_kl(kl):
     nama = kl.get("nama", "").strip()
     web = kl.get("web", "").strip()
     domain = urllib.parse.urlparse(web).netloc.lower() if web else ""
-    if domain.startswith("www."):
-        domain_bersih = domain[4:]
-    else:
-        domain_bersih = domain
+    domain_bersih = domain[4:] if domain.startswith("www.") else domain
 
-    # 1. Coba RSS resmi jika ada
     if kl.get("feed"):
         try:
             xml_data = ambil_konten(kl["feed"])
@@ -122,17 +179,15 @@ def ambil_rilis_kl(kl):
         except Exception as e:
             print(f"[Info] Feed {kl.get('id')} gagal: {e}")
 
-    # 2. Prioritaskan kanal berita / siaran pers langsung di domain resmi K/L
     if not rilis and domain_bersih:
         query_situs = f'site:{domain_bersih} (berita OR "siaran pers" OR publikasi OR rilis OR news)'
         rilis = ambil_google_news(query_situs, max_item=12)
 
-    # 3. Cadangan jika domain resmi K/L jarang terindeks: cari pemberitaan resmi instansi tersebut
     if not rilis and nama:
         query_umum = f'"{nama}" ("siaran pers" OR berita OR rilis)'
         rilis = ambil_google_news(query_umum, max_item=10)
 
-    rilis.sort(key=lambda x: x["timestamp"], reverse=True)
+    rilis.sort(key=lambda x: (x["skor_prioritas"], x["timestamp"]), reverse=True)
     return rilis
 
 def main():
@@ -165,6 +220,8 @@ def main():
             "kategori": kl.get("kategori", ""),
             "web": kl.get("web", ""),
             "jumlah_rilis": len(daftar_rilis),
+            "jumlah_hari_ini": sum(1 for r in daftar_rilis if r.get("hari_ini")),
+            "jumlah_terpenting": sum(1 for r in daftar_rilis if r.get("terpenting")),
             "rilis": daftar_rilis
         })
 
