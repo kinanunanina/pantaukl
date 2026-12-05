@@ -123,6 +123,7 @@
     .tag-group { display: flex; gap: 6px; flex-wrap: wrap; }
     .pill { font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
     .pill-today { background: #dcfce7; color: #166534; }
+    .pill-yesterday { background: #fef3c7; color: #92400e; }
     .pill-urgent { background: #fee2e2; color: #991b1b; }
     .pill-foreign { background: #dbeafe; color: #1e40af; }
     .pill-topic { background: #f1f5f9; color: #334155; font-weight: 600; }
@@ -152,6 +153,9 @@
       </button>
       <button type="button" class="tab-btn" id="tab-hari-ini" onclick="pilihTab('hari_ini')">
         HARI INI <span class="tab-count" id="count-hari-ini">0</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-kemarin" onclick="pilihTab('kemarin')">
+        KEMARIN <span class="tab-count" id="count-kemarin">0</span>
       </button>
       <button type="button" class="tab-btn urgent" id="tab-terpenting" onclick="pilihTab('terpenting')">
         TERPENTING <span class="tab-count" id="count-terpenting">0</span>
@@ -256,6 +260,15 @@
       );
     }
 
+    function cekKemarin(r) {
+      if (typeof r.kemarin === "boolean") return r.kemarin;
+      if (!r.timestamp) return false;
+      const now = new Date();
+      const awalHariIni = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() / 1000;
+      const awalKemarin = awalHariIni - 86400;
+      return r.timestamp >= awalKemarin && r.timestamp < awalHariIni;
+    }
+
     function cekTerpenting(r) {
       if (typeof r.terpenting === "boolean") return r.terpenting;
       if (typeof r.skor_prioritas === "number") return r.skor_prioritas >= 3;
@@ -286,6 +299,7 @@
 
     function cocokTabDanIsu(r, namaKl = "") {
       if (aktifTab === "hari_ini" && !cekHariIni(r)) return false;
+      if (aktifTab === "kemarin" && !cekKemarin(r)) return false;
       if (aktifTab === "terpenting" && !cekTerpenting(r)) return false;
       if (aktifTab === "luar_negeri" && !cekLuarNegeri(r)) return false;
       return cocokIsu(r, namaKl);
@@ -298,6 +312,7 @@
     function updateTabCounts() {
       let totalSemua = 0;
       let totalHariIni = 0;
+      let totalKemarin = 0;
       let totalTerpenting = 0;
       let totalLuarNegeri = 0;
 
@@ -306,6 +321,7 @@
           if (!cocokIsu(r, kl.nama)) return;
           totalSemua += 1;
           if (cekHariIni(r)) totalHariIni += 1;
+          if (cekKemarin(r)) totalKemarin += 1;
           if (cekTerpenting(r)) totalTerpenting += 1;
           if (cekLuarNegeri(r)) totalLuarNegeri += 1;
         });
@@ -313,6 +329,7 @@
 
       document.getElementById("count-semua").textContent = totalSemua;
       document.getElementById("count-hari-ini").textContent = totalHariIni;
+      document.getElementById("count-kemarin").textContent = totalKemarin;
       document.getElementById("count-terpenting").textContent = totalTerpenting;
       document.getElementById("count-luar-negeri").textContent = totalLuarNegeri;
     }
@@ -321,7 +338,9 @@
       const hintEl = document.getElementById("tab-hint");
       let dasar = "";
       if (aktifTab === "hari_ini") {
-        dasar = "Menampilkan rilis yang terbit HARI INI";
+        dasar = "Menampilkan rilis yang dipublikasi HARI INI";
+      } else if (aktifTab === "kemarin") {
+        dasar = "Menampilkan rilis yang dipublikasi KEMARIN";
       } else if (aktifTab === "terpenting") {
         dasar = "Menampilkan isu kebijakan, regulasi, ekonomi, hukum & kebencanaan";
       } else if (aktifTab === "luar_negeri") {
@@ -338,6 +357,7 @@
       aktifTab = tab;
       document.getElementById("tab-semua").classList.toggle("active", tab === "semua");
       document.getElementById("tab-hari-ini").classList.toggle("active", tab === "hari_ini");
+      document.getElementById("tab-kemarin").classList.toggle("active", tab === "kemarin");
       document.getElementById("tab-terpenting").classList.toggle("active", tab === "terpenting");
       document.getElementById("tab-luar-negeri").classList.toggle("active", tab === "luar_negeri");
       updateTabHint();
@@ -385,11 +405,13 @@
         ? `Cocok dengan "${kataIsu}"`
         : aktifTab === "hari_ini"
           ? "Seluruh rilis hari ini"
-          : aktifTab === "terpenting"
-            ? "Seluruh isu terpenting"
-            : aktifTab === "luar_negeri"
-              ? "Seluruh isu luar negeri"
-              : "Seluruh rilis sepekan terakhir";
+          : aktifTab === "kemarin"
+            ? "Seluruh rilis kemarin"
+            : aktifTab === "terpenting"
+              ? "Seluruh isu terpenting"
+              : aktifTab === "luar_negeri"
+                ? "Seluruh isu luar negeri"
+                : "Seluruh rilis sepekan terakhir";
       semuaDiv.innerHTML = `
         <div>
           <div class="kl-name">Semua K/L (Gabungan)</div>
@@ -429,6 +451,7 @@
 
     function renderKartuRilis(r, sertakanInstansi = false) {
       const isHariIni = cekHariIni(r);
+      const isKemarin = cekKemarin(r);
       const isPenting = cekTerpenting(r);
       const isLN = cekLuarNegeri(r);
       const tagsIsu = Array.isArray(r.tag_isu) ? r.tag_isu : [];
@@ -445,6 +468,7 @@
             <div class="rilis-time">${waktuPrefix}${escapeHtml(r.tanggal || "Terbaru")}</div>
             <div class="tag-group">
               ${isHariIni ? `<span class="pill pill-today">HARI INI</span>` : ""}
+              ${!isHariIni && isKemarin ? `<span class="pill pill-yesterday">KEMARIN</span>` : ""}
               ${isPenting ? `<span class="pill pill-urgent">TERPENTING</span>` : ""}
               ${isLN ? `<span class="pill pill-foreign">LUAR NEGERI</span>` : ""}
               ${tagsLN.slice(0, 2).map(t => `<span class="pill pill-foreign">${escapeHtml(t)}</span>`).join("")}
@@ -481,11 +505,13 @@
       const mainEl = document.getElementById("main-content");
       const labelTab = aktifTab === "hari_ini"
         ? "Hari Ini"
-        : aktifTab === "terpenting"
-          ? "Terpenting"
-          : aktifTab === "luar_negeri"
-            ? "Luar Negeri"
-            : "7 Hari Terakhir";
+        : aktifTab === "kemarin"
+          ? "Kemarin"
+          : aktifTab === "terpenting"
+            ? "Terpenting"
+            : aktifTab === "luar_negeri"
+              ? "Luar Negeri"
+              : "7 Hari Terakhir";
       const suffixIsu = kataIsu ? ` • Kata: "${escapeHtml(kataIsu)}"` : "";
 
       if (id === "semua") {
