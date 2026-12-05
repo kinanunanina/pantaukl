@@ -7,7 +7,7 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; }
-    header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
     header h1 { font-size: 1.25rem; font-weight: 700; }
     header .meta { font-size: 0.85rem; color: #94a3b8; }
 
@@ -21,7 +21,11 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .view-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .view-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
     .tab-btn {
       padding: 9px 15px;
       border-radius: 8px;
@@ -34,6 +38,8 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
+      white-space: nowrap;
+      flex-shrink: 0;
       transition: all 0.15s;
     }
     .tab-btn:hover { background: #f8fafc; border-color: #94a3b8; }
@@ -92,6 +98,30 @@
       border-radius: 3px;
     }
 
+    .mobile-kl-bar {
+      display: none;
+      max-width: 1320px;
+      margin: 10px auto 0;
+      padding: 0 12px;
+    }
+    .mobile-kl-bar label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 4px;
+    }
+    .mobile-kl-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #0f172a;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
     .tab-hint-row { max-width: 1320px; margin: 8px auto 0; padding: 0 16px; }
     .tab-hint { font-size: 0.82rem; color: #64748b; }
 
@@ -110,7 +140,7 @@
 
     .main { flex: 1; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; padding: 24px; overflow-y: auto; max-height: 80vh; }
     .main-header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #e2e8f0; padding-bottom: 16px; margin-bottom: 20px; gap: 12px; flex-wrap: wrap; }
-    .main-header h2 { font-size: 1.3rem; }
+    .main-header h2 { font-size: 1.3rem; line-height: 1.3; }
     .btn-web { display: inline-block; padding: 7px 14px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-size: 0.85rem; border: 1px solid #cbd5e1; }
     .btn-web:hover { background: #e2e8f0; }
 
@@ -133,10 +163,65 @@
     .rilis-desc { font-size: 0.88rem; color: #475569; line-height: 1.5; }
     .empty { color: #64748b; padding: 40px 0; text-align: center; }
 
+    /* Tampilan khusus layar HP / Tablet kecil */
     @media (max-width: 768px) {
-      .container { flex-direction: column; }
-      .sidebar, .main { width: 100%; max-height: none; }
-      .issue-search-wrap { max-width: none; width: 100%; }
+      header { padding: 14px 16px; }
+      header h1 { font-size: 1.08rem; }
+      header .meta { font-size: 0.78rem; }
+
+      .view-tabs-bar {
+        margin-top: 12px;
+        padding: 0 12px;
+        gap: 10px;
+      }
+      .view-tabs {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px;
+        scrollbar-width: none;
+      }
+      .view-tabs::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        padding: 8px 12px;
+        font-size: 0.82rem;
+      }
+
+      .issue-search-wrap {
+        min-width: 0;
+        max-width: none;
+        width: 100%;
+      }
+      .issue-search-wrap input {
+        font-size: 16px; /* mencegah auto-zoom di iOS/Android */
+      }
+
+      .mobile-kl-bar { display: block; }
+      .tab-hint-row { padding: 0 12px; margin-top: 6px; }
+      .tab-hint { font-size: 0.78rem; }
+
+      .container {
+        flex-direction: column;
+        padding: 0 12px;
+        margin-top: 10px;
+        gap: 12px;
+      }
+      .sidebar { display: none; }
+      .main {
+        width: 100%;
+        max-height: none;
+        padding: 16px;
+        border-radius: 10px;
+      }
+      .main-header {
+        padding-bottom: 12px;
+        margin-bottom: 14px;
+      }
+      .main-header h2 { font-size: 1.08rem; }
+      .rilis-card { padding: 13px; margin-bottom: 10px; }
+      .rilis-title { font-size: 0.98rem; }
+      .rilis-desc { font-size: 0.84rem; }
     }
   </style>
 </head>
@@ -166,19 +251,24 @@
     </div>
 
     <div class="issue-search-wrap">
-      <input type="text" id="search-isu" placeholder="Cari kata / isu di semua rilis (misal: papua, tarif, beras)..." />
+      <input type="text" id="search-isu" placeholder="Cari kata / isu (misal: papua, tarif, beras)..." />
       <button type="button" class="clear-issue-btn" id="clear-isu-btn" title="Hapus pencarian kata" onclick="resetSearchIsu()">✕</button>
     </div>
   </div>
 
+  <div class="mobile-kl-bar">
+    <label for="mobile-kl-select">Filter Kementerian / Lembaga / BUMN:</label>
+    <select id="mobile-kl-select" class="mobile-kl-select"></select>
+  </div>
+
   <div class="tab-hint-row">
-    <div class="tab-hint" id="tab-hint">Menampilkan seluruh rilis 7 hari terakhir • Klik K/L di kiri untuk melihat per instansi</div>
+    <div class="tab-hint" id="tab-hint">Menampilkan seluruh rilis 7 hari terakhir</div>
   </div>
 
   <div class="container">
     <aside class="sidebar">
       <div class="search-box">
-        <input type="text" id="search-kl" placeholder="Cari nama kementerian / lembaga..." />
+        <input type="text" id="search-kl" placeholder="Cari nama kementerian / lembaga / BUMN..." />
       </div>
       <div class="kl-list" id="kl-list"></div>
     </aside>
@@ -350,7 +440,7 @@
       }
       hintEl.textContent = kataIsu
         ? `${dasar} • Pencarian kata: "${kataIsu}"`
-        : `${dasar} • Klik K/L di kiri untuk melihat per instansi`;
+        : dasar;
     }
 
     function pilihTab(tab) {
@@ -389,16 +479,27 @@
         tampilkanRilis(aktifKlId);
       } catch (e) {
         document.getElementById("last-updated").textContent = "Menunggu data / sedang build...";
-        document.getElementById("main-content").innerHTML = `<div class="empty">Data rilis belum terbaca (${escapeHtml(e.message)}). Pastikan workflow Update Rilis KL dan Pages build sudah selesai centang hijau, lalu tekan Ctrl + F5.</div>`;
+        document.getElementById("main-content").innerHTML = `<div class="empty">Data rilis belum terbaca (${escapeHtml(e.message)}). Pastikan workflow Update Rilis KL dan build halaman sudah selesai centang hijau, lalu refresh halaman.</div>`;
       }
     }
 
     function renderSidebar(filter = "") {
       const listEl = document.getElementById("kl-list");
+      const mobileSelect = document.getElementById("mobile-kl-select");
       listEl.innerHTML = "";
+      mobileSelect.innerHTML = "";
       const q = (filter || "").toLowerCase();
 
       const totalTersaring = semuaInstansi.reduce((acc, item) => acc + hitungRilisKl(item).length, 0);
+
+      // Opsi "Semua K/L" di dropdown mobile
+      const optSemua = document.createElement("option");
+      optSemua.value = "semua";
+      optSemua.textContent = `Semua K/L & BUMN (${totalTersaring})`;
+      optSemua.selected = aktifKlId === "semua";
+      mobileSelect.appendChild(optSemua);
+
+      // Item "Semua K/L" di sidebar desktop
       const semuaDiv = document.createElement("div");
       semuaDiv.className = "kl-item" + (aktifKlId === "semua" ? " active" : "");
       const subLabel = kataIsu
@@ -431,6 +532,15 @@
         .forEach(kl => {
           const jumlahTersaring = hitungRilisKl(kl).length;
           if (kataIsu && jumlahTersaring === 0 && aktifKlId !== kl.id) return;
+
+          // Tambah ke dropdown mobile
+          const opt = document.createElement("option");
+          opt.value = kl.id;
+          opt.textContent = `${kl.nama} (${jumlahTersaring})`;
+          opt.selected = aktifKlId === kl.id;
+          mobileSelect.appendChild(opt);
+
+          // Tambah ke sidebar desktop
           const div = document.createElement("div");
           div.className = "kl-item" + (aktifKlId === kl.id ? " active" : "");
           div.innerHTML = `
@@ -549,6 +659,11 @@
     }
 
     document.getElementById("search-kl").addEventListener("input", (e) => renderSidebar(e.target.value));
+    document.getElementById("mobile-kl-select").addEventListener("change", (e) => {
+      aktifKlId = e.target.value;
+      renderSidebar(document.getElementById("search-kl").value);
+      tampilkanRilis(aktifKlId);
+    });
     document.getElementById("search-isu").addEventListener("input", (e) => {
       kataIsu = e.target.value.trim();
       document.getElementById("clear-isu-btn").classList.toggle("visible", kataIsu.length > 0);
