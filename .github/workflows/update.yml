@@ -11,6 +11,7 @@ permissions:
 jobs:
   update-rilis:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Ambil kode terbaru
         uses: actions/checkout@v4
