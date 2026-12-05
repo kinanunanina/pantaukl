@@ -1,5 +1,110 @@
 [
   {
+    "id": "kemenko-polkam",
+    "nama": "Kemenko Politik dan Keamanan",
+    "kategori": "Politik & Keamanan",
+    "web": "https://polkam.go.id/",
+    "feed": "https://polkam.go.id/feed/"
+  },
+  {
+    "id": "kemenko-kumham-imipas",
+    "nama": "Kemenko Hukum, HAM, Imigrasi, dan Pemasyarakatan",
+    "kategori": "Hukum & HAM",
+    "web": "https://kemenkoyankumham.go.id/",
+    "feed": "https://kemenkoyankumham.go.id/feed/"
+  },
+  {
+    "id": "ekon",
+    "nama": "Kemenko Perekonomian",
+    "kategori": "Ekonomi & Keuangan",
+    "web": "https://www.ekon.go.id/publikasi",
+    "feed": "https://www.ekon.go.id/rss"
+  },
+  {
+    "id": "kemenko-pmk",
+    "nama": "Kemenko Pembangunan Manusia dan Kebudayaan",
+    "kategori": "Sosial & Budaya",
+    "web": "https://www.kemenkopmk.go.id/",
+    "feed": "https://www.kemenkopmk.go.id/feed/"
+  },
+  {
+    "id": "kemenko-infra",
+    "nama": "Kemenko Infrastruktur dan Pembangunan Kewilayahan",
+    "kategori": "Infrastruktur & Wilayah",
+    "web": "https://kemenkoinfra.go.id/",
+    "feed": "https://kemenkoinfra.go.id/feed/"
+  },
+  {
+    "id": "kemenko-pangan",
+    "nama": "Kemenko Pangan",
+    "kategori": "Pangan & Pertanian",
+    "web": "https://kemenkopangan.go.id/",
+    "feed": "https://kemenkopangan.go.id/feed/"
+  },
+  {
+    "id": "kemenko-pemberdayaan",
+    "nama": "Kemenko Pemberdayaan Masyarakat",
+    "kategori": "Sosial & Pemberdayaan",
+    "web": "https://kemenkopm.go.id/",
+    "feed": "https://kemenkopm.go.id/feed/"
+  },
+  {
+    "id": "kemensetneg",
+    "nama": "Kementerian Sekretariat Negara",
+    "kategori": "Pemerintahan",
+    "web": "https://www.setneg.go.id/",
+    "feed": "https://www.setneg.go.id/feed/"
+  },
+  {
+    "id": "kemendagri",
+    "nama": "Kementerian Dalam Negeri",
+    "kategori": "Pemerintahan",
+    "web": "https://www.kemendagri.go.id/",
+    "feed": "https://www.kemendagri.go.id/feed/"
+  },
+  {
+    "id": "kemlu",
+    "nama": "Kementerian Luar Negeri",
+    "kategori": "Politik & Luar Negeri",
+    "web": "https://kemlu.go.id/portal/id/list/siaran_pers",
+    "feed": "https://kemlu.go.id/portal/id/rss/siaran_pers"
+  },
+  {
+    "id": "kemhan",
+    "nama": "Kementerian Pertahanan",
+    "kategori": "Pertahanan & Keamanan",
+    "web": "https://www.kemhan.go.id/",
+    "feed": "https://www.kemhan.go.id/feed/"
+  },
+  {
+    "id": "kemenag",
+    "nama": "Kementerian Agama",
+    "kategori": "Sosial & Keagamaan",
+    "web": "https://kemenag.go.id/",
+    "feed": "https://kemenag.go.id/feed/"
+  },
+  {
+    "id": "kemenkum",
+    "nama": "Kementerian Hukum",
+    "kategori": "Hukum & Perizinan",
+    "web": "https://www.kemenkum.go.id/",
+    "feed": "https://www.kemenkum.go.id/feed/"
+  },
+  {
+    "id": "kemenham",
+    "nama": "Kementerian Hak Asasi Manusia",
+    "kategori": "Hukum & HAM",
+    "web": "https://www.kemenham.go.id/",
+    "feed": "https://www.kemenham.go.id/feed/"
+  },
+  {
+    "id": "kemenimipas",
+    "nama": "Kementerian Imigrasi dan Pemasyarakatan",
+    "kategori": "Hukum & Keimigrasian",
+    "web": "https://www.kemenimipas.go.id/",
+    "feed": "https://www.kemenimipas.go.id/feed/"
+  },
+  {
     "id": "kemenkeu",
     "nama": "Kementerian Keuangan",
     "kategori": "Ekonomi & Keuangan",
@@ -7,17 +112,29 @@
     "feed": "https://www.kemenkeu.go.id/rss"
   },
   {
-    "id": "bi",
-    "nama": "Bank Indonesia",
-    "kategori": "Ekonomi & Keuangan",
-    "web": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Default.aspx",
-    "feed": "https://www.bi.go.id/id/rss/news-release.xml"
+    "id": "kemendikdasmen",
+    "nama": "Kementerian Pendidikan Dasar dan Menengah",
+    "kategori": "Pendidikan",
+    "web": "https://kemendikdasmen.go.id/",
+    "feed": "https://kemendikdasmen.go.id/feed/"
   },
   {
-    "id": "bmkg",
-    "nama": "BMKG",
-    "kategori": "Kebencanaan & Cuaca",
-    "web": "https://www.bmkg.go.id/press-release/",
-    "feed": "https://www.bmkg.go.id/feed/"
-  }
-]
+    "id": "kemdiktisaintek",
+    "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "kategori": "Pendidikan & Riset",
+    "web": "https://kemdiktisaintek.go.id/",
+    "feed": "https://kemdiktisaintek.go.id/feed/"
+  },
+  {
+    "id": "kemenbud",
+    "nama": "Kementerian Kebudayaan",
+    "kategori": "Sosial & Budaya",
+    "web": "https://www.kemenbud.go.id/",
+    "feed": "https://www.kemenbud.go.id/feed/"
+  },
+  {
+    "id": "kemenkes",
+    "nama": "Kementerian Kesehatan",
+    "kategori": "Kesehatan",
+    "web": "https://www.kemkes.go.id/",
+    "feed": "https://www.kemkes.go.id/feed/"
