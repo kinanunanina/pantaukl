@@ -104,6 +104,13 @@ def ambil_google_news(query, max_item=12):
 
 def ambil_rilis_kl(kl):
     rilis = []
+    nama = kl.get("nama", "").strip()
+    web = kl.get("web", "").strip()
+    domain = urllib.parse.urlparse(web).netloc.lower() if web else ""
+    if domain.startswith("www."):
+        domain_bersih = domain[4:]
+    else:
+        domain_bersih = domain
 
     # 1. Coba RSS resmi jika ada
     if kl.get("feed"):
@@ -115,17 +122,15 @@ def ambil_rilis_kl(kl):
         except Exception as e:
             print(f"[Info] Feed {kl.get('id')} gagal: {e}")
 
-    # 2. Jalur utama/cadangan via Google News berdasarkan kata kunci resmi & domain
-    if not rilis:
-        kunci = kl.get("query") or kl.get("nama") or ""
-        if kl.get("web"):
-            domain = urllib.parse.urlparse(kl["web"]).netloc
-            if domain and not domain.startswith("www."):
-                kunci = f'"{kl.get("nama", "")}" OR site:{domain}'
-            elif domain:
-                kunci = f'"{kl.get("nama", "")}" OR site:{domain}'
-        if kunci:
-            rilis = ambil_google_news(kunci, max_item=12)
+    # 2. Prioritaskan kanal berita / siaran pers langsung di domain resmi K/L
+    if not rilis and domain_bersih:
+        query_situs = f'site:{domain_bersih} (berita OR "siaran pers" OR publikasi OR rilis OR news)'
+        rilis = ambil_google_news(query_situs, max_item=12)
+
+    # 3. Cadangan jika domain resmi K/L jarang terindeks: cari pemberitaan resmi instansi tersebut
+    if not rilis and nama:
+        query_umum = f'"{nama}" ("siaran pers" OR berita OR rilis)'
+        rilis = ambil_google_news(query_umum, max_item=10)
 
     rilis.sort(key=lambda x: x["timestamp"], reverse=True)
     return rilis
