@@ -19,13 +19,9 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
-    .view-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .view-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
     .tab-btn {
       padding: 9px 15px;
       border-radius: 8px;
@@ -41,16 +37,9 @@
       transition: all 0.15s;
     }
     .tab-btn:hover { background: #f8fafc; border-color: #94a3b8; }
-    .tab-btn.active {
-      background: #0f172a;
-      color: #fff;
-      border-color: #0f172a;
-    }
-    .tab-btn.urgent.active {
-      background: #b91c1c;
-      border-color: #b91c1c;
-      color: #fff;
-    }
+    .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .tab-btn.urgent.active { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+    .tab-btn.foreign.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
     .tab-count {
       background: rgba(15, 23, 42, 0.08);
       color: inherit;
@@ -58,16 +47,48 @@
       padding: 1px 7px;
       border-radius: 999px;
     }
-    .tab-btn.active .tab-count {
-      background: rgba(255, 255, 255, 0.2);
-      color: #fff;
-    }
-    .tab-hint {
-      font-size: 0.82rem;
-      color: #64748b;
-    }
+    .tab-btn.active .tab-count { background: rgba(255, 255, 255, 0.2); color: #fff; }
 
-    .container { display: flex; max-width: 1320px; margin: 14px auto 24px; gap: 20px; padding: 0 16px; min-height: 76vh; }
+    .issue-search-wrap {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      min-width: 260px;
+      max-width: 420px;
+      position: relative;
+    }
+    .issue-search-wrap input {
+      width: 100%;
+      padding: 9px 34px 9px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #fff;
+      font-size: 0.9rem;
+      color: #0f172a;
+    }
+    .issue-search-wrap input:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .clear-issue-btn {
+      position: absolute;
+      right: 8px;
+      background: transparent;
+      border: none;
+      color: #64748b;
+      font-size: 0.95rem;
+      cursor: pointer;
+      padding: 2px 6px;
+      display: none;
+    }
+    .clear-issue-btn.visible { display: inline-block; }
+    .clear-issue-btn:hover { color: #0f172a; }
+
+    .tab-hint-row { max-width: 1320px; margin: 8px auto 0; padding: 0 16px; }
+    .tab-hint { font-size: 0.82rem; color: #64748b; }
+
+    .container { display: flex; max-width: 1320px; margin: 12px auto 24px; gap: 20px; padding: 0 16px; min-height: 76vh; }
     .sidebar { width: 340px; flex-shrink: 0; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; flex-direction: column; overflow: hidden; max-height: 80vh; }
     .search-box { padding: 12px; border-bottom: 1px solid #e2e8f0; background: #f8fafc; }
     .search-box input { width: 100%; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.9rem; }
@@ -89,12 +110,14 @@
     .rilis-card { padding: 16px; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 12px; transition: border-color 0.15s; }
     .rilis-card:hover { border-color: #93c5fd; }
     .rilis-card.is-urgent { border-left: 4px solid #dc2626; }
+    .rilis-card.is-foreign { border-left: 4px solid #1d4ed8; }
     .rilis-meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
     .rilis-time { font-size: 0.8rem; color: #2563eb; font-weight: 600; }
     .tag-group { display: flex; gap: 6px; flex-wrap: wrap; }
     .pill { font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
     .pill-today { background: #dcfce7; color: #166534; }
     .pill-urgent { background: #fee2e2; color: #991b1b; }
+    .pill-foreign { background: #dbeafe; color: #1e40af; }
     .pill-topic { background: #f1f5f9; color: #334155; font-weight: 600; }
     .rilis-title { font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; line-height: 1.4; }
     .rilis-title a { color: #0f172a; text-decoration: none; }
@@ -105,6 +128,7 @@
     @media (max-width: 768px) {
       .container { flex-direction: column; }
       .sidebar, .main { width: 100%; max-height: none; }
+      .issue-search-wrap { max-width: none; width: 100%; }
     }
   </style>
 </head>
@@ -125,14 +149,25 @@
       <button type="button" class="tab-btn urgent" id="tab-terpenting" onclick="pilihTab('terpenting')">
         TERPENTING <span class="tab-count" id="count-terpenting">0</span>
       </button>
+      <button type="button" class="tab-btn foreign" id="tab-luar-negeri" onclick="pilihTab('luar_negeri')">
+        LUAR NEGERI <span class="tab-count" id="count-luar-negeri">0</span>
+      </button>
     </div>
+
+    <div class="issue-search-wrap">
+      <input type="text" id="search-isu" placeholder="Cari isu / berita lintas K/L (misal: papua, tarif, beras)..." />
+      <button type="button" class="clear-issue-btn" id="clear-isu-btn" title="Hapus pencarian isu" onclick="resetSearchIsu()">✕</button>
+    </div>
+  </div>
+
+  <div class="tab-hint-row">
     <div class="tab-hint" id="tab-hint">Menampilkan seluruh rilis 7 hari terakhir • Klik K/L di kiri untuk melihat per instansi</div>
   </div>
 
   <div class="container">
     <aside class="sidebar">
       <div class="search-box">
-        <input type="text" id="search-kl" placeholder="Cari kementerian / lembaga..." />
+        <input type="text" id="search-kl" placeholder="Cari nama kementerian / lembaga..." />
       </div>
       <div class="kl-list" id="kl-list"></div>
     </aside>
@@ -146,6 +181,7 @@
     let semuaInstansi = [];
     let aktifKlId = "semua";
     let aktifTab = "semua";
+    let kataIsu = "";
 
     const KATA_PRIORITAS_CADANGAN = [
       "perppu", "peraturan pemerintah", "permen", "peraturan menteri", "keputusan",
@@ -165,6 +201,14 @@
       "festival", "lomba", "buka puasa", "halal bihalal", "ramah tamah", "apel pagi"
     ];
 
+    const KATA_LN_CADANGAN = [
+      "singapura", "singapore", "china", "tiongkok", "rrc", "amerika serikat",
+      "asia tenggara", "asean", "asia", "malaysia", "thailand", "vietnam",
+      "filipina", "brunei", "jepang", "korea selatan", "india", "australia",
+      "diplomasi", "bilateral", "multilateral", "duta besar", "dubes", "menlu",
+      "perjanjian internasional", "nota kesepahaman", "mou", "ekspor", "impor"
+    ];
+
     function cekHariIni(r) {
       if (typeof r.hari_ini === "boolean") return r.hari_ini;
       if (!r.timestamp) return false;
@@ -180,49 +224,7 @@
     function cekTerpenting(r) {
       if (typeof r.terpenting === "boolean") return r.terpenting;
       if (typeof r.skor_prioritas === "number") return r.skor_prioritas >= 3;
-      const teks = `${r.judul || ""} ${r.ringkasan || ""}`.toLowerCase();
-      const adaPenting = KATA_PRIORITAS_CADANGAN.some(k => teks.includes(k));
-      const hanyaSeremonial = !adaPenting && POLA_SEREMONIAL_CADANGAN.some(p => teks.includes(p));
-      return adaPenting && !hanyaSeremonial;
-    }
-
-    function cocokTab(r) {
-      if (aktifTab === "hari_ini") return cekHariIni(r);
-      if (aktifTab === "terpenting") return cekTerpenting(r);
-      return true;
-    }
-
-    function hitungRilisKl(kl) {
-      return (kl.rilis || []).filter(cocokTab);
-    }
-
-    function updateTabCounts() {
-      let totalSemua = 0;
-      let totalHariIni = 0;
-      let totalTerpenting = 0;
-
-      semuaInstansi.forEach(kl => {
-        (kl.rilis || []).forEach(r => {
-          totalSemua += 1;
-          if (cekHariIni(r)) totalHariIni += 1;
-          if (cekTerpenting(r)) totalTerpenting += 1;
-        });
-      });
-
-      document.getElementById("count-semua").textContent = totalSemua;
-      document.getElementById("count-hari-ini").textContent = totalHariIni;
-      document.getElementById("count-terpenting").textContent = totalTerpenting;
-    }
-
-    function updateTabHint() {
-      const hintEl = document.getElementById("tab-hint");
-      if (aktifTab === "hari_ini") {
-        hintEl.textContent = "Menampilkan rilis yang terbit HARI INI • Klik K/L di kiri untuk menyaring per instansi";
-      } else if (aktifTab === "terpenting") {
-        hintEl.textContent = "Menampilkan isu kebijakan, regulasi, ekonomi, hukum & kebencanaan (seremonial diprioritaskan ke bawah)";
-      } else {
-        hintEl.textContent = "Menampilkan seluruh rilis 7 hari terakhir • Klik K/L di kiri untuk melihat per instansi";
-      }
+      const teks = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""}`.toLowerCase(); const adaPenting = KATA_PRIORITAS_CADANGAN.some(k => teks.includes(k)); const hanyaSeremonial = !adaPenting && POLA_SEREMONIAL_CADANGAN.some(p => teks.includes(p)); return adaPenting && !hanyaSeremonial; }  function cekLuarNegeri(r) { if (typeof r.luar_negeri === "boolean") return r.luar_negeri; if (typeof r.skor_ln === "number") return r.skor_ln >= 3; const teks = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""}`.toLowerCase(); return KATA_LN_CADANGAN.some(k => teks.includes(k)); }  function cocokIsu(r, namaKl = "") { if (!kataIsu) return true; const q = kataIsu.toLowerCase(); const tagGabung = [ ...(Array.isArray(r.tag_isu) ? r.tag_isu : []), ...(Array.isArray(r.tag_ln) ? r.tag_ln : []) ].join(" "); const sumber = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""} ${tagGabung} ${namaKl}`.toLowerCase(); return sumber.includes(q); }  function cocokTabDanIsu(r, namaKl = "") { if (aktifTab === "hari_ini" && !cekHariIni(r)) return false; if (aktifTab === "terpenting" && !cekTerpenting(r)) return false; if (aktifTab === "luar_negeri" && !cekLuarNegeri(r)) return false; return cocokIsu(r, namaKl); }  function hitungRilisKl(kl) { return (kl.rilis \vert{}\vert{} []).filter(r => cocokTabDanIsu(r, kl.nama)); }  function updateTabCounts() { let totalSemua = 0; let totalHariIni = 0; let totalTerpenting = 0; let totalLuarNegeri = 0;  semuaInstansi.forEach(kl => { (kl.rilis \vert{}\vert{} []).forEach(r => { if (!cocokIsu(r, kl.nama)) return; totalSemua += 1; if (cekHariIni(r)) totalHariIni += 1; if (cekTerpenting(r)) totalTerpenting += 1; if (cekLuarNegeri(r)) totalLuarNegeri += 1; }); });  document.getElementById("count-semua").textContent = totalSemua; document.getElementById("count-hari-ini").textContent = totalHariIni; document.getElementById("count-terpenting").textContent = totalTerpenting; document.getElementById("count-luar-negeri").textContent = totalLuarNegeri; }  function updateTabHint() { const hintEl = document.getElementById("tab-hint"); let dasar = ""; if (aktifTab === "hari_ini") { dasar = "Menampilkan rilis yang terbit HARI INI"; } else if (aktifTab === "terpenting") { dasar = "Menampilkan isu kebijakan, regulasi, ekonomi, hukum & kebencanaan"; } else if (aktifTab === "luar_negeri") { dasar = "Menampilkan rilis & kebijakan luar negeri (prioritas Asia Tenggara, Singapura, China, AS & Asia)"; } else { dasar = "Menampilkan seluruh rilis 7 hari terakhir"; } hintEl.textContent = kataIsu ? `${dasar} • Filter kata kunci: "${kataIsu}"` : `${dasar} • Klik K/L di kiri untuk melihat per instansi`;
     }
 
     function pilihTab(tab) {
@@ -230,6 +232,18 @@
       document.getElementById("tab-semua").classList.toggle("active", tab === "semua");
       document.getElementById("tab-hari-ini").classList.toggle("active", tab === "hari_ini");
       document.getElementById("tab-terpenting").classList.toggle("active", tab === "terpenting");
+      document.getElementById("tab-luar-negeri").classList.toggle("active", tab === "luar_negeri");
+      updateTabHint();
+      renderSidebar(document.getElementById("search-kl").value);
+      tampilkanRilis(aktifKlId);
+    }
+
+    function resetSearchIsu() {
+      const input = document.getElementById("search-isu");
+      input.value = "";
+      kataIsu = "";
+      document.getElementById("clear-isu-btn").classList.remove("visible");
+      updateTabCounts();
       updateTabHint();
       renderSidebar(document.getElementById("search-kl").value);
       tampilkanRilis(aktifKlId);
@@ -260,11 +274,15 @@
       const totalTersaring = semuaInstansi.reduce((acc, item) => acc + hitungRilisKl(item).length, 0);
       const semuaDiv = document.createElement("div");
       semuaDiv.className = "kl-item" + (aktifKlId === "semua" ? " active" : "");
-      const subLabel = aktifTab === "hari_ini"
-        ? "Seluruh rilis hari ini"
-        : aktifTab === "terpenting"
-          ? "Seluruh isu terpenting"
-          : "Seluruh rilis sepekan terakhir";
+      const subLabel = kataIsu
+        ? `Cocok dengan "${kataIsu}"`
+        : aktifTab === "hari_ini"
+          ? "Seluruh rilis hari ini"
+          : aktifTab === "terpenting"
+            ? "Seluruh isu terpenting"
+            : aktifTab === "luar_negeri"
+              ? "Seluruh isu luar negeri"
+              : "Seluruh rilis sepekan terakhir";
       semuaDiv.innerHTML = `
         <div>
           <div class="kl-name">Semua K/L (Gabungan)</div>
@@ -283,6 +301,7 @@
         .filter(k => k.nama.toLowerCase().includes(q) || k.kategori.toLowerCase().includes(q))
         .forEach(kl => {
           const jumlahTersaring = hitungRilisKl(kl).length;
+          if (kataIsu && jumlahTersaring === 0 && aktifKlId !== kl.id) return;
           const div = document.createElement("div");
           div.className = "kl-item" + (aktifKlId === kl.id ? " active" : "");
           div.innerHTML = `
@@ -304,26 +323,41 @@
     function renderKartuRilis(r, sertakanInstansi = false) {
       const isHariIni = cekHariIni(r);
       const isPenting = cekTerpenting(r);
-      const tags = Array.isArray(r.tag_isu) ? r.tag_isu : [];
+      const isLN = cekLuarNegeri(r);
+      const tagsIsu = Array.isArray(r.tag_isu) ? r.tag_isu : [];
+      const tagsLN = Array.isArray(r.tag_ln) ? r.tag_ln : [];
       const waktuPrefix = sertakanInstansi ? `${r.instansi} • ` : "";
 
+      const kelasKartu = isLN && aktifTab === "luar_negeri"
+        ? "is-foreign"
+        : (isPenting ? "is-urgent" : "");
+
       return `
-        <div class="rilis-card ${isPenting ? "is-urgent" : ""}">
+        <div class="rilis-card ${kelasKartu}">
           <div class="rilis-meta-row">
             <div class="rilis-time">${waktuPrefix}${r.tanggal}</div>
             <div class="tag-group">
               ${isHariIni ? `<span class="pill pill-today">HARI INI</span>` : ""}
               ${isPenting ? `<span class="pill pill-urgent">TERPENTING</span>` : ""}
-              ${tags.slice(0, 2).map(t => `<span class="pill pill-topic">${t}</span>`).join("")}
+              ${isLN ? `<span class="pill pill-foreign">LUAR NEGERI</span>` : ""}
+              ${tagsLN.slice(0, 2).map(t => `<span class="pill pill-foreign">${t}</span>`).join("")}
+              ${tagsIsu.slice(0, 2).map(t => `<span class="pill pill-topic">${t}</span>`).join("")}
             </div>
           </div>
-          <div class="rilis-title"><a href="${r.link}" target="_blank" rel="noopener">${r.judul}</a></div>
-          ${r.ringkasan ? `<div class="rilis-desc">${r.ringkasan}</div>` : ""}
+          <div class="rilis-title"><a href="${r.link}" target="_blank" rel="noopener">${r.judul}</a></div>${r.ringkasan ? `<div class="rilis-desc">${r.ringkasan}</div>` : ""}
         </div>
       `;
     }
 
     function urutkanItem(arr) {
+      if (aktifTab === "luar_negeri") {
+        return [...arr].sort((a, b) => {
+          const skorA = typeof a.skor_ln === "number" ? a.skor_ln : (cekLuarNegeri(a) ? 3 : 0);
+          const skorB = typeof b.skor_ln === "number" ? b.skor_ln : (cekLuarNegeri(b) ? 3 : 0);
+          if (skorB !== skorA) return skorB - skorA;
+          return (b.timestamp || 0) - (a.timestamp || 0);
+        });
+      }
       if (aktifTab === "terpenting") {
         return [...arr].sort((a, b) => {
           const skorA = typeof a.skor_prioritas === "number" ? a.skor_prioritas : (cekTerpenting(a) ? 3 : 0);
@@ -341,7 +375,10 @@
         ? "Hari Ini"
         : aktifTab === "terpenting"
           ? "Terpenting"
-          : "7 Hari Terakhir";
+          : aktifTab === "luar_negeri"
+            ? "Luar Negeri"
+            : "7 Hari Terakhir";
+      const suffixIsu = kataIsu ? ` • Kata kunci: "${kataIsu}"` : "";
 
       if (id === "semua") {
         let gabungan = [];
@@ -351,11 +388,11 @@
         gabungan = urutkanItem(gabungan);
         mainEl.innerHTML = `
           <div class="main-header">
-            <div><h2>Semua Kementerian & Lembaga — ${labelTab} (${gabungan.length} Rilis)</h2></div>
+            <div><h2>Semua Kementerian & Lembaga — ${labelTab}${suffixIsu} (${gabungan.length} Rilis)</h2></div>
           </div>
           ${gabungan.length
             ? gabungan.map(r => renderKartuRilis(r, true)).join("")
-            : `<div class="empty">Belum ada rilis yang cocok untuk filter ${labelTab}.</div>`}
+            : `<div class="empty">Belum ada rilis yang cocok untuk filter ${labelTab}${suffixIsu}.</div>`}
         `;
         return;
       }
@@ -367,18 +404,9 @@
         <div class="main-header">
           <div>
             <h2>${kl.nama}</h2>
-            <div class="kl-cat">${kl.kategori} • ${daftar.length} rilis (${labelTab})</div>
+            <div class="kl-cat">${kl.kategori} •${daftar.length} rilis (${labelTab}${suffixIsu})</div>
           </div>
           <a href="${kl.web}" target="_blank" rel="noopener" class="btn-web">Buka Situs Resmi ↗</a>
         </div>
         ${daftar.length
-          ? daftar.map(r => renderKartuRilis(r, false)).join("")
-          : `<div class="empty">Tidak ada rilis untuk ${kl.nama} pada filter ${labelTab}.</div>`}
-      `;
-    }
-
-    document.getElementById("search-kl").addEventListener("input", (e) => renderSidebar(e.target.value));
-    muatData();
-  </script>
-</body>
-</html>
+          ? daftar.map(r => renderKartuRilis(r
