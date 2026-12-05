@@ -53,8 +53,8 @@
       display: flex;
       align-items: center;
       flex: 1;
-      min-width: 260px;
-      max-width: 420px;
+      min-width: 270px;
+      max-width: 440px;
       position: relative;
     }
     .issue-search-wrap input {
@@ -84,6 +84,13 @@
     }
     .clear-issue-btn.visible { display: inline-block; }
     .clear-issue-btn:hover { color: #0f172a; }
+
+    mark.hit {
+      background: #fef08a;
+      color: #0f172a;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
 
     .tab-hint-row { max-width: 1320px; margin: 8px auto 0; padding: 0 16px; }
     .tab-hint { font-size: 0.82rem; color: #64748b; }
@@ -155,8 +162,8 @@
     </div>
 
     <div class="issue-search-wrap">
-      <input type="text" id="search-isu" placeholder="Cari isu / berita lintas K/L (misal: papua, tarif, beras)..." />
-      <button type="button" class="clear-issue-btn" id="clear-isu-btn" title="Hapus pencarian isu" onclick="resetSearchIsu()">✕</button>
+      <input type="text" id="search-isu" placeholder="Cari kata / isu di semua rilis (misal: papua, tarif, beras)..." />
+      <button type="button" class="clear-issue-btn" id="clear-isu-btn" title="Hapus pencarian kata" onclick="resetSearchIsu()">✕</button>
     </div>
   </div>
 
@@ -173,7 +180,7 @@
     </aside>
 
     <main class="main" id="main-content">
-      <div class="empty">Pilih instansi di sebelah kiri untuk melihat rilis 7 hari terakhir.</div>
+      <div class="empty">Memuat data rilis...</div>
     </main>
   </div>
 
@@ -209,6 +216,34 @@
       "perjanjian internasional", "nota kesepahaman", "mou", "ekspor", "impor"
     ];
 
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeRegex(str) {
+      return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function sorotKata(teks) {
+      const aman = escapeHtml(teks);
+      if (!kataIsu) return aman;
+      const tokens = kataIsu.trim().split(/\s+/).filter(Boolean).map(escapeRegex);
+      if (!tokens.length) return aman;
+      const regex = new RegExp(`(${tokens.join("|")})`, "gi");
+      return aman.replace(regex, `<mark class="hit">$1</mark>`);
+    }
+
+    function ambilDaftarRilisKl(kl) {
+      if (!kl) return [];
+      if (Array.isArray(kl.rilis)) return kl.rilis;
+      if (Array.isArray(kl.items)) return kl.items;
+      return [];
+    }
+
     function cekHariIni(r) {
       if (typeof r.hari_ini === "boolean") return r.hari_ini;
       if (!r.timestamp) return false;
@@ -224,7 +259,79 @@
     function cekTerpenting(r) {
       if (typeof r.terpenting === "boolean") return r.terpenting;
       if (typeof r.skor_prioritas === "number") return r.skor_prioritas >= 3;
-      const teks = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""}`.toLowerCase(); const adaPenting = KATA_PRIORITAS_CADANGAN.some(k => teks.includes(k)); const hanyaSeremonial = !adaPenting && POLA_SEREMONIAL_CADANGAN.some(p => teks.includes(p)); return adaPenting && !hanyaSeremonial; }  function cekLuarNegeri(r) { if (typeof r.luar_negeri === "boolean") return r.luar_negeri; if (typeof r.skor_ln === "number") return r.skor_ln >= 3; const teks = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""}`.toLowerCase(); return KATA_LN_CADANGAN.some(k => teks.includes(k)); }  function cocokIsu(r, namaKl = "") { if (!kataIsu) return true; const q = kataIsu.toLowerCase(); const tagGabung = [ ...(Array.isArray(r.tag_isu) ? r.tag_isu : []), ...(Array.isArray(r.tag_ln) ? r.tag_ln : []) ].join(" "); const sumber = `${r.judul || ""} ${r.ringkasan \vert{}\vert{} ""} ${tagGabung} ${namaKl}`.toLowerCase(); return sumber.includes(q); }  function cocokTabDanIsu(r, namaKl = "") { if (aktifTab === "hari_ini" && !cekHariIni(r)) return false; if (aktifTab === "terpenting" && !cekTerpenting(r)) return false; if (aktifTab === "luar_negeri" && !cekLuarNegeri(r)) return false; return cocokIsu(r, namaKl); }  function hitungRilisKl(kl) { return (kl.rilis \vert{}\vert{} []).filter(r => cocokTabDanIsu(r, kl.nama)); }  function updateTabCounts() { let totalSemua = 0; let totalHariIni = 0; let totalTerpenting = 0; let totalLuarNegeri = 0;  semuaInstansi.forEach(kl => { (kl.rilis \vert{}\vert{} []).forEach(r => { if (!cocokIsu(r, kl.nama)) return; totalSemua += 1; if (cekHariIni(r)) totalHariIni += 1; if (cekTerpenting(r)) totalTerpenting += 1; if (cekLuarNegeri(r)) totalLuarNegeri += 1; }); });  document.getElementById("count-semua").textContent = totalSemua; document.getElementById("count-hari-ini").textContent = totalHariIni; document.getElementById("count-terpenting").textContent = totalTerpenting; document.getElementById("count-luar-negeri").textContent = totalLuarNegeri; }  function updateTabHint() { const hintEl = document.getElementById("tab-hint"); let dasar = ""; if (aktifTab === "hari_ini") { dasar = "Menampilkan rilis yang terbit HARI INI"; } else if (aktifTab === "terpenting") { dasar = "Menampilkan isu kebijakan, regulasi, ekonomi, hukum & kebencanaan"; } else if (aktifTab === "luar_negeri") { dasar = "Menampilkan rilis & kebijakan luar negeri (prioritas Asia Tenggara, Singapura, China, AS & Asia)"; } else { dasar = "Menampilkan seluruh rilis 7 hari terakhir"; } hintEl.textContent = kataIsu ? `${dasar} • Filter kata kunci: "${kataIsu}"` : `${dasar} • Klik K/L di kiri untuk melihat per instansi`;
+      const teks = `${r.judul || ""} ${r.ringkasan || ""}`.toLowerCase();
+      const adaPenting = KATA_PRIORITAS_CADANGAN.some(k => teks.includes(k));
+      const hanyaSeremonial = !adaPenting && POLA_SEREMONIAL_CADANGAN.some(p => teks.includes(p));
+      return adaPenting && !hanyaSeremonial;
+    }
+
+    function cekLuarNegeri(r) {
+      if (typeof r.luar_negeri === "boolean") return r.luar_negeri;
+      if (typeof r.skor_ln === "number") return r.skor_ln >= 3;
+      const teks = `${r.judul || ""} ${r.ringkasan || ""}`.toLowerCase();
+      return KATA_LN_CADANGAN.some(k => teks.includes(k));
+    }
+
+    function cocokIsu(r, namaKl = "") {
+      if (!kataIsu) return true;
+      const tokens = kataIsu.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      if (!tokens.length) return true;
+      const tagGabung = [
+        ...(Array.isArray(r.tag_isu) ? r.tag_isu : []),
+        ...(Array.isArray(r.tag_ln) ? r.tag_ln : [])
+      ].join(" ");
+      const sumber = `${r.judul || ""} ${r.ringkasan || ""} ${tagGabung} ${namaKl}`.toLowerCase();
+      return tokens.every(t => sumber.includes(t));
+    }
+
+    function cocokTabDanIsu(r, namaKl = "") {
+      if (aktifTab === "hari_ini" && !cekHariIni(r)) return false;
+      if (aktifTab === "terpenting" && !cekTerpenting(r)) return false;
+      if (aktifTab === "luar_negeri" && !cekLuarNegeri(r)) return false;
+      return cocokIsu(r, namaKl);
+    }
+
+    function hitungRilisKl(kl) {
+      return ambilDaftarRilisKl(kl).filter(r => cocokTabDanIsu(r, kl.nama));
+    }
+
+    function updateTabCounts() {
+      let totalSemua = 0;
+      let totalHariIni = 0;
+      let totalTerpenting = 0;
+      let totalLuarNegeri = 0;
+
+      semuaInstansi.forEach(kl => {
+        ambilDaftarRilisKl(kl).forEach(r => {
+          if (!cocokIsu(r, kl.nama)) return;
+          totalSemua += 1;
+          if (cekHariIni(r)) totalHariIni += 1;
+          if (cekTerpenting(r)) totalTerpenting += 1;
+          if (cekLuarNegeri(r)) totalLuarNegeri += 1;
+        });
+      });
+
+      document.getElementById("count-semua").textContent = totalSemua;
+      document.getElementById("count-hari-ini").textContent = totalHariIni;
+      document.getElementById("count-terpenting").textContent = totalTerpenting;
+      document.getElementById("count-luar-negeri").textContent = totalLuarNegeri;
+    }
+
+    function updateTabHint() {
+      const hintEl = document.getElementById("tab-hint");
+      let dasar = "";
+      if (aktifTab === "hari_ini") {
+        dasar = "Menampilkan rilis yang terbit HARI INI";
+      } else if (aktifTab === "terpenting") {
+        dasar = "Menampilkan isu kebijakan, regulasi, ekonomi, hukum & kebencanaan";
+      } else if (aktifTab === "luar_negeri") {
+        dasar = "Menampilkan rilis & kebijakan luar negeri (prioritas Asia Tenggara, Singapura, China, AS & Asia)";
+      } else {
+        dasar = "Menampilkan seluruh rilis 7 hari terakhir";
+      }
+      hintEl.textContent = kataIsu
+        ? `${dasar} • Pencarian kata: "${kataIsu}"`
+        : `${dasar} • Klik K/L di kiri untuk melihat per instansi`;
     }
 
     function pilihTab(tab) {
@@ -252,24 +359,24 @@
     async function muatData() {
       try {
         const res = await fetch("data_rilis.json?t=" + Date.now());
-        if (!res.ok) throw new Error("Data belum tersedia");
+        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
-        document.getElementById("last-updated").textContent = "Diperbarui: " + data.terakhir_diperbarui;
-        semuaInstansi = data.instansi || [];
+        document.getElementById("last-updated").textContent = "Diperbarui: " + (data.terakhir_diperbarui || "Baru saja");
+        semuaInstansi = Array.isArray(data.instansi) ? data.instansi : [];
         updateTabCounts();
         updateTabHint();
-        renderSidebar();
-        tampilkanRilis("semua");
+        renderSidebar(document.getElementById("search-kl").value);
+        tampilkanRilis(aktifKlId);
       } catch (e) {
-        document.getElementById("last-updated").textContent = "Menunggu penarikan data pertama...";
-        document.getElementById("main-content").innerHTML = `<div class="empty">Data rilis belum ditarik. Jalankan workflow di tab Actions terlebih dahulu.</div>`;
+        document.getElementById("last-updated").textContent = "Menunggu data / sedang build...";
+        document.getElementById("main-content").innerHTML = `<div class="empty">Data rilis belum terbaca (${escapeHtml(e.message)}). Pastikan workflow Update Rilis KL dan Pages build sudah selesai centang hijau, lalu tekan Ctrl + F5.</div>`;
       }
     }
 
     function renderSidebar(filter = "") {
       const listEl = document.getElementById("kl-list");
       listEl.innerHTML = "";
-      const q = filter.toLowerCase();
+      const q = (filter || "").toLowerCase();
 
       const totalTersaring = semuaInstansi.reduce((acc, item) => acc + hitungRilisKl(item).length, 0);
       const semuaDiv = document.createElement("div");
@@ -286,7 +393,7 @@
       semuaDiv.innerHTML = `
         <div>
           <div class="kl-name">Semua K/L (Gabungan)</div>
-          <div class="kl-cat">${subLabel}</div>
+          <div class="kl-cat">${escapeHtml(subLabel)}</div>
         </div>
         <span class="badge">${totalTersaring}</span>
       `;
@@ -298,7 +405,7 @@
       listEl.appendChild(semuaDiv);
 
       semuaInstansi
-        .filter(k => k.nama.toLowerCase().includes(q) || k.kategori.toLowerCase().includes(q))
+        .filter(k => (k.nama || "").toLowerCase().includes(q) || (k.kategori || "").toLowerCase().includes(q))
         .forEach(kl => {
           const jumlahTersaring = hitungRilisKl(kl).length;
           if (kataIsu && jumlahTersaring === 0 && aktifKlId !== kl.id) return;
@@ -306,8 +413,8 @@
           div.className = "kl-item" + (aktifKlId === kl.id ? " active" : "");
           div.innerHTML = `
             <div>
-              <div class="kl-name">${kl.nama}</div>
-              <div class="kl-cat">${kl.kategori}</div>
+              <div class="kl-name">${escapeHtml(kl.nama)}</div>
+              <div class="kl-cat">${escapeHtml(kl.kategori || "")}</div>
             </div>
             <span class="badge">${jumlahTersaring}</span>
           `;
@@ -326,7 +433,7 @@
       const isLN = cekLuarNegeri(r);
       const tagsIsu = Array.isArray(r.tag_isu) ? r.tag_isu : [];
       const tagsLN = Array.isArray(r.tag_ln) ? r.tag_ln : [];
-      const waktuPrefix = sertakanInstansi ? `${r.instansi} • ` : "";
+      const waktuPrefix = sertakanInstansi ? `${escapeHtml(r.instansi)} • ` : "";
 
       const kelasKartu = isLN && aktifTab === "luar_negeri"
         ? "is-foreign"
@@ -335,16 +442,17 @@
       return `
         <div class="rilis-card ${kelasKartu}">
           <div class="rilis-meta-row">
-            <div class="rilis-time">${waktuPrefix}${r.tanggal}</div>
+            <div class="rilis-time">${waktuPrefix}${escapeHtml(r.tanggal || "Terbaru")}</div>
             <div class="tag-group">
               ${isHariIni ? `<span class="pill pill-today">HARI INI</span>` : ""}
               ${isPenting ? `<span class="pill pill-urgent">TERPENTING</span>` : ""}
               ${isLN ? `<span class="pill pill-foreign">LUAR NEGERI</span>` : ""}
-              ${tagsLN.slice(0, 2).map(t => `<span class="pill pill-foreign">${t}</span>`).join("")}
-              ${tagsIsu.slice(0, 2).map(t => `<span class="pill pill-topic">${t}</span>`).join("")}
+              ${tagsLN.slice(0, 2).map(t => `<span class="pill pill-foreign">${escapeHtml(t)}</span>`).join("")}
+              ${tagsIsu.slice(0, 2).map(t => `<span class="pill pill-topic">${escapeHtml(t)}</span>`).join("")}
             </div>
           </div>
-          <div class="rilis-title"><a href="${r.link}" target="_blank" rel="noopener">${r.judul}</a></div>${r.ringkasan ? `<div class="rilis-desc">${r.ringkasan}</div>` : ""}
+          <div class="rilis-title"><a href="${escapeHtml(r.link || "#")}" target="_blank" rel="noopener">${sorotKata(r.judul)}</a></div>
+          ${r.ringkasan ? `<div class="rilis-desc">${sorotKata(r.ringkasan)}</div>` : ""}
         </div>
       `;
     }
@@ -378,7 +486,7 @@
           : aktifTab === "luar_negeri"
             ? "Luar Negeri"
             : "7 Hari Terakhir";
-      const suffixIsu = kataIsu ? ` • Kata kunci: "${kataIsu}"` : "";
+      const suffixIsu = kataIsu ? ` • Kata: "${escapeHtml(kataIsu)}"` : "";
 
       if (id === "semua") {
         let gabungan = [];
@@ -403,10 +511,28 @@
       mainEl.innerHTML = `
         <div class="main-header">
           <div>
-            <h2>${kl.nama}</h2>
-            <div class="kl-cat">${kl.kategori} •${daftar.length} rilis (${labelTab}${suffixIsu})</div>
+            <h2>${escapeHtml(kl.nama)}</h2>
+            <div class="kl-cat">${escapeHtml(kl.kategori || "")} • ${daftar.length} rilis (${labelTab}${suffixIsu})</div>
           </div>
-          <a href="${kl.web}" target="_blank" rel="noopener" class="btn-web">Buka Situs Resmi ↗</a>
+          ${kl.web ? `<a href="${escapeHtml(kl.web)}" target="_blank" rel="noopener" class="btn-web">Buka Situs Resmi ↗</a>` : ""}
         </div>
         ${daftar.length
-          ? daftar.map(r => renderKartuRilis(r
+          ? daftar.map(r => renderKartuRilis(r, false)).join("")
+          : `<div class="empty">Tidak ada rilis untuk ${escapeHtml(kl.nama)} pada filter ${labelTab}${suffixIsu}.</div>`}
+      `;
+    }
+
+    document.getElementById("search-kl").addEventListener("input", (e) => renderSidebar(e.target.value));
+    document.getElementById("search-isu").addEventListener("input", (e) => {
+      kataIsu = e.target.value.trim();
+      document.getElementById("clear-isu-btn").classList.toggle("visible", kataIsu.length > 0);
+      updateTabCounts();
+      updateTabHint();
+      renderSidebar(document.getElementById("search-kl").value);
+      tampilkanRilis(aktifKlId);
+    });
+
+    muatData();
+  </script>
+</body>
+</html>
