@@ -172,7 +172,7 @@ def ambil_konten(url):
     with urllib.request.urlopen(req, timeout=12) as resp:
         return resp.read()
 
-def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
+def ekstrak_rss(xml_bytes, nama_kl="", max_item=20):
     hasil = []
     if not xml_bytes:
         return hasil
@@ -203,11 +203,12 @@ def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
                     ringkasan = bersihkan_teks(child.text)[:260]
 
         dt = parse_tanggal(tgl_raw)
-        if wajib_7_hari and dt and dt < BATAS_7_HARI:
+        # Ketat: tolak item tanpa tanggal atau lebih lama dari 7 hari
+        if not dt or dt < BATAS_7_HARI:
             continue
 
-        hari_ini = bool(dt and dt >= AWAL_HARI_INI)
-        kemarin = bool(dt and AWAL_KEMARIN <= dt < AWAL_HARI_INI)
+        hari_ini = bool(dt >= AWAL_HARI_INI)
+        kemarin = bool(AWAL_KEMARIN <= dt < AWAL_HARI_INI)
         skor, terpenting, tag_isu = nilai_prioritas(judul, ringkasan)
         luar_negeri, skor_ln, tag_ln = deteksi_luar_negeri(judul, ringkasan, nama_kl)
 
@@ -215,8 +216,8 @@ def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
             hasil.append({
                 "judul": judul,
                 "link": link,
-                "tanggal": dt.strftime("%d %b %Y, %H:%M WIB") if dt else "Terbaru",
-                "timestamp": int(dt.timestamp()) if dt else int(SEKARANG.timestamp()),
+                "tanggal": dt.strftime("%d %b %Y, %H:%M WIB"),
+                "timestamp": int(dt.timestamp()),
                 "hari_ini": hari_ini,
                 "kemarin": kemarin,
                 "terpenting": terpenting,
@@ -229,11 +230,12 @@ def ekstrak_rss(xml_bytes, nama_kl="", max_item=15, wajib_7_hari=True):
             })
     return hasil
 
-def ambil_google_news(query, nama_kl="", max_item=12):
-    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=id&gl=ID&ceid=ID:id"
+def ambil_google_news(query, nama_kl="", max_item=15):
+    query_7d = f"{query} when:7d"
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query_7d)}&hl=id&gl=ID&ceid=ID:id"
     try:
         xml_data = ambil_konten(url)
-        return ekstrak_rss(xml_data, nama_kl=nama_kl, max_item=max_item, wajib_7_hari=False)
+        return ekstrak_rss(xml_data, nama_kl=nama_kl, max_item=max_item)
     except Exception as e:
         print(f"[Info] Google News gagal ({query}): {e}")
         return []
@@ -248,19 +250,17 @@ def ambil_rilis_kl(kl):
     if kl.get("feed"):
         try:
             xml_data = ambil_konten(kl["feed"])
-            rilis = ekstrak_rss(xml_data, nama_kl=nama, max_item=15, wajib_7_hari=True)
-            if not rilis:
-                rilis = ekstrak_rss(xml_data, nama_kl=nama, max_item=10, wajib_7_hari=False)
+            rilis = ekstrak_rss(xml_data, nama_kl=nama, max_item=20)
         except Exception as e:
             print(f"[Info] Feed {kl.get('id')} gagal: {e}")
 
     if not rilis and domain_bersih:
         query_situs = f'site:{domain_bersih} (berita OR "siaran pers" OR publikasi OR rilis OR news)'
-        rilis = ambil_google_news(query_situs, nama_kl=nama, max_item=12)
+        rilis = ambil_google_news(query_situs, nama_kl=nama, max_item=15)
 
     if not rilis and nama:
         query_umum = f'"{nama}" ("siaran pers" OR berita OR rilis)'
-        rilis = ambil_google_news(query_umum, nama_kl=nama, max_item=10)
+        rilis = ambil_google_news(query_umum, nama_kl=nama, max_item=12)
 
     rilis.sort(key=lambda x: (x["skor_prioritas"], x["timestamp"]), reverse=True)
     return rilis
