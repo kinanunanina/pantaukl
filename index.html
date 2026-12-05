@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Rilis K/L — Pantauan 7 Hari Terakhir</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header h1 { font-size: 1.25rem; font-weight: 700; }
+    header .meta { font-size: 0.85rem; color: #94a3b8; }
+    .container { display: flex; max-width: 1320px; margin: 20px auto; gap: 20px; padding: 0 16px; min-height: 78vh; }
+    .sidebar { width: 340px; flex-shrink: 0; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; flex-direction: column; overflow: hidden; max-height: 82vh; }
+    .search-box { padding: 12px; border-bottom: 1px solid #e2e8f0; background: #f8fafc; }
+    .search-box input { width: 100%; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.9rem; }
+    .kl-list { overflow-y: auto; flex: 1; }
+    .kl-item { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.15s; }
+    .kl-item:hover { background: #f8fafc; }
+    .kl-item.active { background: #eff6ff; border-left: 4px solid #2563eb; font-weight: 600; }
+    .kl-name { font-size: 0.92rem; }
+    .kl-cat { font-size: 0.75rem; color: #64748b; margin-top: 2px; font-weight: 400; }
+    .badge { background: #e2e8f0; color: #334155; font-size: 0.78rem; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+    .kl-item.active .badge { background: #2563eb; color: #fff; }
+    .main { flex: 1; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; padding: 24px; overflow-y: auto; max-height: 82vh; }
+    .main-header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #e2e8f0; padding-bottom: 16px; margin-bottom: 20px; gap: 12px; flex-wrap: wrap; }
+    .main-header h2 { font-size: 1.3rem; }
+    .btn-web { display: inline-block; padding: 7px 14px; background: #f1f5f9; color: #0f172a; text-decoration: none; border-radius: 6px; font-size: 0.85rem; border: 1px solid #cbd5e1; }
+    .btn-web:hover { background: #e2e8f0; }
+    .rilis-card { padding: 16px; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 12px; transition: border-color 0.15s; }
+    .rilis-card:hover { border-color: #93c5fd; }
+    .rilis-time { font-size: 0.8rem; color: #2563eb; font-weight: 600; margin-bottom: 6px; }
+    .rilis-title { font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; line-height: 1.4; }
+    .rilis-title a { color: #0f172a; text-decoration: none; }
+    .rilis-title a:hover { color: #2563eb; text-decoration: underline; }
+    .rilis-desc { font-size: 0.88rem; color: #475569; line-height: 1.5; }
+    .empty { color: #64748b; padding: 40px 0; text-align: center; }
+    @media (max-width: 768px) {
+      .container { flex-direction: column; }
+      .sidebar, .main { width: 100%; max-height: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Radar Rilis Pemerintah (7 Hari Terakhir)</h1>
+    <div class="meta" id="last-updated">Memuat data...</div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="search-box">
+        <input type="text" id="search-kl" placeholder="Cari kementerian / lembaga..." />
+      </div>
+      <div class="kl-list" id="kl-list"></div>
+    </aside>
+
+    <main class="main" id="main-content">
+      <div class="empty">Pilih instansi di sebelah kiri untuk melihat rilis 7 hari terakhir.</div>
+    </main>
+  </div>
+
+  <script>
+    let semuaInstansi = [];
+    let aktifId = "semua";
+
+    async function muatData() {
+      try {
+        const res = await fetch("data_rilis.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Data belum tersedia");
+        const data = await res.json();
+        document.getElementById("last-updated").textContent = "Diperbarui: " + data.terakhir_diperbarui;
+        semuaInstansi = data.instansi || [];
+        renderSidebar();
+        tampilkanRilis("semua");
+      } catch (e) {
+        document.getElementById("last-updated").textContent = "Menunggu penarikan data pertama...";
+        document.getElementById("main-content").innerHTML = `<div class="empty">Data rilis belum ditarik. Jalankan workflow di tab Actions terlebih dahulu.</div>`;
+      }
+    }
+
+    function renderSidebar(filter = "") {
+      const listEl = document.getElementById("kl-list");
+      listEl.innerHTML = "";
+      const q = filter.toLowerCase();
+
+      const totalSemua = semuaInstansi.reduce((acc, item) => acc + item.jumlah_rilis, 0);
+      const semuaDiv = document.createElement("div");
+      semuaDiv.className = "kl-item" + (aktifId === "semua" ? " active" : "");
+      semuaDiv.innerHTML = `
+        <div>
+          <div class="kl-name">Semua K/L (Gabungan)</div>
+          <div class="kl-cat">Seluruh rilis sepekan terakhir</div>
+        </div>
+        <span class="badge">${totalSemua}</span>
+      `;
+      semuaDiv.onclick = () => { aktifId = "semua"; renderSidebar(document.getElementById("search-kl").value); tampilkanRilis("semua"); };
+      listEl.appendChild(semuaDiv);
+
+      semuaInstansi
+        .filter(k => k.nama.toLowerCase().includes(q) || k.kategori.toLowerCase().includes(q))
+        .forEach(kl => {
+          const div = document.createElement("div");
+          div.className = "kl-item" + (aktifId === kl.id ? " active" : "");
+          div.innerHTML = `
+            <div>
+              <div class="kl-name">${kl.nama}</div>
+              <div class="kl-cat">${kl.kategori}</div>
+            </div>
+            <span class="badge">${kl.jumlah_rilis}</span>
+          `;
+          div.onclick = () => { aktifId = kl.id; renderSidebar(document.getElementById("search-kl").value); tampilkanRilis(kl.id); };
+          listEl.appendChild(div);
+        });
+    }
+
+    function tampilkanRilis(id) {
+      const mainEl = document.getElementById("main-content");
+      if (id === "semua") {
+        let gabungan = [];
+        semuaInstansi.forEach(kl => {
+          kl.rilis.forEach(r => gabungan.push({ ...r, instansi: kl.nama }));
+        });
+        gabungan.sort((a, b) => b.timestamp - a.timestamp);
+        mainEl.innerHTML = `
+          <div class="main-header">
+            <div><h2>Semua Kementerian & Lembaga (${gabungan.length} Rilis)</h2></div>
+          </div>
+          ${gabungan.length ? gabungan.map(r => `
+            <div class="rilis-card">
+              <div class="rilis-time">${r.instansi} • ${r.tanggal}</div>
+              <div class="rilis-title"><a href="${r.link}" target="_blank" rel="noopener">${r.judul}</a></div>
+              ${r.ringkasan ? `<div class="rilis-desc">${r.ringkasan}</div>` : ""}
+            </div>
+          `).join("") : `<div class="empty">Belum ada rilis dalam 7 hari terakhir.</div>`}
+        `;
+        return;
+      }
+
+      const kl = semuaInstansi.find(k => k.id === id);
+      if (!kl) return;
+      mainEl.innerHTML = `
+        <div class="main-header">
+          <div>
+            <h2>${kl.nama}</h2>
+            <div class="kl-cat">${kl.kategori} • ${kl.jumlah_rilis} rilis dalam 7 hari terakhir</div>
+          </div>
+          <a href="${kl.web}" target="_blank" rel="noopener" class="btn-web">Buka Situs Resmi ↗</a>
+        </div>
+        ${kl.rilis.length ? kl.rilis.map(r => `
+          <div class="rilis-card">
+            <div class="rilis-time">${r.tanggal}</div>
+            <div class="rilis-title"><a href="${r.link}" target="_blank" rel="noopener">${r.judul}</a></div>
+            ${r.ringkasan ? `<div class="rilis-desc">${r.ringkasan}</div>` : ""}
+          </div>
+        `).join("") : `<div class="empty">Tidak ada rilis baru terdeteksi dalam 7 hari terakhir.</div>`}
+      `;
+    }
+
+    document.getElementById("search-kl").addEventListener("input", (e) => renderSidebar(e.target.value));
+    muatData();
+  </script>
+</body>
+</html>
