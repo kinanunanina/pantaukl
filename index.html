@@ -98,28 +98,33 @@
       border-radius: 3px;
     }
 
-    .mobile-kl-bar {
+    .mobile-toolbar {
       display: none;
       max-width: 1320px;
       margin: 10px auto 0;
       padding: 0 12px;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
     }
-    .mobile-kl-bar label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #475569;
-      margin-bottom: 4px;
-    }
-    .mobile-kl-select {
-      width: 100%;
-      padding: 10px 12px;
+    .btn-pilih-kl {
+      padding: 9px 14px;
       border-radius: 8px;
-      border: 1px solid #cbd5e1;
-      background: #fff;
-      color: #0f172a;
-      font-size: 0.92rem;
+      border: 1px solid #2563eb;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mobile-aktif-label {
+      font-size: 0.82rem;
       font-weight: 600;
+      color: #334155;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .tab-hint-row { max-width: 1320px; margin: 8px auto 0; padding: 0 16px; }
@@ -127,6 +132,25 @@
 
     .container { display: flex; max-width: 1320px; margin: 12px auto 24px; gap: 20px; padding: 0 16px; min-height: 76vh; }
     .sidebar { width: 340px; flex-shrink: 0; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; display: flex; flex-direction: column; overflow: hidden; max-height: 80vh; }
+    .sidebar-header-mobile {
+      display: none;
+      padding: 12px 14px;
+      border-bottom: 1px solid #e2e8f0;
+      background: #eff6ff;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .sidebar-header-mobile span { font-weight: 700; font-size: 0.92rem; color: #1e3a8a; }
+    .btn-tutup-kl {
+      border: none;
+      background: #dbeafe;
+      color: #1e40af;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
     .search-box { padding: 12px; border-bottom: 1px solid #e2e8f0; background: #f8fafc; }
     .search-box input { width: 100%; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.9rem; }
     .kl-list { overflow-y: auto; flex: 1; }
@@ -163,17 +187,13 @@
     .rilis-desc { font-size: 0.88rem; color: #475569; line-height: 1.5; }
     .empty { color: #64748b; padding: 40px 0; text-align: center; }
 
-    /* Tampilan khusus layar HP / Tablet kecil */
+    /* Mode HP: daftar K/L disembunyikan dulu agar tidak memanjang ke bawah; muncul saat ditekan */
     @media (max-width: 768px) {
       header { padding: 14px 16px; }
       header h1 { font-size: 1.08rem; }
       header .meta { font-size: 0.78rem; }
 
-      .view-tabs-bar {
-        margin-top: 12px;
-        padding: 0 12px;
-        gap: 10px;
-      }
+      .view-tabs-bar { margin-top: 12px; padding: 0 12px; gap: 10px; }
       .view-tabs {
         width: 100%;
         flex-wrap: nowrap;
@@ -183,21 +203,12 @@
         scrollbar-width: none;
       }
       .view-tabs::-webkit-scrollbar { display: none; }
-      .tab-btn {
-        padding: 8px 12px;
-        font-size: 0.82rem;
-      }
+      .tab-btn { padding: 8px 12px; font-size: 0.82rem; }
 
-      .issue-search-wrap {
-        min-width: 0;
-        max-width: none;
-        width: 100%;
-      }
-      .issue-search-wrap input {
-        font-size: 16px; /* mencegah auto-zoom di iOS/Android */
-      }
+      .issue-search-wrap { min-width: 0; max-width: none; width: 100%; }
+      .issue-search-wrap input { font-size: 16px; }
 
-      .mobile-kl-bar { display: block; }
+      .mobile-toolbar { display: flex; }
       .tab-hint-row { padding: 0 12px; margin-top: 6px; }
       .tab-hint { font-size: 0.78rem; }
 
@@ -207,17 +218,29 @@
         margin-top: 10px;
         gap: 12px;
       }
-      .sidebar { display: none; }
+      .sidebar {
+        display: none;
+        width: 100%;
+        max-height: 68vh;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+      }
+      .sidebar.mobile-open {
+        display: flex;
+      }
+      .sidebar-header-mobile {
+        display: flex;
+      }
+      body.mobile-picking-kl .main {
+        display: none;
+      }
+
       .main {
         width: 100%;
         max-height: none;
         padding: 16px;
         border-radius: 10px;
       }
-      .main-header {
-        padding-bottom: 12px;
-        margin-bottom: 14px;
-      }
+      .main-header { padding-bottom: 12px; margin-bottom: 14px; }
       .main-header h2 { font-size: 1.08rem; }
       .rilis-card { padding: 13px; margin-bottom: 10px; }
       .rilis-title { font-size: 0.98rem; }
@@ -256,9 +279,9 @@
     </div>
   </div>
 
-  <div class="mobile-kl-bar">
-    <label for="mobile-kl-select">Filter Kementerian / Lembaga / BUMN:</label>
-    <select id="mobile-kl-select" class="mobile-kl-select"></select>
+  <div class="mobile-toolbar">
+    <button type="button" class="btn-pilih-kl" onclick="toggleMobileKl(true)">☰ Pilih K/L / BUMN</button>
+    <div class="mobile-aktif-label" id="mobile-aktif-label">Semua K/L (Gabungan)</div>
   </div>
 
   <div class="tab-hint-row">
@@ -266,7 +289,11 @@
   </div>
 
   <div class="container">
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar-kl">
+      <div class="sidebar-header-mobile">
+        <span>Pilih Kementerian / Lembaga / BUMN</span>
+        <button type="button" class="btn-tutup-kl" onclick="toggleMobileKl(false)">Tutup</button>
+      </div>
       <div class="search-box">
         <input type="text" id="search-kl" placeholder="Cari nama kementerian / lembaga / BUMN..." />
       </div>
@@ -309,6 +336,30 @@
       "diplomasi", "bilateral", "multilateral", "duta besar", "dubes", "menlu",
       "perjanjian internasional", "nota kesepahaman", "mou", "ekspor", "impor"
     ];
+
+    function toggleMobileKl(buka) {
+      const sidebar = document.getElementById("sidebar-kl");
+      if (buka) {
+        sidebar.classList.add("mobile-open");
+        document.body.classList.add("mobile-picking-kl");
+        const inputKl = document.getElementById("search-kl");
+        if (inputKl) setTimeout(() => inputKl.focus(), 50);
+      } else {
+        sidebar.classList.remove("mobile-open");
+        document.body.classList.remove("mobile-picking-kl");
+      }
+    }
+
+    function updateMobileLabel() {
+      const el = document.getElementById("mobile-aktif-label");
+      if (!el) return;
+      if (aktifKlId === "semua") {
+        el.textContent = "Semua K/L (Gabungan)";
+        return;
+      }
+      const kl = semuaInstansi.find(k => k.id === aktifKlId);
+      el.textContent = kl ? kl.nama : "Semua K/L (Gabungan)";
+    }
 
     function escapeHtml(str) {
       return String(str || "")
@@ -475,6 +526,7 @@
         semuaInstansi = Array.isArray(data.instansi) ? data.instansi : [];
         updateTabCounts();
         updateTabHint();
+        updateMobileLabel();
         renderSidebar(document.getElementById("search-kl").value);
         tampilkanRilis(aktifKlId);
       } catch (e) {
@@ -483,23 +535,22 @@
       }
     }
 
+    function pilihInstansi(id) {
+      aktifKlId = id;
+      updateMobileLabel();
+      toggleMobileKl(false);
+      renderSidebar(document.getElementById("search-kl").value);
+      tampilkanRilis(id);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
     function renderSidebar(filter = "") {
       const listEl = document.getElementById("kl-list");
-      const mobileSelect = document.getElementById("mobile-kl-select");
       listEl.innerHTML = "";
-      mobileSelect.innerHTML = "";
       const q = (filter || "").toLowerCase();
 
       const totalTersaring = semuaInstansi.reduce((acc, item) => acc + hitungRilisKl(item).length, 0);
 
-      // Opsi "Semua K/L" di dropdown mobile
-      const optSemua = document.createElement("option");
-      optSemua.value = "semua";
-      optSemua.textContent = `Semua K/L & BUMN (${totalTersaring})`;
-      optSemua.selected = aktifKlId === "semua";
-      mobileSelect.appendChild(optSemua);
-
-      // Item "Semua K/L" di sidebar desktop
       const semuaDiv = document.createElement("div");
       semuaDiv.className = "kl-item" + (aktifKlId === "semua" ? " active" : "");
       const subLabel = kataIsu
@@ -520,11 +571,7 @@
         </div>
         <span class="badge">${totalTersaring}</span>
       `;
-      semuaDiv.onclick = () => {
-        aktifKlId = "semua";
-        renderSidebar(document.getElementById("search-kl").value);
-        tampilkanRilis("semua");
-      };
+      semuaDiv.onclick = () => pilihInstansi("semua");
       listEl.appendChild(semuaDiv);
 
       semuaInstansi
@@ -533,14 +580,6 @@
           const jumlahTersaring = hitungRilisKl(kl).length;
           if (kataIsu && jumlahTersaring === 0 && aktifKlId !== kl.id) return;
 
-          // Tambah ke dropdown mobile
-          const opt = document.createElement("option");
-          opt.value = kl.id;
-          opt.textContent = `${kl.nama} (${jumlahTersaring})`;
-          opt.selected = aktifKlId === kl.id;
-          mobileSelect.appendChild(opt);
-
-          // Tambah ke sidebar desktop
           const div = document.createElement("div");
           div.className = "kl-item" + (aktifKlId === kl.id ? " active" : "");
           div.innerHTML = `
@@ -550,11 +589,7 @@
             </div>
             <span class="badge">${jumlahTersaring}</span>
           `;
-          div.onclick = () => {
-            aktifKlId = kl.id;
-            renderSidebar(document.getElementById("search-kl").value);
-            tampilkanRilis(kl.id);
-          };
+          div.onclick = () => pilihInstansi(kl.id);
           listEl.appendChild(div);
         });
     }
@@ -659,11 +694,6 @@
     }
 
     document.getElementById("search-kl").addEventListener("input", (e) => renderSidebar(e.target.value));
-    document.getElementById("mobile-kl-select").addEventListener("change", (e) => {
-      aktifKlId = e.target.value;
-      renderSidebar(document.getElementById("search-kl").value);
-      tampilkanRilis(aktifKlId);
-    });
     document.getElementById("search-isu").addEventListener("input", (e) => {
       kataIsu = e.target.value.trim();
       document.getElementById("clear-isu-btn").classList.toggle("visible", kataIsu.length > 0);
