@@ -1,5 +1,5 @@
 {
-  "terakhir_diperbarui": "08 Dec 2026, 15:19 WIB",
+  "terakhir_diperbarui": "08 Dec 2026, 16:40 WIB",
   "instansi": [
     {
       "id": "kemenkeu",
@@ -264,7 +264,7 @@
       "kategori": "Ekonomi & Keuangan",
       "web": "https://www.bi.go.id/",
       "jumlah_rilis": 15,
-      "jumlah_hari_ini": 1,
+      "jumlah_hari_ini": 2,
       "jumlah_kemarin": 7,
       "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 1,
@@ -317,6 +317,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Survei Konsumen November 2026: Keyakinan Konsumen Tetap Terjaga Bank Indonesia"
+        },
+        {
+          "judul": "Histori - Bank Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNdThZTHVCWXhKSGJjZkhMdVBLX0huQ0tWREx0dm96M2IyaEI5alYxQmJabTBhSTh0Q0RfOWxFZzFUMzRwU2NhLTZCVzk1NzUxc3dwVHg3SU9nMUdFb2luS3ZtaVF2c3o5WlJGNWtyemVqVWFXSGpjM3JmNjRXaFBoYTZYTDlOWHZFaFByZmFDcHVGWERTYzFfTWN6aWMwQmpCenJkNjhrNVQtUEl6b3JGSldQR0o3OFVoQkZVY1U0X04tTlMtS0lGVDBJTTFmSjZUWmM0VE5aZFFZcm1PWFpOODNpNFFJSERQV2dJNmtXbThSdUJBSGg0bzNNczQ4Q3g1dWd2c1ptTFRsSHJYVHJZWllyZzV1Y0liQ2xFQmdWWXZEb3p4SVJNNnRmT1JkcEZ6T3hGdmNITHJzdDFtUzVoTHNGSDFFLVZlWWlzSGxOMDNVcHZfQ1c1ZTZmeC1OVjQ1TTg3R09ra09YUmpkc3l0ZUJZRVZRWWx2UTZqX0lXeUJOLUp4Z2NINndHejcxbTByMVE?oc=5",
+          "tanggal": "08 Dec 2026, 07:27 WIB",
+          "timestamp": 1796689679,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Histori Bank Indonesia"
         },
         {
           "judul": "Perkembangan Ekonomi Keuangan dan Kerja Sama Internasional (PEKKI) Edisi 2026 - Bank Indonesia",
@@ -422,21 +437,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Cadangan Devisa November 2026 Meningkat Bank Indonesia"
-        },
-        {
-          "judul": "Histori - Bank Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNcmtUSEhlS0VzdFZnMi1EV0xZaG05bUNHRlRLOG9OcXRlZmVFUllSZW00VE9oblFKd0lrQlpObGF1c014YUlRaDlWMTJJRFFWb3NySWVWMzhGRnAzbDBJREZEQzFIblJiN19SN3RjSk85WHJ1bW01VTk5Y3VabXpfdVNSdHk3U0RtcVRtajBQWU1UMjlkTGlSbzY3dWhKRmxVbk0zalRIOFlUOGFFazJKRjVaWEkxUHBGR1JnZ1o2YmMzMHdSc0xTMjB2bWxfYVh6My12cXVvMDlUQVpPRkJRYW1DNHZ1UDRxbzRxT0dDbDFlNXRVa3lfTmc2OUFUMTJGNHN2bzJnYUpEZmc0VFpMNjJsZy1MNW1OTkpSTW5yMzVyZmZaTThiRXZ5YnhtOHdKZUR0b0NkN3lleXpJSjhwdmZqaUlGemtHTi1TRGxmak9NWlkwZlktNTFBeFdCU2Qxc1ZNM3FiTEZPS0gtUEh5b3I1QnFwTTMtTmZVSVZZbGdPZ29WbGtfdVdZVGRhcG9UQ2VuQmd3RHgzZU0w?oc=5",
-          "tanggal": "06 Dec 2026, 21:57 WIB",
-          "timestamp": 1796569062,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Histori Bank Indonesia"
         },
         {
           "judul": "Auction Result Announcement of Bank Indonesia Rupiah Securities, December 4th 2026 - Bank Indonesia",
@@ -982,8 +982,8 @@
         {
           "judul": "Moscow - Portal Kemlu",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUs2RFcta0NMTnhTRk1fWmRwdDVmTnZqeFA3UEJxaUhwVGtleFNkOWg0a3RfUk0yUnctV01CaHl5VTU0enVWc29KRVdERVJTemxrblZ3S3VmdnNEVE92T1dvT3NRSUVpM3BleFdNc3p3dDU3LUZZOWZRQ2dXSXVUeUlkcU5rMWZnOGItNFBBdGRkeFd5MVlId3FJeFc3NGlqOFgwQjRNX05Ia0xlT2tpTkI3WE9pUzZpVkN6a1ROcFpFbFlCZFVvWUpLSQ?oc=5",
-          "tanggal": "08 Dec 2026, 14:15 WIB",
-          "timestamp": 1796714152,
+          "tanggal": "08 Dec 2026, 10:39 WIB",
+          "timestamp": 1796701149,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -2097,15 +2097,15 @@
       "web": "https://www.bmkg.go.id/",
       "jumlah_rilis": 15,
       "jumlah_hari_ini": 6,
-      "jumlah_kemarin": 2,
+      "jumlah_kemarin": 1,
       "jumlah_terpenting": 7,
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
           "judul": "Himpunan Mahasiswa Geofisika “Margameru” UI Dalami Sistem Peringatan Dini Gempa dan Tsunami ke BMKG - BMKG",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcEFVeEUtckEzTUJXc1RNUndOWUtocUpSLVp0eWZIWERRVk05dTRFbmZhNzZIS1lIT0dXWkNWaDQ5OF9CclhFdUhzNUJCMzY3VjFfb0RrSUowTzFoNWZnVlUyMV9GUENLcHRkUVZ1alZmM3I0TWpqVUtiRlNEbVRYbDNyTERiYjZTYkhKVUN6VEhvVHBMWFVoQVZjUEV6QUNXRmtjQ3pkZU1aVWRsT0ZxQ3VDRWZ2YUswTEVsOVBIQlBSSC04NUE?oc=5",
-          "tanggal": "07 Dec 2026, 21:00 WIB",
-          "timestamp": 1796652005,
+          "tanggal": "07 Dec 2026, 07:00 WIB",
+          "timestamp": 1796601605,
           "hari_ini": false,
           "kemarin": true,
           "terpenting": true,
@@ -2285,21 +2285,6 @@
           "ringkasan": "71 Tahun STMKG, Menapaki Masa Depan melalui Harmoni Riset, Inovasi, dan Budaya BMKG"
         },
         {
-          "judul": "BMKG Optimalkan Layanan Informasi Cuaca untuk Keselamatan Transportasi saat Nataru - BMKG",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUNnTzJka3A5dGQzMFdFdDRTTlpuZFZrQjNHUVc1Skx0VlR2cnBFSmQzclVaZzVrWENHSGRoSnl2UmNfa01GdjJvRlBiOFVyTXdVTVE1UjF3WmRrdnN4M3BnWnItOFZyb1l6M2czdEx1SzJUUnFGYTF1RzJta3daTDBRWW9FVkZuZll0TE9jUjRqTnBULUZLakdYNTVoOGRpOU5FNkpxRV92OV9KRzJBUDZB?oc=5",
-          "tanggal": "07 Dec 2026, 07:00 WIB",
-          "timestamp": 1796601605,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "BMKG Optimalkan Layanan Informasi Cuaca untuk Keselamatan Transportasi saat Nataru BMKG"
-        },
-        {
           "judul": "BMKG Perkuat Dukungan Informasi MKG untuk Keselamatan dan Perlindungan Masyarakat - BMKG",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjBNdjRoVFVMMVBYV1dfY1Z6ZUlVQlQ5MnhjenNPYVNrYXhsWFdtb2c1aDFrSWdYX2tEajdCa1lhNktVM0JXQnRLeG1xLVRSaXhHQWEwWFNtM3lreVk0ZlFYdUFfTHJkMVFoUXMwZXhYRDFScFVCby1HR1g1Qlh4bzU2SG1jY1ptbG1VZFNPY0VYaTd4clRpdjFoV0lpTzFFVW51VnAtSk9GZDY2cmdOUk8tYUhmVU9L?oc=5",
           "tanggal": "06 Dec 2026, 07:00 WIB",
@@ -2330,6 +2315,21 @@
           "ringkasan": "Stasiun Meteorologi APT Pranoto Samarinda BMKG"
         },
         {
+          "judul": "BMKG Optimalkan Layanan Informasi Cuaca untuk Keselamatan Transportasi saat Nataru - BMKG",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUNnTzJka3A5dGQzMFdFdDRTTlpuZFZrQjNHUVc1Skx0VlR2cnBFSmQzclVaZzVrWENHSGRoSnl2UmNfa01GdjJvRlBiOFVyTXdVTVE1UjF3WmRrdnN4M3BnWnItOFZyb1l6M2czdEx1SzJUUnFGYTF1RzJta3daTDBRWW9FVkZuZll0TE9jUjRqTnBULUZLakdYNTVoOGRpOU5FNkpxRV92OV9KRzJBUDZB?oc=5",
+          "tanggal": "02 Dec 2026, 16:55 WIB",
+          "timestamp": 1796205320,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "BMKG Optimalkan Layanan Informasi Cuaca untuk Keselamatan Transportasi saat Nataru BMKG"
+        },
+        {
           "judul": "DWP BMKG Peringati HUT ke-27, Perkuat Peran Perempuan dan Pemberdayaan Keluarga - BMKG",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEJOS2JGOEhGdVdKWkw5d3ZkVGhmT1YzZjRZUzZFclRrS2xiTTUyam8wa0o3NVhqZDM3LVYtUHdEYTBqREtuMkx2UmNPMHU5N2VQa1ZCdV9TVHJTTmtacEowWnpIWkIwaXMxVmgtdGM3eUtmY0txZk5SeHNwMmRzQlFUbDV3XzlIUmlqVWNCaDJOVmtEbGhnT2haV2JfUEx6Y1ZYT0s2enRJcEZTeUxjLWxXalk?oc=5",
           "tanggal": "08 Dec 2026, 07:00 WIB",
@@ -2351,7 +2351,7 @@
       "nama": "Kepolisian Negara Republik Indonesia (Polri)",
       "kategori": "Pertahanan & Keamanan",
       "web": "https://humas.polri.go.id/",
-      "jumlah_rilis": 7,
+      "jumlah_rilis": 5,
       "jumlah_hari_ini": 0,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 1,
@@ -2421,21 +2421,6 @@
           "ringkasan": "Gelar Cooling System di Desa Sanca, Bhabinkamtibmas Polsek Gantar Ajak Warga Jaga Keamanan Lingkungan DIVISI HUMAS POLRI"
         },
         {
-          "judul": "Kedekatan Polri dan Masyarakat, Regu III Polsek Kelila Sampaikan Pesan Kamtibmas Lewat Patroli Jalan Kaki - DIVISI HUMAS POLRI",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2NwR0VERGF3QWtld0NIZ09POXlDVFlsbVNCWmdVQW4tZEFyUEtjeGp3c2hLUGQzNno2QjNEOVZmYjAydVV6T0RRZEtMMnJXNU5LZ1BOczh6QWFJXy1YLUlnMG14dmk2QmRfSFREWWlvUDN4Y1IwbDRaME1ybGs4d0I1ZVktOXI0Q2lMdlQwWDBBa0FfLW1OenlodTBMc0xYTEJ1eGNyTnhJX2dzaHd1TEZYTE5uU21FTzh5bnRoUE9HTlJ2UjhqTlNldnlUWU94U0ZnZE5QbF9ZaldaVzdERUZoVS0?oc=5",
-          "tanggal": "02 Dec 2026, 22:39 WIB",
-          "timestamp": 1796225980,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Kedekatan Polri dan Masyarakat, Regu III Polsek Kelila Sampaikan Pesan Kamtibmas Lewat Patroli Jalan Kaki DIVISI HUMAS POLRI"
-        },
-        {
           "judul": "Patroli Dini Hari Polsek Pataruman Pantau Jalur Utama, Antisipasi Gangguan Keamanan - DIVISI HUMAS POLRI",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnBBRVFJNDVfWGVCdGhFeVl3U1dwaFhGQ1IzNmF4dC0ydkMwcUFWOTVqVmd6a21LSmJQMDd4bXc4TFh0ZHpaY2RkOE5lNFVGZ0RGM2M5YjQ1WXh2Y2tUZU13ODkxOEh3Nlp6S2h5MmUzd3Q2SUE1ckhOM05uckV6ZkFGNHJQOUlabTlvWkM4R2N2LThmSzd3VlhBTS1QVGVlVG5OSGJRaWdMTTJCSFg2UXNFLUh4Uzh2eWxMdnFLQ0hzSHI4bEJV?oc=5",
           "tanggal": "02 Dec 2026, 22:08 WIB",
@@ -2449,21 +2434,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Patroli Dini Hari Polsek Pataruman Pantau Jalur Utama, Antisipasi Gangguan Keamanan DIVISI HUMAS POLRI"
-        },
-        {
-          "judul": "Dari SPBU hingga Jalur Purwodadi–Pati, Polsek Grobogan Perketat Pengawasan Titik Aktivitas Warga - DIVISI HUMAS POLRI",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0k1RHJIRHhkbjdYekJQLXhJOWRpVW5xVjZnZzlIcmZUZl9nd0RUcllJcnhzZEpET0ZLbzNBTnBfTGowRXlubXVIYV9sSGZfYmdXYTYzaEVDVWJwRE0teHUyZDRGbkFNcThBYXJZbGN0RDc1a3RFTmVMVERIUkl5d1BseExFWmZzdFJYdUxiX0s1RXNlb1hsa0dSelUxQl9wUDF2ckRZVU55QW80UjRBS3BwOV9ibkhleW1FODM2b1BHZnd3MmlqWi1HbVRLSEJGMmpWQnVaRQ?oc=5",
-          "tanggal": "02 Dec 2026, 20:12 WIB",
-          "timestamp": 1796217173,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Dari SPBU hingga Jalur Purwodadi–Pati, Polsek Grobogan Perketat Pengawasan Titik Aktivitas Warga DIVISI HUMAS POLRI"
         }
       ]
     },
@@ -2513,6 +2483,21 @@
           "ringkasan": "Presiden Prabowo Ingatkan Bahaya Korupsi dan Hoaks, Ajak Generasi Muda Pahami Sejarah Bangsa Kementerian Sekretariat Negara"
         },
         {
+          "judul": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi - Kementerian Sekretariat Negara",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGxMMklVd2NLMTk4Y2tsTEc4NlNKUzZ4MFBQajQ2Y0ZodXNCaDdiZ2M2ekhoamRqeUFuU2Q2QUxyRlQ5NXRtZlZ5Tm5qMklid2xLVDJXZGIzaVpRZ2tkTTVvb2luMjItYzRPN0VzUV9lMnZZaE9tSGg4X25OQlZKaW0xTXd6d19wOWhXRXNCN05YVXEwWkl5ZjlJczNlR0Y5SUFn?oc=5",
+          "tanggal": "08 Dec 2026, 15:53 WIB",
+          "timestamp": 1796719990,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi Kementerian Sekretariat Negara"
+        },
+        {
           "judul": "Siswa Pekalongan dan Klaten Ikuti Program Istana untuk Anak Sekolah - Kementerian Sekretariat Negara",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWpLTlNMUFJHOXkxZ3Y1bGlnOWFyU3NVallDQTVrZ1VqdVZ6eDRIWG1IV3lSTWNhTnpGT25ieVQ0SDJvR2RIazRBd1NVRjRnM29JZ01Tb1lsMEFnZTJiclNtRzNZcVhxaDJxaUNHLWxJZV9sa1dzbkRPeFF0MGhFNDR2MVNvUk1iQWRjMF91U2ZCTU5weko1d3lUM0x4YkJwMHNYUHV3?oc=5",
           "tanggal": "08 Dec 2026, 15:14 WIB",
@@ -2543,21 +2528,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Presiden Prabowo Resmikan PSEL Palembang, Ubah Sampah Menjadi Energi Listrik Kementerian Sekretariat Negara"
-        },
-        {
-          "judul": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang - Kementerian Sekretariat Negara",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaERVQVF6aTVnQW9NSm1mckxoMWEzNko2eTdmY05mc0ZoZmY4Rk1GUlZnZ3hXV2phWUtvN0RlQ3piUGtsM2QwNFUxZ0VJQlVyck82Q0hRNGdxakVBWlpxcS1ESURhYXpjSlJqRTV6aTlMakJITm1FRENEMnJKdHZ1Q09LQXJJd3kxalZtbDcyUFVaUVBfUzlqWXlyeGQwV0tiX0l3Yw?oc=5",
-          "tanggal": "08 Dec 2026, 05:43 WIB",
-          "timestamp": 1796683421,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang Kementerian Sekretariat Negara"
         },
         {
           "judul": "Presiden Prabowo Tekankan Semangat Pantang Menyerah kepada Wisudawan UKRI - Kementerian Sekretariat Negara",
@@ -2902,7 +2872,7 @@
           "ringkasan": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia Ekon.go.id"
         },
         {
-          "judul": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia - Ekon.go.id",
+          "judul": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia - - Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ05mb2FIckdxM1MwTEhBU0Y2ajVsQ2pCcFo1XzFxVHFkRWhLaWNBU3dKMFVBYzlOWkJ1NGQ4c0NFLVM0ODNkVXN2X2hMaUNnOW9KaVpQT2ZQcWFqTHE5aEU4cjI3YXZtUHNOOUpab1dmZF80cDBjTGFvY2RyUzFmRGVtakhYa3NpNmgtVF8wd1ZFajZwR2k4REprYzVQQ0FzNzV5a2FTSXNMUS1oX3AtdEo1WDg4RWhLTEJ2Y3VQazZyQVljek1QUmxn?oc=5",
           "tanggal": "03 Dec 2026, 15:07 WIB",
           "timestamp": 1796285270,
@@ -2914,7 +2884,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia Ekon.go.id"
+          "ringkasan": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia - Kementerian Koordinator Bidang Perekonomian Republik Indonesia"
         },
         {
           "judul": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia - - Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
@@ -3451,10 +3421,10 @@
           "ringkasan": "Penguatan Indeks Reformasi Hukum Kemenko Pangan 2026 Kemenko Pangan"
         },
         {
-          "judul": "Harmonisasi Regulasi Program Makan Bergizi Gratis - Kemenko Pangan",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTVdVdk1iMjlsdUduU29lYmVZYkNEWWZPLXB6ODQ1bHcxTUpkcVNJX2F4QmpLZXVJckRONVNQbG84SXdiT2M4eU96Vk13VmRPU081Vmw4enZxMk1BaUNoSDB1U0doVWR6bDJQcEVPbEFMTVg4dm9uazF3UFF4RklCcXVpMA?oc=5",
-          "tanggal": "05 Dec 2026, 04:47 WIB",
-          "timestamp": 1796420833,
+          "judul": "menko-pangan-ajak-generasi- - Kemenko Pangan",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNmMwREotWXEwanJYbjhOMEh6cHF2b1NsUmhSbnp6Tl83dDVETUg3cVRMdm4xUjFCeEZfMHRmZkJBVHM3ZGg5cWZSUVByRGdubTk0Ujk2XzRvdmpWMmZaY1VUbEE2WEZLN2w0ckwtR2NMYmE4cFMyYnlOQlcyYjNfZ3dB?oc=5",
+          "tanggal": "04 Dec 2026, 13:30 WIB",
+          "timestamp": 1796365842,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -3465,7 +3435,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Harmonisasi Regulasi Program Makan Bergizi Gratis Kemenko Pangan"
+          "ringkasan": "menko-pangan-ajak-generasi- Kemenko Pangan"
         },
         {
           "judul": "Menko Pangan Laporkan Progres PSEL kepada Presiden, Percepatan Pembangunan Jadi Arahan Utama - Kemenko Pangan",
@@ -3508,8 +3478,8 @@
       "nama": "Kemenko Pemberdayaan Masyarakat",
       "kategori": "Sosial & Pemberdayaan",
       "web": "https://kemenkopm.go.id/",
-      "jumlah_rilis": 9,
-      "jumlah_hari_ini": 5,
+      "jumlah_rilis": 10,
+      "jumlah_hari_ini": 6,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 4,
       "jumlah_luar_negeri": 0,
@@ -3586,6 +3556,21 @@
           "ringkasan": "Muhaimin Desak Penguatan Perlindungan bagi Pelapor Korupsi Tirto.id"
         },
         {
+          "judul": "Peringati Puncak Hakordia 2026, Kemenko PM Teken Komitmen Zona Integritas bersama KPK-BPKP - tvbangsa.id",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWjl2MW5FdGFrY0VTYW94djNaZmtBaDRFckpDT29hSXd1NkVndWpHeVI5d01nUW5TTGM5SjdCNjROaHc1YW9YbU52SkF3Z2tpejhqZjZXSDJZREIwLXBmcXZuaHFoTnpRNzY5TkQ1WlEwWHpYODJ1cVh0bXVGU0dsM1hETURJbEhaUGsyMXktaE12Tjgxd2lSalpjb3NmeXJfdWdfX3VFS0xuc2Q4dUtRc25Na0NpY042MHVHYUVMZ0tzUmlpWUpPdQ?oc=5",
+          "tanggal": "08 Dec 2026, 15:38 WIB",
+          "timestamp": 1796719092,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Peringati Puncak Hakordia 2026, Kemenko PM Teken Komitmen Zona Integritas bersama KPK-BPKP tvbangsa.id"
+        },
+        {
           "judul": "Muhaimin Kaji Moratorium Penyaluran Pinjol, Soroti Praktik Penagihan yang Merugikan Masyarakat - faktakalbar",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHdlSmJZbTBPWVQwZFZPWTlHa1hIZm52WFIySzVXNnhOLTNxZlJaYkRXcnFSajN5N2Y5SENjeFExaFI5UFhIRFM2cl9Xb3R5bHpyMXZkallRVk5admdNMjNLaXFIaTdWUm5nUGlrNHZKdzdCblNGMzAxWGQwX1NTeFFkbWZELVFLa0RBZW83X2dieENXWkhTdHI3Znk2T2xPMjM3cnFWRm9paHd2elBXeHd4RHh3TW5CYlZlb2JSX1A?oc=5",
           "tanggal": "08 Dec 2026, 15:18 WIB",
@@ -3616,10 +3601,10 @@
           "ringkasan": "Polri Janji Kawal Penanganan Jenazah Korban Kerusuhan di Papua, Siap Fasilitasi Pemulangan ke Daerah Asal - Medius News Medius News"
         },
         {
-          "judul": "Menteri Maman Fokuskan Kebijakan UMKM 2027 pada Pembiayaan dan Akses Pasar - InvestorTrust",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1FISlZMS1g2d0NFMnlTNFhoRWxwR1paZDN2YWhCWWdoaDVNOU1iMG5BUmFGTWRuVHhOX0hxNGZDbXFQSzMxWV9yd2dTUXpRMEZhTzJMNkdjNkpvdlJVLVcxRmFxc1A4b1hnalZXSWVuZ1FVMFFBaXJXbkd3enRwSWdZbzZicnhKclJhWElIb1hJQnZ3alRsMXFoaWtQd3M3cW9INUhjM2FEaF9YM1dXTGM2WXZCQQ?oc=5",
-          "tanggal": "03 Dec 2026, 12:47 WIB",
-          "timestamp": 1796276820,
+          "judul": "Menteri Maman Abdurrahman Pacu Pembiayaan UMKM, Target Kredit Naik Jadi Rp2.100 Triliun - Golkarpedia",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0NPc2tiZHlPaEdrNTBVMzkwY2NpNXlCV1hQSkljS2FQNlpnOWxPN2F0NzB2Qk1YUWloWmpkS0lPQmpHcllrX1QyRXhrZVM5dTRfLU4wTl9QVzlleGwycklfYm51TjJSdHFfVXdEUFBGQkQzek5OT3hxNkVtckd2UzVMVWE3WHZUTDg2Y0Z6MmN3cGZtaVE1Q2o4eEVzTXdSenlZSm50RjJGM3hON2F5ag?oc=5",
+          "tanggal": "03 Dec 2026, 11:57 WIB",
+          "timestamp": 1796273835,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -3628,7 +3613,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Menteri Maman Fokuskan Kebijakan UMKM 2027 pada Pembiayaan dan Akses Pasar InvestorTrust"
+          "ringkasan": "Menteri Maman Abdurrahman Pacu Pembiayaan UMKM, Target Kredit Naik Jadi Rp2.100 Triliun Golkarpedia"
         },
         {
           "judul": "Menteri Maman Fokuskan Kebijakan UMKM 2027 pada Pembiayaan dan Akses Pasar - Beritakota",
@@ -3708,6 +3693,21 @@
           "ringkasan": "Presiden Prabowo Ingatkan Bahaya Korupsi dan Hoaks, Ajak Generasi Muda Pahami Sejarah Bangsa Kementerian Sekretariat Negara"
         },
         {
+          "judul": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi - Kementerian Sekretariat Negara",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGxMMklVd2NLMTk4Y2tsTEc4NlNKUzZ4MFBQajQ2Y0ZodXNCaDdiZ2M2ekhoamRqeUFuU2Q2QUxyRlQ5NXRtZlZ5Tm5qMklid2xLVDJXZGIzaVpRZ2tkTTVvb2luMjItYzRPN0VzUV9lMnZZaE9tSGg4X25OQlZKaW0xTXd6d19wOWhXRXNCN05YVXEwWkl5ZjlJczNlR0Y5SUFn?oc=5",
+          "tanggal": "08 Dec 2026, 15:53 WIB",
+          "timestamp": 1796719990,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi Kementerian Sekretariat Negara"
+        },
+        {
           "judul": "Siswa Pekalongan dan Klaten Ikuti Program Istana untuk Anak Sekolah - Kementerian Sekretariat Negara",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWpLTlNMUFJHOXkxZ3Y1bGlnOWFyU3NVallDQTVrZ1VqdVZ6eDRIWG1IV3lSTWNhTnpGT25ieVQ0SDJvR2RIazRBd1NVRjRnM29JZ01Tb1lsMEFnZTJiclNtRzNZcVhxaDJxaUNHLWxJZV9sa1dzbkRPeFF0MGhFNDR2MVNvUk1iQWRjMF91U2ZCTU5weko1d3lUM0x4YkJwMHNYUHV3?oc=5",
           "tanggal": "08 Dec 2026, 15:14 WIB",
@@ -3738,21 +3738,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Presiden Prabowo Resmikan PSEL Palembang, Ubah Sampah Menjadi Energi Listrik Kementerian Sekretariat Negara"
-        },
-        {
-          "judul": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang - Kementerian Sekretariat Negara",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaERVQVF6aTVnQW9NSm1mckxoMWEzNko2eTdmY05mc0ZoZmY4Rk1GUlZnZ3hXV2phWUtvN0RlQ3piUGtsM2QwNFUxZ0VJQlVyck82Q0hRNGdxakVBWlpxcS1ESURhYXpjSlJqRTV6aTlMakJITm1FRENEMnJKdHZ1Q09LQXJJd3kxalZtbDcyUFVaUVBfUzlqWXlyeGQwV0tiX0l3Yw?oc=5",
-          "tanggal": "08 Dec 2026, 05:43 WIB",
-          "timestamp": 1796683421,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang Kementerian Sekretariat Negara"
         },
         {
           "judul": "Presiden Prabowo Tekankan Semangat Pantang Menyerah kepada Wisudawan UKRI - Kementerian Sekretariat Negara",
@@ -4152,7 +4137,7 @@
       "kategori": "Pertahanan & Keamanan",
       "web": "https://www.kemhan.go.id/",
       "jumlah_rilis": 14,
-      "jumlah_hari_ini": 1,
+      "jumlah_hari_ini": 2,
       "jumlah_kemarin": 2,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 1,
@@ -4171,6 +4156,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Kementerian Pertahanan Republik Indonesia Kementerian Pertahanan"
+        },
+        {
+          "judul": "Pusat Data dan Informasi - Kementerian Pertahanan",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbG5GS1RSTnJEY3hpSnFpOC1SR3ZFSWRkenhZMU5lN1Q3VEQ0d045MEFFZkhKUjFHc294RjdaaXcwQ1h4NHZXdTVRNFJKTWpPaEw4UUJBenpyUkpHSGdPSEtOUzllUVBuQnNFUjh5S0RnZW8yQjVoajFpcFhOQlBaVElsc1RWTFJxQ1hvUGQ1LUcxUHNVQk00UGI3SlRUd3BVWXRCX0JJU1hzRWNwb0ZlbmlQWVUzeXBTdExlb2R2b3d0M0h4dVE5Tk1ZM08?oc=5",
+          "tanggal": "08 Dec 2026, 10:47 WIB",
+          "timestamp": 1796701627,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Pusat Data dan Informasi Kementerian Pertahanan"
         },
         {
           "judul": "Biro Humas dan Infohan Sekretariat Jenderal - Kementerian Pertahanan",
@@ -4276,21 +4276,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Kementerian Pertahanan Republik Indonesia Kementerian Pertahanan"
-        },
-        {
-          "judul": "Wamenhan RI Terima Sekretaris Kemhan Sri Lanka, Bahas Pengembangan Kerja Sama Pertahanan - Kementerian Pertahanan",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTc0OEhnYm04Y0M1TTJDZkFfY1BrQlFRWlhJR3JYS0hHcFNqY3EzMmcyWWZwTi05eEptSktndzFYbHB6a2Z0ZVZfVkdKa0ExY2tuVUlvWFZpWkt3LTlpTDdNVVk5QzF4OFdtLVFSTEoxTXlQeEFFQ0VSa1Q2dXQ0RlUtbjRfekx2R21SbzhrMzVHUm9oQUhDZktwVmt3bDk3aExTVzM5aVgyR1lhbE5LckdvbnhYOFoyTVBJMWExcFBNaDBDVXR3?oc=5",
-          "tanggal": "03 Dec 2026, 20:24 WIB",
-          "timestamp": 1796304270,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Wamenhan RI Terima Sekretaris Kemhan Sri Lanka, Bahas Pengembangan Kerja Sama Pertahanan Kementerian Pertahanan"
         },
         {
           "judul": "Kementerian Pertahanan Republik Indonesia - Kementerian Pertahanan",
@@ -4616,27 +4601,10 @@
       "web": "https://www.kemenkum.go.id/",
       "jumlah_rilis": 15,
       "jumlah_hari_ini": 0,
-      "jumlah_kemarin": 2,
+      "jumlah_kemarin": 5,
       "jumlah_terpenting": 0,
-      "jumlah_luar_negeri": 1,
+      "jumlah_luar_negeri": 0,
       "rilis": [
-        {
-          "judul": "SIKAPI MARAKNYA MLM DAN ENTITAS DIGITAL ILEGAL, KEMENKUM MALUKU GANDENG OJK DAN SATGAS PASTI - maluku.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2dsSmpMTEpWVGVnc2VSUVN3aENtRFRuc2pVeGZlOC1VQVp0cHZUUHc5N2lxdzBaN1ZhSUZVZjk2M2pZTmJ6TlhEY2h4YWpiSFRrODlydXZTRkRwbktIVFZDeEFaS2Z6R1pjWmRHMm5NRnNKUGVNTzNpMlNhUDdVX1BPcklxdEdVY2c1UjBva2w5OEs2V0lVWWpqa0FBSHZjRjFxcmJmSVBmeDk5a2lyY19hOU1fYVBOZU1XWHJRdi1VU2hLMmoxdGNuaHFLQ2c?oc=5",
-          "tanggal": "01 Dec 2026, 16:13 WIB",
-          "timestamp": 1796116398,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "gas"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "SIKAPI MARAKNYA MLM DAN ENTITAS DIGITAL ILEGAL, KEMENKUM MALUKU GANDENG OJK DAN SATGAS PASTI maluku.kemenkum.go.id"
-        },
         {
           "judul": "Berita Utama - jabar.kemenkum.go.id",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wUGt5WUFoSUdidnhYYnV1dzJXTTAybngtek94amo1aFBZM25aM0dHQkJXdUQ2M1JlaVpCVDNoc2ZWTGExWWpOcmcwWXlrQVZobTBXOEhUVVFVdS00QjN0Ukl3?oc=5",
@@ -4653,6 +4621,36 @@
           "ringkasan": "Berita Utama jabar.kemenkum.go.id"
         },
         {
+          "judul": "Koordinasi Kanwil Kemenkum Jabar Dengan Badan Otorita Pantura Dukung Persiapan Kebijakan Pesisir Pembangunan - jabar.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNEdNdDdwZ1JKdWwxRVhSd0pyang2d2Mwb1JOdVdFT1VScjh0ODYxenVNLTU1SDBmcElnNS0wbVRhcXhYOUpKeE42YXZxQUJWck1YWVZzRUxXUDhRUHprSmFYeUVXWUExUEZOVWNxMWxhSDJBUHdvclpKaGNkQndNcXFIZWdMMFNKUzR0TTFJOVVWbV93RVNfdEItSFc5MjFBZGREVE02VkZQT3E2Sk5OQnVlRnhWUkFBMWwzUmdKY3M5UGlaald1MGVnVmRKbmdoMWtxTm5TSWtleFdBZTRiUThzaFY?oc=5",
+          "tanggal": "07 Dec 2026, 15:48 WIB",
+          "timestamp": 1796633295,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Koordinasi Kanwil Kemenkum Jabar Dengan Badan Otorita Pantura Dukung Persiapan Kebijakan Pesisir Pembangunan jabar.kemenkum.go.id"
+        },
+        {
+          "judul": "Kanwil Kemenkum DIY Ikuti Sosialisasi Metode Penilaian Terbaru Monitor - jogja.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQazh6OVk3QlphV3ZGZ3V6UHM5RjR5RnkzU1hpN25zck0xdmxlaW1SR29tWHlKU0xfTHhieWx4a2dpMHRoSWt1eUpvaXZZak1TVXNZNDhyQVVoVkliSjJoVUNoR2ktc19YZmhKZVdkajhfMzdQUWRHUUk2M1E5NGVtVUM5b1lzWVJvTlptWldtSFhDQ0NiWE0wTHREU1dkWFNIOXBSYlJreXZYMGp4QXRkdGV5clhQdEdrRFpmVzNIRWdSUG9ON3R4V0draDRzWW1Ubjliazl6MlAzQmdoR3Zz?oc=5",
+          "tanggal": "07 Dec 2026, 15:19 WIB",
+          "timestamp": 1796631576,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kanwil Kemenkum DIY Ikuti Sosialisasi Metode Penilaian Terbaru Monitor jogja.kemenkum.go.id"
+        },
+        {
           "judul": "Berita Utama - kalbar.kemenkum.go.id",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BUkhWWXRLdklERHRIYm1qeVZtMWJJYVQxLWV4eU9QcWNzcGI1UTJWX0ZiYTFkbVBSNmlGTDhXLU9pS0Y4ZzllZVlER0oxYmtMUlVlWXB1ZE1fUjVxaXd4Q0pvZw?oc=5",
           "tanggal": "07 Dec 2026, 10:53 WIB",
@@ -4666,6 +4664,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Berita Utama kalbar.kemenkum.go.id"
+        },
+        {
+          "judul": "Jonny Pesta Simamora Tekankan Disiplin dan Penyelesaian Target Kinerja Akhir Tahun - kalbar.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbjJIOVFKRzYzYVpzamk5RVJxQ0l5UV82NEZXSjJya2tDNXdrRzZRSDlhelBkTjk5WGFseERrY0FRdU1hc2thdHZhZHRFcFhtR1g3UEltU3ktbHpyNXJpWkZrSjZLTWtkTDNOelhQc29qSlJYVElReldKYXYyYjgweUZBTUFpbkRLNjJJOW1CUkptM29wVUtXS0RXelh1Y3pFYWlfOVVZd3E3X1ptbGxSb2F4cUFKbm5pT2REdTF2bmlUS2M?oc=5",
+          "tanggal": "07 Dec 2026, 08:45 WIB",
+          "timestamp": 1796607913,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Jonny Pesta Simamora Tekankan Disiplin dan Penyelesaian Target Kinerja Akhir Tahun kalbar.kemenkum.go.id"
         },
         {
           "judul": "Berita Utama - sumut.kemenkum.go.id",
@@ -4728,6 +4741,21 @@
           "ringkasan": "Berita Utama jogja.kemenkum.go.id"
         },
         {
+          "judul": "Kanwil Kemenkum Kalbar Perkuat Pemahaman Aturan Paralegal untuk Optimalisasi Layanan Posbankum - kalbar.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUDA4andLMWVJUlk0U2dIOGNrSUJpbmExelh1Sk1DYlpPZTlGTDVDeUdDYmc3R3o5N3dIYmVZQnVfbE9rT1BldDhxLVpmUUdHczB2Z25YTjlzMVNUdVpMc2RueGQ3b2puTzVxbmhBWWVkbkhTV1hJclk2U0EzdUxtalhLMXRjakw1bl9OVlkxbzRsRFM5WUY1UUhBUzI3cm4xdUtYUnVyOGtoZDJEUUtGRm9Qc1BKeDNKV2tlU3o2ZXhZWkUtWjRYbkwycDZJM25XMzdV?oc=5",
+          "tanggal": "03 Dec 2026, 11:31 WIB",
+          "timestamp": 1796272278,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kanwil Kemenkum Kalbar Perkuat Pemahaman Aturan Paralegal untuk Optimalisasi Layanan Posbankum kalbar.kemenkum.go.id"
+        },
+        {
           "judul": "Kemenkum Evaluasi Ribuan Regulasi yang Dibentuk Sejak Indonesia Merdeka - kemenkum.go.id",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0RXbEhIRzdXQVZpcm1hRkhHUi01Tll0M0RZX0ZjWkxZMm8tN1lJZXcyVFdaTktnSXB2SDZFcUhTNHRVMGstWnJFVmFvVWlSNlZyTEw5RkhRZjNtcl9MSU9sdTJaMlRsVnJzNk13ZmlGSHZlTWw3MkVpWXk0N0lXRThvVF91SUFsLW5SejA1XzhCMEQtbVg0LW9oTjJ5THFkbnZkcGVSVXZpMXc?oc=5",
           "tanggal": "02 Dec 2026, 15:04 WIB",
@@ -4741,6 +4769,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Kemenkum Evaluasi Ribuan Regulasi yang Dibentuk Sejak Indonesia Merdeka kemenkum.go.id"
+        },
+        {
+          "judul": "Kanwil Kemenkum Babel Perkuat Strategi Pengelolaan Media Sosial untuk Tingkatkan Kualitas Informasi Publik - babel.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS0h0RXBkMlR0eE9VS0RONndQT0cyMWdVSVRLOTR2QkdTelhDOGNlV2JaMGhycUU5OVBzR1hVVU92QXFLX2VsakpEaVZ0ZWhCckJJRmtiVjhCTktFOS1xMURqcE42V1BKSnlSSXViemFSMS04OUtkYUFMZmJLV2RuYTRVTTkwRGJJYkdpNzl0aXJNV1FmZzk0ZWZiT2V2ejhocHZOWHBkUVUtMGpBbXQ4c0M1bXk0aDFKVXV1RUNqeWVyLW5UTXlidjdobl9TV3A5eXNwd2YtZldMb2hXalZMVHJB?oc=5",
+          "tanggal": "02 Dec 2026, 10:49 WIB",
+          "timestamp": 1796183398,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kanwil Kemenkum Babel Perkuat Strategi Pengelolaan Media Sosial untuk Tingkatkan Kualitas Informasi Publik babel.kemenkum.go.id"
         },
         {
           "judul": "Berita Utama - kemenkum.go.id",
@@ -4773,10 +4816,10 @@
           "ringkasan": "Pastikan Kedisiplinan dan Ketertiban Lingkungan Kerja, Kakanwil Kemenkum Sultra Lakukan Peninjauan Fasilitas Kantor sultra.kemenkum.go.id"
         },
         {
-          "judul": "Harmonisasi Ranperbup Parkir Boalemo, Kanwil Kemenkum Gorontalo Tekankan Ketepatan Substansi - gorontalo.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTI1R0dPQVM2ZndXMXluQ09fcmlpR19nZUNwWE9PWU5VMy1rV3F1ZV82djdaMm1jc3p3SHVZUElWOVE1QmtCV201c0l2dk5ISm1MOXc0YlJSdmdUb3VvSXZmY1N6YjBaSW53NEQ0RXNyWGV5TEI2WldvcDdPRll6ZVdBcExKeFhnNWY1WEJMOG13SGE4dmJsQ1RKVjJZTjZqSFRYU1lLSU53bzJkOGw2RmU3TGdoaGFYMzRWN3liZEltZTdkaFkwTlNCVU92OFdVMm4w?oc=5",
-          "tanggal": "01 Dec 2026, 16:25 WIB",
-          "timestamp": 1796117125,
+          "judul": "Harmonisasi Raperbup Kapuas Hulu Rampungkan Penyelesaian Perselisihan Batas Wilayah Embaloh Hulu dan Embaloh Hilir - kalbar.kemenkum.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT3FGczRWbW1adUpQRl9sVF9yX200c2VIYUdlVDVnWUVLNjJjOXhWOFczUk9rNVk3SzZZd21zYjJUUlJyNHVPRk85SDhjYkhYbk1DZmp4WExzTVZYQzY2NFpRdll5dmk3MGtUYkI2M3l6ZUd0ZFJ0dlFwaXJybTFKQVZ3akRhZEh3eFNnWkdMZGxpN29hWGgwdHlYdjUyUzdNM0h5Qy1BTU1ZN0diNTdqZlNPc2FqY3N3aXhUVHl4SEtXNVd3T0MwZ3JwNnFzZE5ZVTVSM2h3QldNZ05SZVVhZGdWeUk3V2dBUDNMV0RB?oc=5",
+          "tanggal": "01 Dec 2026, 17:15 WIB",
+          "timestamp": 1796120122,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -4785,67 +4828,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Harmonisasi Ranperbup Parkir Boalemo, Kanwil Kemenkum Gorontalo Tekankan Ketepatan Substansi gorontalo.kemenkum.go.id"
-        },
-        {
-          "judul": "Berita Utama - jabar.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fS284UDQ5blpCZ0w3dHZibE40U1l4N0p2NUxlT1BnN0Z1V05LUWZfSGk3THJDRTk0RzJncGxuZTNmU2Z5d1F4cXZUV1JtNFoxSnFpU3FZWWRfSUIyVzJIX0d3?oc=5",
-          "tanggal": "01 Dec 2026, 16:17 WIB",
-          "timestamp": 1796116674,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Berita Utama jabar.kemenkum.go.id"
-        },
-        {
-          "judul": "Kanwil Kemenkum Kalteng Soroti Diplomasi Kekayaan Intelektual Indonesia di Forum WIPO - kalteng.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREF3ZldwclpBbHVJeG1pQmpUV0RYdExkYndOS0M5bDk3VTNTell1dWZvTjRQWTF0S043blNLSjJKcExHdXQ4Qi1SaEMxRkRIWW10Z1IyY2x1QmduNmRwRnJUYmtra0VLcnRlZHZwdXJDTUQxY1NMa3hieEprSWtFWnItZnY5SDNTbm5YOGpsb1d1bVk4Q0R1N29GTy1vazZ4UDdLRjJqWkpLc3RLVWVuVG8wMmZwcXg1ZElsbFBFdHNLa0d4RUtDUQ?oc=5",
-          "tanggal": "01 Dec 2026, 15:44 WIB",
-          "timestamp": 1796114694,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": true,
-          "skor_ln": 2,
-          "tag_ln": [],
-          "ringkasan": "Kanwil Kemenkum Kalteng Soroti Diplomasi Kekayaan Intelektual Indonesia di Forum WIPO kalteng.kemenkum.go.id"
-        },
-        {
-          "judul": "Kementerian Hukum Gelar Workshop Kesehatan Mental dan Pola Asuh Adaptif bagi Pegawai Perempuan - kalteng.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnhFZEV5T1JfQ2RtZ2VfQU1OaElWZ0ZiRHJ4d1FaZjl0d1lyTEJjQTZ4VTVxM2N2THNwRUFFb1NTREFpZl9pX29hUDg3R0x3cUYtc3ZMMDJQVXRibllwOFhGNEp2MTM4NnRmZkw4bDk2eHlXalNmX0VQMXBScHRBT1dKWmVRSHR1YmV4eXEzeUNxLUVlSEplM2o1S3JDRXd4ZEsteDllY0NfalpKa3doU2JaeGlYeHlqaUJmTXhGVDBtanRYMWxOZ0pHek84YXJsWkp3MQ?oc=5",
-          "tanggal": "01 Dec 2026, 15:40 WIB",
-          "timestamp": 1796114416,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Kementerian Hukum Gelar Workshop Kesehatan Mental dan Pola Asuh Adaptif bagi Pegawai Perempuan kalteng.kemenkum.go.id"
-        },
-        {
-          "judul": "Berita Utama - kalteng.kemenkum.go.id",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tWjNlQWRzQ3FFbDN1d0s4emZveWhQRWxtUXBNTmNDb3czUk91b3VjMUk4ZjNkWVR0WHYwWi1pbUxHbl9NRXM3X3U5OF8yNzFsUGFiQ2tzd2dFVlY1RW90amduWXg?oc=5",
-          "tanggal": "01 Dec 2026, 15:29 WIB",
-          "timestamp": 1796113764,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Berita Utama kalteng.kemenkum.go.id"
+          "ringkasan": "Harmonisasi Raperbup Kapuas Hulu Rampungkan Penyelesaian Perselisihan Batas Wilayah Embaloh Hulu dan Embaloh Hilir kalbar.kemenkum.go.id"
         }
       ]
     },
@@ -5083,17 +5066,17 @@
       "nama": "Kementerian Imigrasi dan Pemasyarakatan",
       "kategori": "Hukum & Keimigrasian",
       "web": "https://www.kemenimipas.go.id/",
-      "jumlah_rilis": 8,
-      "jumlah_hari_ini": 0,
+      "jumlah_rilis": 9,
+      "jumlah_hari_ini": 1,
       "jumlah_kemarin": 2,
       "jumlah_terpenting": 2,
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
           "judul": "Peraturan Menteri - Kementerian Imigrasi dan Pemasyarakatan RI",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONnktYk9DZjVfbF9VM2JNaHlveEhSdWVJd21mbjUtSktvbW1WOGdRRnB5T2xvZ1hmQXlnT2c1S09CVmVnTUlRQTFtdXhvRlprWnprRVgyeGNhN21jYnU1SW9aSThKSVU2VmhLTU9FTU5ZQTlsLUc5VlZaMk9MYkJxWVpCM1VJaG0tQnZjb3pFUXlNUmc4Ty1uVzdwN3paVTVTdjZTWmFzZTE3TjhnbDM1Z0VDUUhxUUt0ZFNZZDJn?oc=5",
-          "tanggal": "04 Dec 2026, 13:28 WIB",
-          "timestamp": 1796365706,
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmZYbDdjaU55ZXJBN3czajdudHRXWERNNW1UdFo2RDdnV19xQm05eG54VDhxa0RwZDFxbGdyRUtma3VuTXlKUUhqNFVmRFhLN0hGNFh6MzFpLUNpMFJ4N0gwY0w0b2QwMDNKVl9KbUxVeUMxSk43a0p6UzZrdy1OTjg2UmgtZHpxS042SW5kZnBncUI0VWh1UlcwQ1VyNVd0OWdBVnU5aUVhRGpweG43S1lZd0NWWExZY3BnaUl3?oc=5",
+          "tanggal": "04 Dec 2026, 19:08 WIB",
+          "timestamp": 1796386101,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": true,
@@ -5139,6 +5122,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Sukses Terapkan Sistem Pengadaan Digital, Kemenimipas Raih Penghargaan dari LKPP Kementerian Imigrasi dan Pemasyarakatan RI"
+        },
+        {
+          "judul": "Perkuat Tata Kelola Aset Negara, Biro BMN Setjen Kemenimipas Laksanakan Monev di Kalimantan Selatan - Kementerian Imigrasi dan Pemasyarakatan RI",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemhWOTU4SFBZUGdUcEVmRHc3VTBxalVsTHRyUnFzNkZneWp3SDVWaTEzYkJ4eWxtR0tVZXpZYm5ZZWJUY1lvTzYxN2QxTFhfcFdUbFBIYXgzTGVBenNseUl6MHgxdWtvY3VWZ0JWOUVhX1pyWVVXb2xHQVNxNGtKc2F0a25TdXJkeXBlZEZydHZ5cXN5ZDM1Qy1hSDVZV1Q5amg2a0FiTFBPMV9YMktRWlVKU3RtZzJrSjl3b1N4bFNmUU1sMU9ZdlIxNTZ5cUV6a1g4?oc=5",
+          "tanggal": "08 Dec 2026, 16:17 WIB",
+          "timestamp": 1796721450,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Perkuat Tata Kelola Aset Negara, Biro BMN Setjen Kemenimipas Laksanakan Monev di Kalimantan Selatan Kementerian Imigrasi dan Pemasyarakatan RI"
         },
         {
           "judul": "JDIH - Kementerian Imigrasi dan Pemasyarakatan RI",
@@ -5222,7 +5220,7 @@
       "nama": "Kementerian Pendidikan Dasar dan Menengah",
       "kategori": "Pendidikan",
       "web": "https://kemendikdasmen.go.id/",
-      "jumlah_rilis": 14,
+      "jumlah_rilis": 15,
       "jumlah_hari_ini": 5,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 0,
@@ -5413,6 +5411,21 @@
           "ringkasan": "Press Release: Gaji, Tunjangan, dan Insentif: Kemendikdasmen Jelaskan Skema Penghasilan Guru Kemendikdasmen"
         },
         {
+          "judul": "KGTK Provinsi Kepulauan Riau Buka 18 Formasi CPNS Kemendikdasmen 2026, Pendaftaran hingga 21 Desember - Kantor GTK Kepri",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0JxaHRYX1NoSG5qSHMtUDJHOWZnSkVKOU9lbWhlSzJxMUd2VVhDazJRZ1pkTU15bjItY0RxX1E4OXFidVRzZjZSaV9ESWVUMkZkcVhwcWlPZVE5dnNTOTJodEhlNTFjcHBYTXV0Q1dHQ09EUWpkMmo4Sk5aalNQMThodThEbVd3dFoxVzhhZXVnUnQxVEg4dWFwa2ZVSkZCRXFwaHcxSUpmMTNsMkVBeWN2bGJpSVk3RlV1Z3VGN24zRWlNeGZSMS0tTUN4OU9NY2pNZFB2OEQ?oc=5",
+          "tanggal": "02 Dec 2026, 14:41 WIB",
+          "timestamp": 1796197303,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "KGTK Provinsi Kepulauan Riau Buka 18 Formasi CPNS Kemendikdasmen 2026, Pendaftaran hingga 21 Desember Kantor GTK Kepri"
+        },
+        {
           "judul": "Press Release: Kemendikdasmen Buka 1.154 Formasi CPNS Guru untuk Sekolah Nasional Terintegrasi - Kemendikdasmen",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEV1TDBSVWRyeGhQWTlFUV9hSnoyLTQ2QWhvTEtJa3VTQUZHMUtJaXhZd1RCU1RIVnpPYmJnS05MeXN6WjRnU2VOS1RiblVDTnZ3OWVtSWdQblNzQ0ktTnFwV1NaXzlLSE15SWFjQ2U3eUlUVU0yNlhQdjNVR3lRbG0zUklKdzBpYkZzUE9JcXQ2eHE0OVlKaUNWc2VkVlhxRU92WTk4b2g0UDdnSXZjZEdwWGpBV2d0TDhpU0pHMXJHYTk5ZGIwNA?oc=5",
           "tanggal": "02 Dec 2026, 07:58 WIB",
@@ -5456,6 +5469,23 @@
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
+          "judul": "Seleksi Penerimaan Calon Pegawai Negeri Sipil (CPNS) Kementerian Pendidikan Tinggi, Sains, Dan Teknologi Tahun Anggaran 2026 - LLDIKTI Wilayah V",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcmNHaGxOdzd2REdMUllIOVlCNzRZbFhTVy10bENPZ3FOZ2VaSmYtWjZKeHpOZHJOck00anlhNHVVOGlDbHZJaXREVXlidVh2Z29lOXRiMGg1djY5NHFYNWJjMXlKWG5HVEtkWFQ5R2dvN3ZUR3NrM1BlNkRRUHVuRG5fUXN0TDg2eGg3XzlGUnNYcVFLVTU5aElxQW5Ebl9vMjBzTHllZHRyT0dUOHUtVjlfUVg2WTA5dDI5ZVZEUmNOSEJMRnBoME9ad2hDQ3hvQnVKUGY1MzZmZ01Pd3EwQXlXcmk1TXBwNU5RcU9LX0M5TmpkYW9pek1hTzNHekNxZTlMMmFn?oc=5",
+          "tanggal": "04 Dec 2026, 14:20 WIB",
+          "timestamp": 1796368843,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "anggaran"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Seleksi Penerimaan Calon Pegawai Negeri Sipil (CPNS) Kementerian Pendidikan Tinggi, Sains, Dan Teknologi Tahun Anggaran 2026 LLDIKTI Wilayah V"
+        },
+        {
           "judul": "Calon Pegawai Negeri Sipil Tahun Anggaran 2026 - OSDM Kemdiktisaintek",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85aV8xS05uRzF5RFpGdENwNTNLSkJQR3ZMYW96R1hra2JNNWRNVTRTTW1YVWdZb2JxZ1k1QV93NncyVjkwU0FxWkJaVm1QUWVjR05zWlBocVFQdUoxb3ExSV9ONA?oc=5",
           "tanggal": "03 Dec 2026, 15:00 WIB",
@@ -5475,8 +5505,8 @@
         {
           "judul": "UMY Siapkan Strategi Perkuat Riset Dosen, dari Publikasi hingga Hilirisasi - LLDIKTI Wilayah V",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNME03a3R4dlJyM2xLYl93YWFkQUdzQ0xOYldKTjI0ckRqc3U2Q24yOWp0d3JxbXdETThYYU5fZkdvbXhIV0ZMcUtYcnhsTHNQaEJpSDY5RDliX1JkYkdscVlhR1RWZ293WkxqeTFxbnVWZTBpaFJzU2hfZ1RES2Znb2pxSnpNWlJYcDZpRGM5WHpNLUZHSE9IVmlQRnZWUzNWNERoU1JaSVMwSHZLQVV0TkY3bnRxM1pYWWtjdFZDc3QwYjN5YXhv?oc=5",
-          "tanggal": "08 Dec 2026, 15:04 WIB",
-          "timestamp": 1796717077,
+          "tanggal": "08 Dec 2026, 15:24 WIB",
+          "timestamp": 1796718247,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -5593,10 +5623,10 @@
           "ringkasan": "Berita PNC Berdampak Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
         },
         {
-          "judul": "Berita PT - LLDIKTI Wilayah V",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tUWtOeVdGSVVWZVQwV01nVUdBSE41R3FFelZudkRUekhWVWE1ODlNVi10ZV9NN0ZCYnRYM2FKcEFFRllnX0xBQUtrWFJRMDY0VU85WkdmRnhhc2FUME9zZF8wdGVQT2ozM0E?oc=5",
-          "tanggal": "03 Dec 2026, 10:20 WIB",
-          "timestamp": 1796268007,
+          "judul": "Mendiktisaintek Tekankan Keterjangkauan Akses Pendidikan Tinggi dalam Transformasi PTN-BH - Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGk1NTZvRGEzX0hqY0lqQlNrcXptQW9LN2pEajN3cFhjTlJlQkdEZzhKclBvYUNkbVJEenl3ZTI5Y3R4RjdxM1p2c2FGdGtPSDVKTzliWVk5bTVvQi0yMndZYlJSZEdzXzFHb0R1Ry1OQWhORWx3STFZclVhMWVJQ0RfRFMxcG53UkJoRTBlWEpheVlKVG5UdXdqbVZVWjkyV1hJTFlXVGk1S01RZ25mNHdVMDVOdTJBeEFJZ2x5b3dxbHE3WHpFZTJMdDc?oc=5",
+          "tanggal": "03 Dec 2026, 16:00 WIB",
+          "timestamp": 1796288400,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -5605,7 +5635,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Berita PT LLDIKTI Wilayah V"
+          "ringkasan": "Mendiktisaintek Tekankan Keterjangkauan Akses Pendidikan Tinggi dalam Transformasi PTN-BH Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
         },
         {
           "judul": "Lantik Anggota BAN-PT dan Pejabat Pimpinan Tinggi Pratama, Kemdiktisaintek Tekankan Integritas Kinerja - Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
@@ -5651,21 +5681,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
-        },
-        {
-          "judul": "Pendidikan Tinggi Gratis Ditargetkan Tahun 2027, Tiga Skema Pembiayaan Disiapkan - Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSXJlaFowUVh5RFlXMXdnRmhSMHlLRlo3N1dXMnBMYWxZakpBNHNvOVJrRG83bndJWWo2dVFaS3I0TURycV80OGRSUGZEMHN5YXV1VVlUcmlaRFdEUzZjMS1JdjJCWXRRRUlsc29ZWVl4LUJxSTJqYlZSRGt1OE1JZFRMaC01Z0xWZlhQcW1XQnNiNHF6WHdWOF9SM09QRmYtRmtKSUczcXktbWZfYnR0MVZBU3FTM0xVTy01UjQwaw?oc=5",
-          "tanggal": "01 Dec 2026, 15:45 WIB",
-          "timestamp": 1796114700,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Pendidikan Tinggi Gratis Ditargetkan Tahun 2027, Tiga Skema Pembiayaan Disiapkan Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
         }
       ]
     },
@@ -6018,7 +6033,7 @@
         },
         {
           "judul": "FORMASI / KEBUTUHAN CPNS - SSCASN Kemenkes",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96a1FPc0JGbWREQzdIQ01OaVVpYVdBVTVKckdBcVBZN2NlRGVrdmVUSlZoRkJhQjVkRzdrME9KTkZlWkgyaHZLbXpmekgwTGst?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWVNybG1KLXFMSUxmZUIwZG5qaTE3NUpqMzB6UnA1d1dRTkgxWGpVMHA1Q0pURmxfZlpSaEtVVTBtRUo4a3RyWTVteDdYQ0prMUZBSkFCNXc?oc=5",
           "tanggal": "03 Dec 2026, 15:00 WIB",
           "timestamp": 1796284800,
           "hari_ini": false,
@@ -6033,7 +6048,7 @@
         },
         {
           "judul": "FORMASI / KEBUTUHAN CPNS - SSCASN Kemenkes",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWVNybG1KLXFMSUxmZUIwZG5qaTE3NUpqMzB6UnA1d1dRTkgxWGpVMHA1Q0pURmxfZlpSaEtVVTBtRUo4a3RyWTVteDdYQ0prMUZBSkFCNXc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96a1FPc0JGbWREQzdIQ01OaVVpYVdBVTVKckdBcVBZN2NlRGVrdmVUSlZoRkJhQjVkRzdrME9KTkZlWkgyaHZLbXpmekgwTGst?oc=5",
           "tanggal": "03 Dec 2026, 15:00 WIB",
           "timestamp": 1796284800,
           "hari_ini": false,
@@ -6360,11 +6375,28 @@
       "kategori": "Ketenagakerjaan",
       "web": "https://kp2mi.go.id/",
       "jumlah_rilis": 15,
-      "jumlah_hari_ini": 2,
-      "jumlah_kemarin": 5,
+      "jumlah_hari_ini": 6,
+      "jumlah_kemarin": 7,
       "jumlah_terpenting": 0,
-      "jumlah_luar_negeri": 3,
+      "jumlah_luar_negeri": 5,
       "rilis": [
+        {
+          "judul": "BP3MI Sumatera Utara Laksanakan Sosialisasi SMK Go Global dan Informasi Peluang Kerja ke Luar Negeri di SMK Negeri 1 Merdeka Berastagi, Kabupaten Karo - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQOVJhY0hPUHFzbGhqR3JFa2dQU0RqRHMxRzdYNUJLYVYybkI1X20yWFBJNGxMcTFRYWtrSnlZU3hGMElYdFdrNzVZLVFhSnZYRWRGV093MWpIR3diV1RWTkVPRzgycXhxTmlUSTY4SnN3MUF1eENDajlKMXR5dDNsMWx0NmhjNElzZC1qdkVkZThWZkF2MUx5VmE4bVVPOHNzb1R0bW1IWFlwV0pScm9vc29ENkMzVEY0UHN2SmhQckZRbU9xWl8zZzROY0w3ZEFwOHRIWF9TNG50SnBhR0RqLWdpbVF6U0xzUzljcFRfWmN1WlRObi00bUx0dk5rOFRMYjh0OVRiQ3JuaVlENllqWDZ4cE1RX090MUYycjNR?oc=5",
+          "tanggal": "07 Dec 2026, 00:12 WIB",
+          "timestamp": 1796577120,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "beras"
+          ],
+          "luar_negeri": true,
+          "skor_ln": 2,
+          "tag_ln": [],
+          "ringkasan": "BP3MI Sumatera Utara Laksanakan Sosialisasi SMK Go Global dan Informasi Peluang Kerja ke Luar Negeri di SMK Negeri 1 Merdeka Berastagi, Kabupaten Karo KP2MI"
+        },
         {
           "judul": "Bekali CPMI dengan Keterampilan dan Bahasa Inggris, BP3MI Sulawesi Tenggara Perkuat Kesiapan Kerja - KP2MI",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZU9wZnN6RkgyTmNKTnd4YXlwdVhxWjNNS3hWQUhzcDEwbENiZmdJMzFiSTR2OG5rVmRCUzY2NmE3eEFab2d4TzVTbTZFWF9pOFZvdkJ1MlpMQVMwNDZBX29ndXl1WTFXQWtaLXZya2FyWjlIOHk4dHdFTHJfUHUtTE9Ia2JuRkRsTUpMSGdDMFJVTVJaQ29GREdkT2tmVGUtRnRwWU9UQ2hvVlNycVgtb1NHWDhhUkxjMG9mdzI3MFhvSGpZVEdZdW41OHVGb1ZMdUhyT2s4c3Y?oc=5",
@@ -6396,6 +6428,89 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Bekal Bersaing di Pasar Kerja Global, BP3MI Sultra Hadiri Penutupan Pelatihan Bahasa Mandarin Batch II KP2MI"
+        },
+        {
+          "judul": "Sebanyak 80 Peserta Pelatihan SMK Go Global di Riau Lulus Sertifikasi Teknis, Siap Ditempatkan ke Malaysia - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMHQyb3l2aGhTaUpqU3FvU0pra0xZSGJEZ2pOTjZ6cTZzNWROd2FWQWthVDRKekxKZ1hZV2JTSE1abXBjM0swczEwQmxoYmgyZ3ZybVdnMFZNNVl5SEJ6RGo5UDk2OXlmRTJCNlNCMHRCN0VPbVYtWndQMlZVOTZmSjFuWkYxUWxxbFdvTzZDeE5USHNkZUN6Y1FBVjdOMV82X1UyQ04zZTJJWnlLNmxXdlg4QkQ3SlhrMktzLU5YRm1scmY3QVE0Q0lwZGMyMlkwY3BVd3BB?oc=5",
+          "tanggal": "08 Dec 2026, 00:12 WIB",
+          "timestamp": 1796663520,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": true,
+          "skor_ln": 3,
+          "tag_ln": [
+            "Malaysia"
+          ],
+          "ringkasan": "Sebanyak 80 Peserta Pelatihan SMK Go Global di Riau Lulus Sertifikasi Teknis, Siap Ditempatkan ke Malaysia KP2MI"
+        },
+        {
+          "judul": "BP3MI Kalimantan Barat Bangun Kolaborasi Strategis untuk Optimalisasi SMK Go Global 2027 - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMC12LXJ4LXZNVU9JaDhBOXl1X0FmUVU3dWI3aVBJRS11b2lqV21VU09DY1ZpWEhJdVc3TWVSOElPcERNeVBQS3hnZXVxMVlvX0JYUHFLNHRPYUpSTFNGOXlJTWFVS1FiTkxKRWIwNk45c3VfOE52TlFSc2dCem1UdWFQSEJQSGtMQUZEYXE1QWU4SXRWTDZ1ZGloX1F1cnVScjBuT3E2Rl9RX182YWwwUmdOM1FDNElRRURZNVgyaw?oc=5",
+          "tanggal": "08 Dec 2026, 00:12 WIB",
+          "timestamp": 1796663520,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "BP3MI Kalimantan Barat Bangun Kolaborasi Strategis untuk Optimalisasi SMK Go Global 2027 KP2MI"
+        },
+        {
+          "judul": "Wujud Kehadiran Negara, BP3MI Riau Kawal Pemulangan 66 Pekerja Migran Indonesia Deportasi Asal Malaysia - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXhTR21iSlZCd1dqV2VuYkFTeGJrNXBfbjk0emVzT0kxUDZBNTkwU1Z1d0J0NGx1TlhGQWg2elp6WGFwZXRzb3RuRHhXTThvZG9CNkkzTHhCWVVjYmRqZjFBUXRqZDNveVotNUZ5ZWxFeklCVFhkYXZGMWdiTUtETmc1Mm5lTWtUaXYyLXl6S1RxOUVTejlTcHp1TmVHNFI5V3NoY2JFQzdfQlQzd2g5dy1MZzJ3VVJLREw4Uk1pSGpWREE0S2VBSnlfQmQwNDF3SkE?oc=5",
+          "tanggal": "08 Dec 2026, 00:12 WIB",
+          "timestamp": 1796663520,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": true,
+          "skor_ln": 3,
+          "tag_ln": [
+            "Malaysia"
+          ],
+          "ringkasan": "Wujud Kehadiran Negara, BP3MI Riau Kawal Pemulangan 66 Pekerja Migran Indonesia Deportasi Asal Malaysia KP2MI"
+        },
+        {
+          "judul": "BP3MI Jawa Barat Dampingi Kepulangan Pekerja Migran Indonesia Sakit dari Korea Selatan hingga ke Daerah Asal - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUR3WjRleUxHNXVoNS1nakdaZTZGeko5T2NXQkM0X1FwUHpaYmM5T3hwcjJQVjNVekthcHY3eUhIbFFHMlNBWlJEVDhJTmJkeUM1QVFfNmtfMVA2RE9xMG53bVd5TVZpaTVNYkZqS3RGZWREOWxjRGR3c2NmOW8tS3lEeGsxZGRLNzNXVjE4TXdqZk96bDl6TUo0dUFyRzN1eTY4aENMWE5lbVZNRUxPOUtJN0MwVjBrcmtTTTRoazJtaktqWGR2WGFRNXdQbkxzMnZqblZaT3kzUQ?oc=5",
+          "tanggal": "08 Dec 2026, 00:12 WIB",
+          "timestamp": 1796663520,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 2,
+          "tag_ln": [
+            "Korea Selatan"
+          ],
+          "ringkasan": "BP3MI Jawa Barat Dampingi Kepulangan Pekerja Migran Indonesia Sakit dari Korea Selatan hingga ke Daerah Asal KP2MI"
+        },
+        {
+          "judul": "BP3MI Sumut Fasilitasi Pemulangan 141 Pekerja Migran Indonesia Nonprosedural dari Malaysia - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWm8zTUNxOGFZMERDM1o4ZEc0UzUzYWZESWdjdEF1b3BVRzVfZDhFTFJEYTJkdDZfN0xvS1c0MFY3NVM5VEV4TEd5V1BpTHlSTEl2Rno3dGZXNkxsc2x1ZUJFeThWeEo0ZGZucEpzOVhtMnpYc3V4UkhFVGdHREV6aEdNdGRrN1VTc1BHU1hlX0tOVHprM2FoY3lTOXlDcDNCMVp5N3lrY1N1cUNoaWNpLWVnZzBHLUVycEZtcjM5THI3Nm9jTDlR?oc=5",
+          "tanggal": "07 Dec 2026, 22:28 WIB",
+          "timestamp": 1796657331,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": true,
+          "skor_ln": 3,
+          "tag_ln": [
+            "Malaysia"
+          ],
+          "ringkasan": "BP3MI Sumut Fasilitasi Pemulangan 141 Pekerja Migran Indonesia Nonprosedural dari Malaysia KP2MI"
         },
         {
           "judul": "BP3MI Jawa Barat Dampingi Verifikasi Lapangan Lomba Desa Terbaik Pelindungan Pekerja Migran Indonesia 2026 - KP2MI",
@@ -6430,21 +6545,6 @@
           "ringkasan": "Gandeng Kamar Dagang Ceko, Wamen Christina Jajaki Peluang Kerja Pekerja Migran Sektor Manufaktur dan Kesehatan KP2MI"
         },
         {
-          "judul": "20 Peserta Tuntaskan Pelatihan Spa Therapist Program SMK Go Global BP3MI Sulawesi Tengah - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXVkSVVSdDNucEpfeXg0NnlQeEZXWWdTUEZOUmFKR1V5WDIydWpsenZPbi0xOW1RTlM5cWFCUDhVVk0tRXFmXzBMZDZsdzZ6aF9CaGc1MjlQY2ttamlYWWx0TkVvWGdzd285azVMMmhHeFpKcHh3OG9tYTZLbVpOOEZmTGJqSHFRVFNrTXo1bGw0M2pZZ3pqcGJsODB4cmFpQm9VMnpudzA0cG9GbGNDWkZyN2ptREI2YVhwYWZUbw?oc=5",
-          "tanggal": "07 Dec 2026, 18:43 WIB",
-          "timestamp": 1796643786,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "20 Peserta Tuntaskan Pelatihan Spa Therapist Program SMK Go Global BP3MI Sulawesi Tengah KP2MI"
-        },
-        {
           "judul": "Lantik Kepala BP3MI Lampung dan Pejabat Fungsional, Sekjen KP2MI Tekankan Pencegahan Pekerja Migran Nonprosedural dan Akselerasi SMK Go Global - KP2MI",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUFJmRkM4d0VLNkhuR0hOR21zajFxc0NVcGlYZ29wbjRjb1A4NHFyc2Mzcll1TVVPOGxOUHJETF9UMllONEMzTmpIU1VjRWpIakt1UXp1MGU1OFpsZVZtTWk5d2hHdS1tbmZIa1NUeUZDUFkzUmFjcmNGX3ZKdmI5NFBIVUlPYlFPc3JPM1l2UnZISHg1TDFTNUFsRWtVNU00eW45YXBDVnc4N3RiaUphaEpvLVZkQkZpSXh1NVV0X1huTkhqS1lYT2xCR1dJT1JwbVJuM0U5dHUtTDdNXzNRZVVLUFNIdEhoeVZwZGhDS1FiNUlSc3JrWlRJRzZjcnE0SENaQVpEMGxSOVU?oc=5",
           "tanggal": "07 Dec 2026, 15:48 WIB",
@@ -6458,6 +6558,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Lantik Kepala BP3MI Lampung dan Pejabat Fungsional, Sekjen KP2MI Tekankan Pencegahan Pekerja Migran Nonprosedural dan Akselerasi SMK Go Global KP2MI"
+        },
+        {
+          "judul": "Perkuat Pelindungan Pekerja Migran Indonesia, BP3MI Sulawesi Tengah Fasilitasi Pemulangan hingga ke Daerah Asal - KP2MI",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcDhVZVZZRmxpR250emJHS1hjRGt2S2VyektGQ3AtYU1JVm50REV2RWd0UHlIYkd4MnVLN0NIM0tQeVR6MTVwOFZHSEJ1THp5YlFCYlQ3bmNqeHFNcGRYYi1rNklsR25CLTdhZEgyNkdrQWhKRy1hTFNTaDhPalBkc0wxYVVfSkJ4WXZMYlNLMTBKdEl3d0VJRU96UFdWTWxHa0o2TkRWRGZZMFBIcUNXRHRvS2ZYVk1zNERENGhGQjhzZFlsdkZ2S2J1R2RhbVFLWi1yazVuQ2RjbXp0TmZsdk9ncnlVZGdDQnc?oc=5",
+          "tanggal": "07 Dec 2026, 00:12 WIB",
+          "timestamp": 1796577120,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Perkuat Pelindungan Pekerja Migran Indonesia, BP3MI Sulawesi Tengah Fasilitasi Pemulangan hingga ke Daerah Asal KP2MI"
         },
         {
           "judul": "BP3MI Sumatera Utara Laksanakan Kegiatan Sosialisasi SMK Go Global dan Informasi Peluang Kerja ke Luar Negeri di SMK 1 Merek Kabupaten Karo. - KP2MI",
@@ -6490,89 +6605,8 @@
           "ringkasan": "Dari Palangka Raya, Menteri Mukhtarudin Ajak Mahasiswa Bersiap Menembus Pasar Kerja Global KP2MI"
         },
         {
-          "judul": "P4MI Sanggau Fasilitasi Pemulangan 126 Pekerja Migran Indonesia Bermasalah melalui PLBN Entikong - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTjZRc01YYjVDdjVnc3ZUV0dtQVZtN1RDc29nSWlrX2Nsa0doLWlpTG10WndIbDI5VTZBU2l5V21Fek9EODZQUzlSRkhCTXhGemR5QkpCT2RKUjdRRTltSm00NkRvMmlSTzlwLTBhaTY4bnBhN2tsM3Y5dVpxUGNMQ3FncDdtdmJmRzdrc1gzSFcxMmtCYzdIUlFSSjI5SFpnd1MwMWlwU3hjai1mTHYwYmhNUkNwNktWVHhuWXpvOE5lT2lLVndzSHlmWXNpY1U?oc=5",
-          "tanggal": "04 Dec 2026, 23:53 WIB",
-          "timestamp": 1796403215,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "P4MI Sanggau Fasilitasi Pemulangan 126 Pekerja Migran Indonesia Bermasalah melalui PLBN Entikong KP2MI"
-        },
-        {
-          "judul": "Sinergi Lintas Instansi, BP3MI Jawa Timur Fasilitasi Kepulangan 105 Pekerja Migran Indonesia Rentan dari Malaysia - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd1pfVzRMS0hOZUw5TlVCMU1kckNBSENlbFE3c0tMQmZFcDRKZWl4bUp5eVhUaWRyeDBwazNFa210dEw0OGxOSEY2N3RpbkNMcTR0eWttdTMzUFdsVDZtNkRWdzdPZ3pBRG9wZHlFempQeG1xU0J3MjRNNTVFa2VRMlhVZmNMU0dqY0VkTWxpZ2UzblBueFBZTU9YN3BvTVhqN1ZUZU1ZLUluRmJxYk9xSmZkTm4tTVhfQ01ZSGlBSlc5WmxDNEIzYkVmbjEyRDN2TnNKMmJycUpDM25nc2FF?oc=5",
-          "tanggal": "04 Dec 2026, 19:01 WIB",
-          "timestamp": 1796385688,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": true,
-          "skor_ln": 3,
-          "tag_ln": [
-            "Malaysia"
-          ],
-          "ringkasan": "Sinergi Lintas Instansi, BP3MI Jawa Timur Fasilitasi Kepulangan 105 Pekerja Migran Indonesia Rentan dari Malaysia KP2MI"
-        },
-        {
-          "judul": "BP3MI DKI Jakarta Fasilitasi Pemulangan 9 Pekerja Migran Indonesia Bermasalah yang Dideportasi dari Malaysia - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVmpEcTNwbTZ4aHNjMUVlWGlQM0pmdTkxY19IR0RJcFp6RmVDQW42c1NFWURlMGRNQ0hRNnI0NlczeFB4R08wOHJJcDRkZzlTVlJyRjV0U2JTR1VMaVJ6MDkwMHYwTzlKNTMxME1XZUZONnYyYWRWc0d3M3lFd3lDTDg0My12ZXhGTFRhU3IxWkVkVFJuRTVsTVh2ZUJBVHdmVWh1OUlsNkd0c2JKWmlLRS1qaEJQNEd4UWdJY2hlVUZxaXNlaWd1aVVGSDdJY0FOVDhSaXR6MkdlZw?oc=5",
-          "tanggal": "04 Dec 2026, 00:12 WIB",
-          "timestamp": 1796317920,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": true,
-          "skor_ln": 3,
-          "tag_ln": [
-            "Malaysia"
-          ],
-          "ringkasan": "BP3MI DKI Jakarta Fasilitasi Pemulangan 9 Pekerja Migran Indonesia Bermasalah yang Dideportasi dari Malaysia KP2MI"
-        },
-        {
-          "judul": "BP3MI NTB Fasilitasi Seleksi CPMI Program SMK Go Global untuk Sektor Hospitality di Turki - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2kwVVBpZENyVmF2SUhnVkJEdzRnNGcxOC0zOEt1czk2ckRxTkFpQXBsdWFKNzdmZkd3Y3VKQnQ4M2xIWEJRZVJjSGNFZFdvMHJ1d0dOakRhTEt4UjcwVm0wdXA4LTRFRU10OWdGUnNUUTU1QnRhY18zYzktcWJXNmROa1BsVXQwNEJRRDBLOWtCUXdsWk4tYnV4YktJcDlQWFdRQUJnMjdZaEViM0FJRFg1aHJGUmppdmdraWtGSFpnLUlRTXc?oc=5",
-          "tanggal": "03 Dec 2026, 14:54 WIB",
-          "timestamp": 1796284443,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 2,
-          "tag_ln": [
-            "Turki"
-          ],
-          "ringkasan": "BP3MI NTB Fasilitasi Seleksi CPMI Program SMK Go Global untuk Sektor Hospitality di Turki KP2MI"
-        },
-        {
           "judul": "Perkuat SMK Go Global, Wamen Christina Evaluasi Mitra dan Bidik Kerja Sama Baru - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTJJUUFURHhCUnZHQnlfSE10enVJSFBacFRwU1VtU2Q1MkkwckhHQXM0Z0lZRE5qZWxnaWpleXc1Vkw5UlpLbERfT3FkRWNXV1hHOGNZWXBiTkZuOUhZb0dGa0V2cEFaWjB3RkRybGdTVXcwVklFMnZ3Z1c3WTM1ZlZIdFNhc0EtR3ZlQWZJVVlGZnZoX0xRSVlpQjI5VU4tc1dJTDFSU3ZNaGhQVDltc2F3?oc=5",
-          "tanggal": "03 Dec 2026, 08:47 WIB",
-          "timestamp": 1796262476,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Perkuat SMK Go Global, Wamen Christina Evaluasi Mitra dan Bidik Kerja Sama Baru KP2MI"
-        },
-        {
-          "judul": "Di Balik Koper Pekerja Migran, Ada Aturan Karantina yang Tak Boleh Terlewat - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3JEY2ZLOE14LUpXODNsVGFqR3pwQVV6b0VWZXBlNFNzdFE3VzBDVmhyak9kcVc3dllXaGtXQ3RCM0dHY01VaF9iOVI5SmdtVEZ3RjJoZ3JsRXo5NzVpOWxTSDdaLVJpRVJSZUt2ZGRKaUk5ZmRmRWwxM1lobEgyNW80bjlBX3JIXzdoTnFORnFsTUpJLTlBdkZpaEkzdXJrZlJZODRILS03XzhRQmdBYUZR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcmg0WE1QRjEzZVV6dlpHdEhZWlo4MXhnLXQzeXBUQWY3N2dwQjN6ODkzY3prNDZzd0xmdFMwdWhPZzdTNTl4c2JnaTlIUFBNN25uS0dZa1p5TEt2ZmNhY1prbnlFQmlmMnRaY0xoV3Y5NHljRWsxdHRYbXBmNklJQUFEMFQ0SVJJNklXWGNiS3dmVUNoTVBGb3lXMzl3cnktYUh3WHFSOGExelJvZDlOMndVUUxxSWt1UW9Wa2xPQQ?oc=5",
           "tanggal": "03 Dec 2026, 00:12 WIB",
           "timestamp": 1796231520,
           "hari_ini": false,
@@ -6583,22 +6617,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Di Balik Koper Pekerja Migran, Ada Aturan Karantina yang Tak Boleh Terlewat KP2MI"
-        },
-        {
-          "judul": "BP3MI Sulawesi Tengah Perkuat Pelindungan Pekerja Migran Indonesia, Siapkan Fasilitas Pelayanan di Pintu Kedatangan Internasional Bandara Palu - KP2MI",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPY0tyWU5WUHBKWElvb04wbU9aNmQzencwVHc1dnR1MkFFRXRFREVjcW1LazVVTzhXcDFGM1gzM2Y4RU9hdUxwaS1GVThTVFVVZEFqdm0xUlpKeDBudkxzaEhlbWxUUDJxS2JvNGVpdHN2UWEyX2dpb0RzZ1Vlc0s4M3FmRkVPdnRuWnVYdkhZT243SWFNY3BPLVFTejNhOHpBekFPTUlxZGR6UmZ0c0JKeUtBbEE2Z3lfNlpyUHBFX0xmRnl3TFhBWHQ5S3RMWWNUQnlkNzlYeVJEVFFlZmdhS0tjQkFYaUZUR1JUenVicnMzdFFWOV96U2NhSDJNaEF0YUFaNXpGaFVySUk?oc=5",
-          "tanggal": "02 Dec 2026, 00:02 WIB",
-          "timestamp": 1796144543,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "BP3MI Sulawesi Tengah Perkuat Pelindungan Pekerja Migran Indonesia, Siapkan Fasilitas Pelayanan di Pintu Kedatangan Internasional Bandara Palu KP2MI"
+          "ringkasan": "Perkuat SMK Go Global, Wamen Christina Evaluasi Mitra dan Bidik Kerja Sama Baru KP2MI"
         }
       ]
     },
@@ -6666,7 +6685,7 @@
       "kategori": "Pangan & Pertanian",
       "web": "https://pertanian.go.id/",
       "jumlah_rilis": 15,
-      "jumlah_hari_ini": 3,
+      "jumlah_hari_ini": 5,
       "jumlah_kemarin": 1,
       "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 0,
@@ -6687,6 +6706,23 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "BRMP Sumatera Barat Ikuti Penguatan Zona Integritas Kementan, Teguhkan Komitmen Antikorupsi pertanian.go.id"
+        },
+        {
+          "judul": "10.000 Motor Bantuan Kementan Permudah Tugas Penyuluh, Jangkau Petani hingga Wilayah Terpencil - pertanian.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS0ZieWZqMGZpRGRXbUJweGZUUXdwMld4aUdLbFAySGNLaVhhTjE2TWpibUZQbkdBUldDWlJfTS1XdnFkUFh2UjRCQzYzZEJadks1c05Pcl9pX1dLQnU5SWVjQlZhRE5lSktZWjZVeFY1ZFBfRXFsekpGZUtVUHdhQ0tTdDRwR0o4dWd4bkZUbmhHN2tnR3FaM09hR3haOGtkTER1TnpFU0pNRXpsdWlLblk1QThtZDU5OHd1NWFnQ0ZCQ2o2YlBVc2xuZUhtc0RDVGh5Rnln?oc=5",
+          "tanggal": "08 Dec 2026, 14:06 WIB",
+          "timestamp": 1796713562,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "gas"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "10.000 Motor Bantuan Kementan Permudah Tugas Penyuluh, Jangkau Petani hingga Wilayah Terpencil pertanian.go.id"
         },
         {
           "judul": "Berita BBRMP Babel - Roda Dua untuk Pengawal Lumbung Pangan - pertanian.go.id",
@@ -6721,6 +6757,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Sinergi Penyuluh Pertanian BRMP Kaltim dan Kaltara Mewujudkan Swasembada Pangan pertanian.go.id"
+        },
+        {
+          "judul": "NTB Terima 206 Unit Motor Penyuluh dari Mentan - pertanian.go.id",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXpub2J4WVJBdGl2OGpTMlJiOVlzTU5USFktOXpMYTFQNHNQbGIxUlZGZEtueUtRNEs5eTY5eVE5M0lQTkhZMV8wYkhJZ003VzhIazlUU1hkd2J5aE9wVlU3NXJhRzIwcFNLa1AzajB5dmU0Vmo3b0xIdmpJQURrMlc2TFExTzBZT3VjTFkwbw?oc=5",
+          "tanggal": "08 Dec 2026, 13:05 WIB",
+          "timestamp": 1796709950,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "NTB Terima 206 Unit Motor Penyuluh dari Mentan pertanian.go.id"
         },
         {
           "judul": "BRMP Sulawesi Selatan Ikuti Lokakarya Pemantauan Air untuk Dukung Produksi Padi Cerdas Iklim - pertanian.go.id",
@@ -6843,21 +6894,6 @@
           "ringkasan": "Kementan Buka 2.364 Formasi CPNS 2026, Perkuat SDM Pertanian pertanian.go.id"
         },
         {
-          "judul": "BRMP Kalteng Raih Predikat Informatif pada Anugerah Keterbukaan Informasi Publik 2026 ‎ - pertanian.go.id",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZG96Y3FWZ0xER0gtVkRYZW5qUXZyczRhRi1qNXljRmFPNVNhZVg3UlhSVTVCV1l4THU4R3pKTGZPeExoMExPRHV0LUdwaFVMWFUzQUVHN01LNlh4bDF1RGpEcnFnSXpZWDJXSzhRWDZ2bkM5bkxKUl95aGI5NU5zSVlBRkt0YkU0WkdWclFzUWdlVjJzVnN1R19XUWl1NjE5aDZVNE1UT19tOVU3bUlwVHJESm83RmRYdm1OcmxyNW5qVEZPU3U1eQ?oc=5",
-          "tanggal": "01 Dec 2026, 21:24 WIB",
-          "timestamp": 1796135060,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "BRMP Kalteng Raih Predikat Informatif pada Anugerah Keterbukaan Informasi Publik 2026 ‎ pertanian.go.id"
-        },
-        {
           "judul": "Berita Balai Besar Penerapan Modernisasi Pertanian Jawa Timur - PROGRAM ICARE BRMP JAWA TIMUR SALURKAN 50 PASANG TYTO ALBA UNTUK DUKUNG PERTANIAN RAMAH LINGKUNGAN - pertanian.go.id",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0VqZ3FNeEtzSUx3clRDdGlKWGVqVzlaQlFFZF9QV3JGd3pDLUNnYlBYZU1KWERReVRfRGJOZElrMlI3T3YwU1RXeVpxMmtlVVhSOHVkNDF5OWxiQ1pVaEVmNmlXMW1zQy1adll2MHVUX0hRYlI0OTIzMDFidWl1NzBpT0duUmM1dURXNGdIRWRyeDlQRk9XMGxjbmh5MkpPM1FLcFBKZDlEaE1GMEI0a0l1Q3lWWEE1engwVjFsM2pQZUtCYURXNHNiT3d3eGo1VllDU3M5TQ?oc=5",
           "tanggal": "01 Dec 2026, 17:05 WIB",
@@ -6886,21 +6922,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "TINGKATKAN KAPASITAS PELAKU USAHA PERTANIAN MELALUI BIMTEK PENGURUSAN LEGALTAS USAHA pertanian.go.id"
-        },
-        {
-          "judul": "BRMP Papua Barat Raih Peringkat VIII dalam Penganugerahan Keterbukaan Informasi Publik Kementan - pertanian.go.id",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSnFRVmtKOVFoOGJ0eWNwandKM1NlVUctX0dmVDJBSHdaaUMzSUY1X09vYW5sLWhMUWVUV2pyYTVHbEo1N3dxeXNKME81MFFockozSmdEZzI1NEx2TWtEWnZHYmRwOWdoSno3NkhQUU13QnlGZlhyVTNFZ3o3OEt2MnR0d0JyNkFzQVBja3JtUk40MVVGcC1LRXI3UkpoQnU0Y3RNQTFoRDNfTnRjZjdzMEZmNUJnVS1BSzV3a2V2aE4wWUk3M0NwRld2VEdwRVp0c0JqM2JYMUdoUQ?oc=5",
-          "tanggal": "01 Dec 2026, 16:16 WIB",
-          "timestamp": 1796116572,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "BRMP Papua Barat Raih Peringkat VIII dalam Penganugerahan Keterbukaan Informasi Publik Kementan pertanian.go.id"
         }
       ]
     },
@@ -7181,10 +7202,10 @@
           "ringkasan": "Budayakan Cinta Lingkungan, SMAN 1 Padalarang Raih Adiwiyata Mandiri 2026 RRI.co.id"
         },
         {
-          "judul": "Lampung Ukir Prestasi Nasional, 34 Sekolah Raih Adiwiyata dari KLH/BPLH - News Lampung Terkini",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzRQM1FmTDg0cnpIdnJ6RlNCUnI3VEU1U05pQ2VpWmhQang3OHpJLUpPUmNrei03RnlHVmNfeHNPNkFpT2ZlT0hONXZRT0VrZ0Jzdmw4c2R6bURmXzlFemxPeVc3NW5PYWxTSUxlNEt3dDRFbUM1WEFNTDd0Wjc2b1d5ODJYYWotcGNLS0pQYlRqTFFqaERBYXZoZjZaUzdDY0ZlNGVmbGhTWVROeFl0M2VMZkkwYlVuSGc?oc=5",
-          "tanggal": "02 Dec 2026, 10:56 WIB",
-          "timestamp": 1796183799,
+          "judul": "Lampung Ukir Prestasi Nasional, 34 Sekolah Raih Adiwiyata dari KLH/BPLH - be1lampung.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFlYcVplUWl2enBzdS1kbmhKRXhMSWdYQ3RCTU5NVWI4WnZiM3Z5azVjSFdieWxNV01DbUU5WHdka0FDbGN5SU9wSGdfTlNVaEE1WWhJMnVYMXUwMzU4cWZVa3JoTUNBWkJiU09uMVNFWlNSR255blRjTFNUZVJXU3FzUWlwZ1BhR0tpSlA0ZlpvTFpZY0NLZ3hpQ0FqZ2xFSmVydjRIZw?oc=5",
+          "tanggal": "01 Dec 2026, 20:37 WIB",
+          "timestamp": 1796132269,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -7193,7 +7214,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Lampung Ukir Prestasi Nasional, 34 Sekolah Raih Adiwiyata dari KLH/BPLH News Lampung Terkini"
+          "ringkasan": "Lampung Ukir Prestasi Nasional, 34 Sekolah Raih Adiwiyata dari KLH/BPLH be1lampung.com"
         }
       ]
     },
@@ -7204,7 +7225,7 @@
       "web": "https://kkp.go.id/",
       "jumlah_rilis": 14,
       "jumlah_hari_ini": 0,
-      "jumlah_kemarin": 1,
+      "jumlah_kemarin": 2,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 0,
       "rilis": [
@@ -7224,6 +7245,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Satgas P2BBL Berhasil Gagalkan Upaya Penyelundupan 619 Ribu Ekor BBL Senilai Rp92,65 M Kementerian Kelautan dan Perikanan"
+        },
+        {
+          "judul": "PPID | Kementerian Kelautan dan Perikanan - Kementerian Kelautan dan Perikanan",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWWVkSUFqMWlrWXJjNnp1bnQwTXRGUnVrYlVxampBRzYtWktaN0VuRFFmUVd2VjNaSlZaMG80NVdybkR0bUdxZ1otcW1WVi1MNkMydHVjVmF1bDVYRVZqb2Fkdk1rNmhta3lMb2ZERmVHdVNkSENYdk5wMWcxWmRFSndMb3VldWQ0UHUwMjMxRmxZX2NYNHpQWmpydDhNbXcwenRWTW0zUjAxQjdzdVVxMXU3ZFdfbjQ1S3EzVXlObmhMZkxyb3V5UkFOSnU3TWFUZ1UtZ2xLRWZUbWt3bGkzdF9LRjVUeWNNOWxYcnpKWnB0aU9tNENDcHlxZm9INFZFcndmTjVmYw?oc=5",
+          "tanggal": "07 Dec 2026, 18:05 WIB",
+          "timestamp": 1796641552,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "PPID | Kementerian Kelautan dan Perikanan Kementerian Kelautan dan Perikanan"
         },
         {
           "judul": "Bazar Produk Kelautan dan Perikanan Spesial Akhir Tahun | Banner | KKP - Kementerian Kelautan dan Perikanan",
@@ -7329,21 +7365,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Direktorat Jenderal Pengawasan Sumber Daya Kelautan dan Perikanan Kementerian Kelautan dan Perikanan"
-        },
-        {
-          "judul": "Direktorat Jenderal Pengelolaan Kelautan | KKP - Kementerian Kelautan dan Perikanan",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWJFZERWTVNRWHpVZHZodkFYTFZXaTh3Um15T0JtM1ZFMk8tT2FqMHVzWUo0bnJ5bHR6alk3SmhhS0l3d1VYZzdPX3htX053MU83eThlUTViZ1o4ZHFHMld3Y1N6dlpIWjZtOEJEazdmM0Z6b3RHVmhqU1V6aTdqTFNUS0E?oc=5",
-          "tanggal": "04 Dec 2026, 15:00 WIB",
-          "timestamp": 1796371200,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Direktorat Jenderal Pengelolaan Kelautan | KKP Kementerian Kelautan dan Perikanan"
         },
         {
           "judul": "DASHBOARD PUBLIKASI DATA - Kementerian Kelautan dan Perikanan",
@@ -8797,10 +8818,10 @@
           "ringkasan": "AKTIF Music Opens Access for Bali Musicians to Connect with the Industry Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia"
         },
         {
-          "judul": "The Story of Admiral Malahayati Enriches Aceh's Film Ecosystem Development - Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWpSR2o4enE3clotVDJBRlRqaHFDbmZ6a1FFaFd6NXBKNURjMUVHMkdUQTlPTXBkYWtwUzhsRFY1eUtpcnZlRFl4M2ExeEFNU25Ob2pqWm9nSWpRYklwWnBPZHdYd1ZoWGNXeURIdHFsanVaT2VNMVZUdlRVQnhWbjduYVRjcnhUOEJkbGVUMFFoRDg?oc=5",
+          "judul": "Indonesia – Saudi Arabia Unite Creative Economy Strengths, Unlocking Collaboration Opportunities in the Film Subsector - Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUVzY0Nyd3luanBHczhfeFJIT1paRU9scERZUnZiX3VRT2hPREJ4YzJ3aFJUS0ZiZk1PSkR4NFJBTDNCSG5HNm5LTmpkaVJiaHYzTnpvQ0VNNWx4MWlnYjFBR2t5dTd6RS1WdXB1Vy1HUEdTY3Z1ZzF0Ri01anU0WVpBd1FJdWk0UmNMdGhkTllWY25CZzd5UGtzanQ1dnFPbmFIM1h4MWVzUDhUNHlXWWRrX1hJMEczdzZJMml4TFlCamFGLThUc3ptTmJydw?oc=5",
           "tanggal": "02 Dec 2026, 18:05 WIB",
-          "timestamp": 1796209552,
+          "timestamp": 1796209556,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -8809,7 +8830,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "The Story of Admiral Malahayati Enriches Aceh's Film Ecosystem Development Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia"
+          "ringkasan": "Indonesia – Saudi Arabia Unite Creative Economy Strengths, Unlocking Collaboration Opportunities in the Film Subsector Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia"
         },
         {
           "judul": "Ministry of Creative Economy Cultivates an AI-Proficient Young Generation in Aceh - Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia",
@@ -8932,6 +8953,36 @@
           "ringkasan": "Oleh: Ni Luh Nyoman Sumiati Bayangkan sepuluh atau lima belas tahun dari sekarang, hotel-hotel di Bali kesulitan mencari tenaga BKKBN Pusat"
         },
         {
+          "judul": "Peluncuran Laporan Situasi Kependudukan Dunia 2026 - BKKBN Pusat",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWZZUEcxTWZCSDlDWlkxbVBrNG0tVHh2d08tZWlocS04N0RzaUxOVFlPcHJUeHVpMF9qZW1vVVUybzdjQzRKVzRKN2FuakV6ckdNWTR2djV5MEZiTXpRTFJJOEVEWXpKSGVfS3NWc25wS2lHWW9GVG1JcjdKX0F6RlZVMVlpU1BUM3FLNFZSUE1xMGJ0eDhoZll2dDhEZnQ1ZDhObXdLZW5RRTdzVmVpekQwMnNySHlzNUZjUHdJd0ZJbmpmcjVyWUp3?oc=5",
+          "tanggal": "05 Dec 2026, 14:50 WIB",
+          "timestamp": 1796457013,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Peluncuran Laporan Situasi Kependudukan Dunia 2026 BKKBN Pusat"
+        },
+        {
+          "judul": "Bullying Bukan Bercanda! - BKKBN Pusat",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbElLbG04UjN1aTJ3T0lHemRoeWRwZ3JMSWlDUG9mX0pOcmV4MEw1RElWMjU2NHBrclFWVjF5VjhWVkx4V0dKY3Ixd21ZRlR6Mnh6VTgxNVF5Qkh0Rnk5TzVxS0RmdERfQzBNb21NWmJQODkyY2R3anJZYXdEZjNmaVNXeEJTS0JVeGk5NnJIUU1paUh1dGRxaQ?oc=5",
+          "tanggal": "03 Dec 2026, 15:39 WIB",
+          "timestamp": 1796287162,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bullying Bukan Bercanda! BKKBN Pusat"
+        },
+        {
           "judul": "Cara Orang Tua Mengajarkan dan Melatih Anak dalam Mengendalikan Emosi dan Mengendalikan Diri - BKKBN Pusat",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdC1Ick5jVEpzcFJHb3VTSUllZUVDdUdjbnNQRDBoTFJWZjZXSWVJdzN6bVFSa1pDM1A5WndJX2ZnOFBLOXZJQ2FsOUVpaXFlMS1ESndoM1JBX0dreW50Mm9DaUhJalpNQU9qaXRFNDlwa3I1QndkZ2NNeGdmQV9zQkZqNUVVWWtLZTVfZ0RqVjVua1pwQTRUX3Z5X2t3NUppREFrbWV3T2NIbnlPS1I0SmhOZktkRHdlSFlxQnV3aEVFclB0cHBUSlRDOVBTVDdHbHJGXzl4M2k3SXNidEJVSVNjNA?oc=5",
           "tanggal": "02 Dec 2026, 18:08 WIB",
@@ -9050,36 +9101,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Saatnya Kita Lawan Si Malas BKKBN Pusat"
-        },
-        {
-          "judul": "Infografis - BKKBN Pusat",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92djhLRGVFMmJFS053MWtfZkRSM2oxaTFNbEt4RnNKbjBZelREX3IyLURPNXVTVnFWSUVqVGdsdjhjSWF6cWlLMm9MOTlnYVdqMDZrRWJuWWpSRlBXOGhBRmxYTnJUdHQ3QmVqeGJWenB1bEttN2VReE0zbHE?oc=5",
-          "tanggal": "01 Dec 2026, 16:09 WIB",
-          "timestamp": 1796116167,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Infografis BKKBN Pusat"
-        },
-        {
-          "judul": "Buku/Materi Kependudukan - BKKBN Pusat",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbnlrQU5wMTYzbmVoQzhORmlRQ1pxTGRiWExLSXF3ZzJaWHZ1MmlLSnNZSjdad2tfbFN5aEcyNjY5UzFsbGYtcTg3NUc4dl81cWl3WXBzVjBmYVJsM2Zoek9ScEJhYkdRelU4Z0VMSUxjWllIOFo2R3hYRnRiQQ?oc=5",
-          "tanggal": "01 Dec 2026, 15:39 WIB",
-          "timestamp": 1796114382,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Buku/Materi Kependudukan BKKBN Pusat"
         }
       ]
     },
@@ -9396,7 +9417,7 @@
       "nama": "Kementerian Pemuda dan Olahraga",
       "kategori": "Pemuda & Olahraga",
       "web": "https://www.kemenpora.go.id/",
-      "jumlah_rilis": 9,
+      "jumlah_rilis": 8,
       "jumlah_hari_ini": 0,
       "jumlah_kemarin": 3,
       "jumlah_terpenting": 0,
@@ -9467,21 +9488,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "SIWO Awards 2026, Wamenpora Taufik: Media Punya Peran Penting dal Kementerian Pemuda dan Olahraga"
-        },
-        {
-          "judul": "HASIL PENCARIAN DARI: - Kementerian Pemuda dan Olahraga",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00bzVBLTkwVm1tZEtKNDR5VGNIYy1ZVTZ2VTNBZTFld0pSdGZEdjUxZm9aSExvelYyVUF4RnhVRTNSWHYxcnBCSzd1US10cFlPMDNUaFcyWjlPc2xkaTdlbFNETEFjbHZNU0w4?oc=5",
-          "tanggal": "05 Dec 2026, 01:41 WIB",
-          "timestamp": 1796409696,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "HASIL PENCARIAN DARI: Kementerian Pemuda dan Olahraga"
         },
         {
           "judul": "Hari Disabilitas Internasional 2026: Olahraga Milik Semua, Anak Muda Punya Peran - Kementerian Pemuda dan Olahraga",
@@ -10340,8 +10346,8 @@
       "nama": "Kementerian Investasi dan Hilirisasi / BKPM",
       "kategori": "Investasi & Ekonomi",
       "web": "https://www.bkpm.go.id/",
-      "jumlah_rilis": 7,
-      "jumlah_hari_ini": 2,
+      "jumlah_rilis": 8,
+      "jumlah_hari_ini": 3,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 2,
@@ -10366,8 +10372,8 @@
           "ringkasan": "Usai Pertemuan Prabowo-Xi Jinping, ICIC Bidik Investasi Sektor Produktif di Indonesia - Tiongkok | Icic Berita Head Topics"
         },
         {
-          "judul": "35 kesepakatan bisnis Indonesia-Tiongkok diteken, rencana investasi tembus Rp274 triliun - ANTARA News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQktTdnBwY3FvTGNYOHVnOEkwcFY4NEFtV244WC1YTHZSQ0pBa1FjOUlmSDRIQUJKTER5ZFp5SVRKUUEwb1JIZXZqV0VNd2ZYRzNtSWFvLTdoZUFlVHJTY1VkTWN2ZEZ1YWtfc2hVSDJhVWtiV2VsRDhzWWY2MnJzN055NGEyYTVLcGhiX2I4Y0FvSXlBYWtjc3BtaldGZW8talF4OE5VR1FYOXpVZk9Mb1RmY3IxYnBCV3ZJSk1US21yQmdUTUc0TDJHZ2ktNFVDU3c?oc=5",
+          "judul": "35 kesepakatan bisnis Indonesia-Tiongkok diteken, rencana investasi tembus Rp274 triliun - ANTARA News Bali",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGw2SFRJZUw5ZjZKcHRNckc1aVBZWGVOMll0QTJhTVpicHplc1JOWkRfU3NTZ0UzRG5wVEZZZlNnNm16Ry1fZ3ZpX0pfS3h6dTdiZ3J3cU0xb0ZnTmdNd2NwNkkyamU1NXV0Mk9vRlVwQW9RVzl5LXdIWFM3ZVUyTjBZdXZ0cnBDSEU1M01wNFh1aDktdG5RTGdhMGE4THVNNVA3R1JENGFIV0pxZEtITTZGZUNJcHh6dDJfLUdnS2V0VVVkbmhtTlEwNFRTbUU?oc=5",
           "tanggal": "02 Dec 2026, 17:02 WIB",
           "timestamp": 1796205720,
           "hari_ini": false,
@@ -10382,7 +10388,7 @@
           "tag_ln": [
             "Tiongkok"
           ],
-          "ringkasan": "35 kesepakatan bisnis Indonesia-Tiongkok diteken, rencana investasi tembus Rp274 triliun ANTARA News"
+          "ringkasan": "35 kesepakatan bisnis Indonesia-Tiongkok diteken, rencana investasi tembus Rp274 triliun ANTARA News Bali"
         },
         {
           "judul": "Video: Nvidia Jajaki Investasi Rp 81 T di Batam, BKPM Permudah Izin - Head Topics",
@@ -10436,6 +10442,21 @@
           "ringkasan": "Pemerintah Buka Peluang Kopi dan Tembakau Masuk Hilirisasi BeritaJejaring.co.id"
         },
         {
+          "judul": "Pemerintah Buka Peluang Hilirisasi Kopi dan Tembakau - Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkRXhubFBRMFFsSG9ReWNDWGJaRll4N0RKWi1nb29FRDhtNnpkd01KUFNOTEpTZTd3TmlGSElCcmliOHFXT1BSYUlmc3F2V0hyXzF1UWRtblZtZGtZQUZKamhhamFxRElz?oc=5",
+          "tanggal": "08 Dec 2026, 11:29 WIB",
+          "timestamp": 1796704178,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Pemerintah Buka Peluang Hilirisasi Kopi dan Tembakau Demokratis.co.id"
+        },
+        {
           "judul": "Kopi & Tembakau Masuk Daftar Hilirisasi, Pemerintah Incar Rp 663 T - detikFinance",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWptZlg1VVBLT1R5cXNmVGVFMWlGTVNEMUJZbWc1RjhjNjlHZ1YwOVlBUHNScHg0emhXaTd1ci04Q0FvdEczTEkzV3dVak8zNWpCVG9yX0ZUbFMwcncxeGtDTEZkOUlYcG1ZbmllMDNQbFFIRGZMQmRGam1zV1VMMjExNlpiNFFmWU82RHYzVHZSWjdqamtQcC1YMTA3Yi02aVVHUmd0SE4xTkhoc1NGX2txMFFvV2w5NlBqYVp30gHDAUFVX3lxTE9iYUVOaV9JZXVxek54cWRkZ3JYaFozMnF6eUo5T0VHb3hWVXhCdjdlOGxTNEZURmJGQm9fV0N5aXFhX3RLN3RMZDVuLXJXd01mRUJkRnlYM3lGMVhwN0lCazM1dTVsemlLNl9HMjFJQ1kyNjdHbFVrc3YwTkhUazdseDB2alZkS3RZMVBzRnNQWEFrQXoyZ3BuYlNmeXVpSVRXYkVhLUVfc3FOWG5mWFc0Q3JXcTAtd1J0dlZjNXZuNEZhUQ?oc=5",
           "tanggal": "08 Dec 2026, 11:22 WIB",
@@ -10474,8 +10495,8 @@
       "web": "https://bnpb.go.id/berita",
       "jumlah_rilis": 15,
       "jumlah_hari_ini": 0,
-      "jumlah_kemarin": 7,
-      "jumlah_terpenting": 3,
+      "jumlah_kemarin": 6,
+      "jumlah_terpenting": 4,
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
@@ -10531,8 +10552,25 @@
           "ringkasan": "BNPB Perkuat Kesiapsiagaan Darurat dan Logistik di Jawa Timur Hadapi Potensi Bencana Badan Nasional Penanggulangan Bencana"
         },
         {
+          "judul": "Banjir Tujuh Wilayah Sumut, Penanganan Warga Terdampak Terus Dilakukan - Badan Nasional Penanggulangan Bencana",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0Zibk1ZNkV2amQ2WXdJZ3JUd3QwOGc1QXQ2SGJETjBrTVNyUVE3cGRhS0hHdVkyZEpBRllkRzhKVXBSTHBLdGx2OWRLY0hwV2xCTWNFbDRhRVFmb19DU0kwWFZTSThXYlpqUlNxeVRzdUFKbmtnQnRLSmdXT0hUWjV0bWpQU1N6YzFQdl9ya25zdWxpWC10NkpDSkRKOU5Z?oc=5",
+          "tanggal": "03 Dec 2026, 17:21 WIB",
+          "timestamp": 1796293260,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": true,
+          "skor_prioritas": 3,
+          "tag_isu": [
+            "banjir"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Banjir Tujuh Wilayah Sumut, Penanganan Warga Terdampak Terus Dilakukan Badan Nasional Penanggulangan Bencana"
+        },
+        {
           "judul": "BNPB Dorong Kebijakan Berbasis Ilmu Pengetahuan Lewat Perguruan Tinggi - Badan Nasional Penanggulangan Bencana",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2x4UWJfZDFFOWtLVGhKUjlYc2dnN1hMQUZiOG1fcHNSUkdkS1BwUTNfUGlFZWJRSEMzZHJkeS1yN1k0dUNKSFhOS3hQSTRWUDlnNVJkRDk0dm1lWlBOcUNaSnN4dzF3RWNFenphbjdnRHBlZE5RYXdGVkdvNjFzcTliYmRtbEtQOFZkT0RBWjZiSGhIcmhndXR3WlY?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmd4TVZENnZ6SktmUG5JSUZXNUlFOEZyRm4yQTRZWVNIZzFPUkNPSHN2ZHMycmFuNVg2NWI5UTFJbnFzU0JTN084Ty0yZEJhM0k5ZktWaHFOamRLRmo4cmRIbV93d0Z0R01Fd1hnc19mTDVOUkpLdUo2NnJXdXQwM1hyU0ZnTmkxRU11NWNJVU5TOHRITG85UkdEQUpScU5ZVUE?oc=5",
           "tanggal": "07 Dec 2026, 17:56 WIB",
           "timestamp": 1796640960,
           "hari_ini": false,
@@ -10574,21 +10612,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "BNPB Bersama Komisi VIII DPR RI Dorong Pemanfaatan Aplikasi DKMS dalam Pengelolaan Pengetahuan Kebencanaan Badan Nasional Penanggulangan Bencana"
-        },
-        {
-          "judul": "Perkembangan Situasi dan Penanganan Bencana di Tanah Air 7 Desember 2026 - Badan Nasional Penanggulangan Bencana",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXlXSTdtSlpKSXotc0NoTHdKVkdRTU1mVldraFFqSlhsZkJwc196TkRpUjJ0Mm5zRFhxQkkyMUlIOUdKcl9mR1A3Q293M0ZzMFgtWWJ6dDFIRWZ0M3FpQnpuUGNxQzJ6bEdhWDZxRGJCaDRSZm5mQ2NEYXptWXRuZDg4SmcydENGMHE5T2ZTQU9PQ2JXMmh0d3NZTlJlSjA?oc=5",
-          "tanggal": "07 Dec 2026, 12:02 WIB",
-          "timestamp": 1796619720,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Perkembangan Situasi dan Penanganan Bencana di Tanah Air 7 Desember 2026 Badan Nasional Penanggulangan Bencana"
         },
         {
           "judul": "Badan Nasional Penanggulangan Bencana - Badan Nasional Penanggulangan Bencana",
@@ -10754,6 +10777,21 @@
           "ringkasan": "Dorong Hilirisasi Kratom BBPOM di Pontianak Edukasi Standar Mutu melalui GMP dan CPOBAB Balai Besar POM di Pontianak"
         },
         {
+          "judul": "BPOM Permudah Registrasi Obat Bahan Alam dan Obat Kuasi melalui Penyempurnaan Regulasi - pom.go.id",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmNiSk1tejR5aHlQay1fOXE2U19zQ3g5dGZZY3Q5cExMYlJkT2EyZ25Zb0NpWUVLQXY5SGdhNkxwQ0R4allKRHRxU2NPcFM5aGFFbUhpMmxXMkc5NTBMZksxR2ZDemgwdVVpdTVLbWw2RElSUlY1Njh5TWRaNjZmOXVUcXp1OVZtZDgybVJ4YTdDN2p3VDFMZUxpNWxkaDlFdGUxbnlHYkw3MDZkcW1SNEZrWnBXUQ?oc=5",
+          "tanggal": "04 Dec 2026, 14:41 WIB",
+          "timestamp": 1796370105,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "BPOM Permudah Registrasi Obat Bahan Alam dan Obat Kuasi melalui Penyempurnaan Regulasi pom.go.id"
+        },
+        {
           "judul": "Berita - Balai POM di Batam",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEF5Mk13WTJyblVraVZCMWtGaHlNWEpQa2pnRElXM2RXc0s0eDliZTN5NlI5R3ByS1ljNkI1N3FMYi16V1cwNWhXLWxKMmlRbF81MHM4ZjN3YzJMaHZKYnpxYTA2Z1otb1lPSXlJOXh3RXFZb2l2SHExX0JFV2JWSk16cFZIdGJiZmpOcGctLThqSk1lLUE5bmFIdFBkU2R1allSTDNCeElKaUlTYXJ5UUxQSkhvR1FFeEVQWQ?oc=5",
           "tanggal": "03 Dec 2026, 20:51 WIB",
@@ -10842,21 +10880,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Penyesuaian Wajib Bersertifikat Halal pom.go.id"
-        },
-        {
-          "judul": "Berita - Balai Besar POM di Jakarta",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPU1lOTmNlZFc2UWZmX01MdEJjb2s4VTkxZldVT2R5bUx6SUF0RzJrWXEzckJKT1lpYlRQVnJIQ1NzX01tNGZQaDUySTE1MlJvYzRsWmtiTVFrcHloRmgxUkxpTEpoSUJ2bTB0dVhOV3R5bnAzd2psWjdINXFlUkhqSmYyclVXMnJoVER6X3Q5LV9JbkRLNFFKTi1xalZSRHJYTGVGLWFzRFRBdGJ3MGhyWGhsYWVpQ0tNaWNhcTRKbjRFUHZCMU5DbHhzVEFySlo1RU5VcFFIdUp4MWdMaldjMDR2ODNwbmJyVjROekFwR1VzTmdfaTdaMzYzM2Y1dEctWldOb0tXenBMRHJy?oc=5",
-          "tanggal": "01 Dec 2026, 16:18 WIB",
-          "timestamp": 1796116698,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Berita Balai Besar POM di Jakarta"
         },
         {
           "judul": "BPOM Hadirkan Layanan Konsultasi Hybrid dan Terima Audiensi Pelaku Usaha di GHPRS Forum 2026 - pom.go.id",
@@ -11244,6 +11267,21 @@
           "ringkasan": "KPK Tahan Tersangka Suap Proyek Pembangunan dan Pemeliharaan Jalur Kereta Api di Lingkungan DJKA Jawa Timur KPK"
         },
         {
+          "judul": "Bukan Sekadar Kejar Serapan, KPK Pastikan Belanja Daerah Maluku Utara Lebih Berkualitas - www.kpk.go.id",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR25NYUdCNUNtU3FYTlJpMnNvalY3NWYxQkZ0SkNtc2ctQkYwQkdBY09xZ1I2bmtaOE9ueTZPcF9kNWpLanBzZ0RzcXl4MVhQSU9jMzFtT3U5c01xOFRfTDNEbHRocDhBZnpRdW5fWGNFdFFWR016THdTcmtiNVllMHBSRGJHZ05rVXZSY25MaEZUMU54Q2M0d0hfUTVHZTFsT08zUFprU0dkNUtqN0xUZkxLUFgwcEVlR3Rkc0oyLU5mUnVwNFQ0ekw0WWRoQ2tjWGpv?oc=5",
+          "tanggal": "08 Dec 2026, 16:13 WIB",
+          "timestamp": 1796721186,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bukan Sekadar Kejar Serapan, KPK Pastikan Belanja Daerah Maluku Utara Lebih Berkualitas www.kpk.go.id"
+        },
+        {
           "judul": "Cegah Praktik Suap Lewat Agen dan Broker, KPK dan IFG Kawal Pembenahan Tata Kelola - kpk.go.id",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWZneU9NWFoxZDE0cmRieUZqanhpNV9Lc1VHbVVReVdFLUw4T1dVZzJqeVMwdzNud1VvQUoyQUw1MUF6NDNWbXphQ0FVcEpZOVRKbjhoV2JNNmI4NlF6RmVWcWJKVGhfX0xla0VLYmpONk1BZmZXRVQ3VGtiNWtzVFZCYnZDcGJhLTRjZXhqTFlidlZUVExJOWpWTW96MkFqV2ZVYVVwb0tMQmMtbzcxV1NJaWQ4N3QwNkVPX2Y0clVXdE9DQVlvVmxrNms?oc=5",
           "tanggal": "08 Dec 2026, 13:15 WIB",
@@ -11287,21 +11325,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Cegah Praktik Suap Lewat Agen dan Broker, KPK dan IFG Kawal Pembenahan Tata Kelola KPK"
-        },
-        {
-          "judul": "Hakordia 2026 di Sulteng, KPK Dorong Inovasi Pelayanan Publik yang Transparan dan Akuntabel - KPK",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVlESHVZSmVPeXFxNEVDQ3VVQ3VDOWN0Z2RXWV90SnNIQWJ1cVYzT1c4QjdPWVZXb21tV3hWeVREMmpkNE9VS3Rwek1iOGZRR0hlazlIVGlWNElZbVNLUUlad1gwbDdhNk9tTEZKbTgtQlJCek5sU1J3WHFZUHBVSS1waVNqUGtMTHR1X01sSnY3UzBwb2x6R290Q0xSb3VOMWtDZEs4LVQ4UlVpeUhlSXZxS2FXU1NhVDNIVjg5ejVTVFpMTTlUZW5zbkNhenpKQ3ZsVw?oc=5",
-          "tanggal": "08 Dec 2026, 13:08 WIB",
-          "timestamp": 1796710133,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Hakordia 2026 di Sulteng, KPK Dorong Inovasi Pelayanan Publik yang Transparan dan Akuntabel KPK"
         },
         {
           "judul": "KPK di Kemenko Infra: Nilai Besar Pembangunan Infrastruktur Menuntut Integritas Besar - kpk.go.id",
@@ -11491,6 +11514,21 @@
           "ringkasan": "plh kepala seksi intelijen kejaksaan negeri musi rawas wisnu ... Kejaksaan Agung Republik Indonesia"
         },
         {
+          "judul": "bpa catat realisasi penjualan 5 unit apartemen south hills l ... - Kejaksaan Agung",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuc2plOEVvand1NE5haDFNeXVBWkhGSjJxblBDZ1E5UmJGQjF5cjU0SHVfOS05dXFzVW1hWk9ZTDJGV3NZanJBTjZZWUhvZ1VSM29fcllsNEVMOG1wekc1QWRpb1o?oc=5",
+          "tanggal": "02 Dec 2026, 15:00 WIB",
+          "timestamp": 1796198400,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "bpa catat realisasi penjualan 5 unit apartemen south hills l ... Kejaksaan Agung"
+        },
+        {
           "judul": "Tim Penyidik JAM PIDSUS Periksa 4 Orang Saksi Terkait Perkara Komoditas Nikel - Kejaksaan Agung Republik Indonesia",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTnRwZmp3U1BUTXN2NDMwOWxfYXNRLUxUTl9jbV9fZGc5WXBLYktNSVk3QjNBbDI3bzBTMGVpNmxBcDJULUtfSDh6LURaeW9ZUnozU1d1YUx6UlcxWkZDQTZIV2ZMQV9ORWc?oc=5",
           "tanggal": "02 Dec 2026, 15:00 WIB",
@@ -11594,21 +11632,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Tim Penyidik JAM PIDSUS Periksa Seorang Saksi Terkait Perkara Pertambangan Mineral Bukan Logam PT PMM Kejaksaan Agung Republik Indonesia"
-        },
-        {
-          "judul": "jamintel dukung program prioritas bumn pt berdikara kawal pe ... - Kejaksaan Agung Republik Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ManJoT25ibVd5TkJfUzN5TDRydEE2UjBfWG1neG1XRDV0RWR2QXZTdmJCaEdlSERkZTZSckQ1c2g1NG8xWkt6ZzZpNE9zV0tQVGdaRGdpUGpGYjNxbzhfUmNlYW8?oc=5",
-          "tanggal": "02 Dec 2026, 15:00 WIB",
-          "timestamp": 1796198400,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "jamintel dukung program prioritas bumn pt berdikara kawal pe ... Kejaksaan Agung Republik Indonesia"
         }
       ]
     },
@@ -11617,7 +11640,7 @@
       "nama": "Tentara Nasional Indonesia (TNI)",
       "kategori": "Pertahanan & Keamanan",
       "web": "https://tni.mil.id/",
-      "jumlah_rilis": 2,
+      "jumlah_rilis": 3,
       "jumlah_hari_ini": 0,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 0,
@@ -11654,6 +11677,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Bedah Buku â€œDream I Never Knew I Hadâ€ , Panglima TNI Bagikan Inspirasi Perjalanan Pengabdian Mabes TNI"
+        },
+        {
+          "judul": "Panglima TNI Dampingi Presiden RI Panen Raya Bawang Putih di Lombok Timur - Mabes TNI",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDNES0Z1a2V1SUIzYVkwWE9OY1Q2V1ZucVJ0TWUzTzdjYjlkVm9pVmptcmV0RnRVaUwzWXdXTTI0ZDNvdjNuajRWVjA1cTk3cUV1NWR4UWhxcVlvZ1AxRkpOMUVwOGI1Qkpvd0U5bXZHa3pLa3RuNXc2X25nVjFxSFk3Z0NDZE1XNExBWmF4VHRvUU9wZDRNMl9Nd1ZXMW93WExCdWg4XzllMWlEX0E?oc=5",
+          "tanggal": "03 Dec 2026, 17:13 WIB",
+          "timestamp": 1796292795,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Panglima TNI Dampingi Presiden RI Panen Raya Bawang Putih di Lombok Timur Mabes TNI"
         }
       ]
     },
@@ -11906,10 +11944,27 @@
       "web": "https://www.bawaslu.go.id/",
       "jumlah_rilis": 15,
       "jumlah_hari_ini": 5,
-      "jumlah_kemarin": 1,
+      "jumlah_kemarin": 2,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 0,
       "rilis": [
+        {
+          "judul": "Bawaslu Baubau Diskusikan Tantangan dan Inovasi Administrasi Pengawasan Pemilu di Era Digital - Bawaslu",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkgzSDMzY2tXd0Y4R2VLYXU3OEFaWGNnQjhqRkh5WUJqUTFoelY4cVdJenoxZENMMktCM3JBMFBnVmhfQ3p6aUdneENhZnAzQnBWSTQ2TW9LSGo4MlB3eDVRUjR3bGJwRUVScWdlX1c1Rlh0RTJTWTJVeExjcmJsVi1fNDdqUjFNc2I2NjB6X1M1UkhRMkE4dkN0VmNjSmlzQ2JMbWNTanppOGNkVjl4WmVlamliT0xYRnJPdGxB?oc=5",
+          "tanggal": "08 Dec 2026, 13:00 WIB",
+          "timestamp": 1796709600,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "pemilu"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bawaslu Baubau Diskusikan Tantangan dan Inovasi Administrasi Pengawasan Pemilu di Era Digital Bawaslu"
+        },
         {
           "judul": "Bawaslu Bangkep dan Kesbangpol Perkuat Sinergi, Petakan Potensi Kerawanan Politik Menuju Pemilu 2029 - Bawaslu",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaElETy16Yl9HTGJtUU05RGJOWWx2MWZWWU83YV9EcWw0UVJrVUpZdjIwUnZoOU92bGhiTEtQeV9NM2VDWEp5TlZvSDRLc2tiSDJSUVVBOWRIOGIyT3RhWWlLWHF0Mk1RbFRibFVXZGZsTDZQcWs0SF9Gem5VQ1JlOEprbm9YaW9UOGZFZlZfc1YwMjgwSTJRcmo5cEF2LU45UzJWYnBvRmhtWFpqN0tJcVRvTFJPSXVoNXRxd1FCTTZydw?oc=5",
@@ -11926,6 +11981,23 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Bawaslu Bangkep dan Kesbangpol Perkuat Sinergi, Petakan Potensi Kerawanan Politik Menuju Pemilu 2029 Bawaslu"
+        },
+        {
+          "judul": "Bawaslu Lampung Jadikan Evaluasi Kinerja 2026 Bekal Pengawasan Pemilu 2029 - Bawaslu Provinsi Lampung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnFhelJtUHNFRzdIdFBNbHlnbVlkNWlqaFVDM3pvN2FfNUdKVW00NVlBSjFmcU5PX1V5ckxQRXJyUTFYR3FuaHdQOGJhUUNRMElSTVhDMVJXXzFMUS1ucEZWa1dQSWpYNVZyX2xQM0FiQUtfZkMxLUUxSXVnVk00R0wyNGthZm1qcnBUbVk2My1Ba2xCS19SdHJJYVpqempva2xMNVFHWW90T1Y4c0J4cA?oc=5",
+          "tanggal": "07 Dec 2026, 16:38 WIB",
+          "timestamp": 1796636280,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "pemilu"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bawaslu Lampung Jadikan Evaluasi Kinerja 2026 Bekal Pengawasan Pemilu 2029 Bawaslu Provinsi Lampung"
         },
         {
           "judul": "Pers Rilis: Bawaslu Magelang Borong Dua Penghargaan Nasional, Berita Terandal hingga Pencegahan Terproduktif - Bawaslu",
@@ -11962,23 +12034,6 @@
           "ringkasan": "Bawaslu Pulau Morotai Bagikan Praktik Baik Penanganan Pelanggaran Kode Etik di Tahap Showcase BM Vol II Jakarta Bawaslu"
         },
         {
-          "judul": "Dua Penghargaan Nasional Jadi Bukti Konsistensi Bawaslu Magelang Kawal Demokrasi - Bawaslu",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanFQdVVlckd3enVad2R6UGp0UV8xenZ0X18tNGFrcWZoX0JCalhSMVR0UmpzUUYyc2Y2b0FmLUNXVDFmQXdOby0yVmQzMnRpNjEwQ1U5bk9iQzNjTm1xRWxVVm9ocDRhVWJPS2tmUG94Tk5VNE1oMlpYTWFNS1JsdGxhc2dnNFFSMDRnNDNGUGlBb1dmN05LcjNaSDg2Z0MxX08tZnZiQWtrLVQ3d1hmNXlSNE1NS3RyX0JjNTZB?oc=5",
-          "tanggal": "05 Dec 2026, 08:37 WIB",
-          "timestamp": 1796434620,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "harga"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Dua Penghargaan Nasional Jadi Bukti Konsistensi Bawaslu Magelang Kawal Demokrasi Bawaslu"
-        },
-        {
           "judul": "Bawaslu Baubau Sosialisasikan Kesetaraan Hak Pilih kepada Siswa SLBN 1 Baubau - Bawaslu",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDI1UVZIdkRDQVVTZVJpcTRUZmk4TGsxUnd3cUlaNHlfSzNlVGJUWXJxeVdBYm1VeUNjbmtfX3ltSWhhZzV0UGxkOUF0VkdKN2p0U3ZTaVBqd3FZYnh3YlZiLUh6Z1lSNG01NGJNRTc2N2ljRXBJUzdsWGhfMDl1Rm14WUtJUW5UNEw0VVZ0NVZpRktEV0J2XzQtM3h1UDFqNlROZ3NsS3llNDg1OGE3WWN5Yw?oc=5",
           "tanggal": "08 Dec 2026, 12:05 WIB",
@@ -11992,21 +12047,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Bawaslu Baubau Sosialisasikan Kesetaraan Hak Pilih kepada Siswa SLBN 1 Baubau Bawaslu"
-        },
-        {
-          "judul": "Bawaslu Bangkep Perkuat Tata Kelola Digital melalui Aplikasi Pomenggonan - Bawaslu",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNandUdUl1QjJPTHg0clBUVEptOHpvT2VuSFVncWFmd1J4ZkFxaVVYMXJrdU1LLUp5eXl1VGxsU0NvUXlWX2dSa05ZeUlGZF9seXYxUWhjaFJONzd2NW5IVWlxR2NTR1F5a3pjNE9WTXM0NDNRZ0gtV25hTlR1Q2N0cDFfTWstNVo0d01aYnU2WmViS2FELXZNZHg3TzkycFY2TnFOVzNVN1RyQkVMbUE?oc=5",
-          "tanggal": "08 Dec 2026, 09:35 WIB",
-          "timestamp": 1796697300,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Bawaslu Bangkep Perkuat Tata Kelola Digital melalui Aplikasi Pomenggonan Bawaslu"
         },
         {
           "judul": "Bawaslu Bangkep Perkuat Kapasitas Pengawasan Data Pemilih melalui Rakernis Bawaslu RI - Bawaslu",
@@ -12236,6 +12276,21 @@
           "ringkasan": "DIM Butuh Pembenahan Struktural, bukan Sekadar Ganti Nakhoda Fraksi Nasdem"
         },
         {
+          "judul": "Catatan Laporan Keuangan Danantara - Tempo.co",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0QnZXc2p1dGJJaUZsTHRVNnNSV0N3UTNhdldjRnZlM09tdVUtQUZHbkdiRnMySlhSQWhmaDc5NXVUNGpSMEpkd1ZpcjFJb2xJaVJzU3NibUlvNHVHclB4U1B6THl2aTBHOWxvcC1GUkhoN0NodFFNSQ?oc=5",
+          "tanggal": "05 Dec 2026, 09:00 WIB",
+          "timestamp": 1796436000,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Catatan Laporan Keuangan Danantara Tempo.co"
+        },
+        {
           "judul": "New Asia Forum Closes Inaugural Edition with Investor Interest Across a US$194 Billion Project Pipeline - Danantara Indonesia",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUhjMUQ0a3kteFFIdE9zN2VlYjl6Y3lFQV9JQkRfVjV3TEJWaTg0SlpxRnFaMlJaR2FrenB6NUMwa0JlOG40UHRUdkI3ZGZPQlRieEEwZXRXUmFzSzB3a3plaXZJVV90TkZTMTZZekxkdnVUTmRZZk9YUVNTUHl6c3FJeDhHSmxPQTVGc1lod1ZDV3VyR3RqckRGaVBGeGE0blZMQzlxRHZ1aFU?oc=5",
           "tanggal": "04 Dec 2026, 15:00 WIB",
@@ -12328,21 +12383,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Pandu Sjahrir Mundur dari Danantara, Anggota Komisi VI: Momentum Perbaikan detikNews"
-        },
-        {
-          "judul": "ITB Usulkan Konsep Pengembangan Kawasan Riset dan Inovasi Strategis Walini sebagai Episentrum Teknologi Nasional - Institut Teknologi Bandung",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNldjMTFrTG9hZWVsNll4UU52dDRJSlZ4WUtoc3diczZRbXM1MV9Zc0xzUHFTT3gzVmxMbFpzTHJuYV8zQm1fVUZ0UjZqUmljWTJTQmNqZzlYQVJZc0RUYk5MTk5oQnZUYUx2aThlV2lVbmZ6QlRCOUdnMjBDVHFFOWxvVVVabWpCUmJWMTNXTHowSF9Qc1otWlhIVDFwMy02aXNiSmxYSEgwaWJlUW04bGIxakNYMmxpSnE3bG1FaUFKeTdaWUQzSmV3UnNEWTNXNkh4OTA0dU5jTms?oc=5",
-          "tanggal": "01 Dec 2026, 16:23 WIB",
-          "timestamp": 1796117037,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "ITB Usulkan Konsep Pengembangan Kawasan Riset dan Inovasi Strategis Walini sebagai Episentrum Teknologi Nasional Institut Teknologi Bandung"
         }
       ]
     },
@@ -12392,6 +12432,21 @@
           "ringkasan": "Presiden Prabowo Ingatkan Bahaya Korupsi dan Hoaks, Ajak Generasi Muda Pahami Sejarah Bangsa Kementerian Sekretariat Negara"
         },
         {
+          "judul": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi - Kementerian Sekretariat Negara",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGxMMklVd2NLMTk4Y2tsTEc4NlNKUzZ4MFBQajQ2Y0ZodXNCaDdiZ2M2ekhoamRqeUFuU2Q2QUxyRlQ5NXRtZlZ5Tm5qMklid2xLVDJXZGIzaVpRZ2tkTTVvb2luMjItYzRPN0VzUV9lMnZZaE9tSGg4X25OQlZKaW0xTXd6d19wOWhXRXNCN05YVXEwWkl5ZjlJczNlR0Y5SUFn?oc=5",
+          "tanggal": "08 Dec 2026, 15:53 WIB",
+          "timestamp": 1796719990,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kemensetneg Gelar DKT Bahas Implikasi Putusan Mahkamah Konstitusi Kementerian Sekretariat Negara"
+        },
+        {
           "judul": "Siswa Pekalongan dan Klaten Ikuti Program Istana untuk Anak Sekolah - Kementerian Sekretariat Negara",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWpLTlNMUFJHOXkxZ3Y1bGlnOWFyU3NVallDQTVrZ1VqdVZ6eDRIWG1IV3lSTWNhTnpGT25ieVQ0SDJvR2RIazRBd1NVRjRnM29JZ01Tb1lsMEFnZTJiclNtRzNZcVhxaDJxaUNHLWxJZV9sa1dzbkRPeFF0MGhFNDR2MVNvUk1iQWRjMF91U2ZCTU5weko1d3lUM0x4YkJwMHNYUHV3?oc=5",
           "tanggal": "08 Dec 2026, 15:14 WIB",
@@ -12422,21 +12477,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Presiden Prabowo Resmikan PSEL Palembang, Ubah Sampah Menjadi Energi Listrik Kementerian Sekretariat Negara"
-        },
-        {
-          "judul": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang - Kementerian Sekretariat Negara",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaERVQVF6aTVnQW9NSm1mckxoMWEzNko2eTdmY05mc0ZoZmY4Rk1GUlZnZ3hXV2phWUtvN0RlQ3piUGtsM2QwNFUxZ0VJQlVyck82Q0hRNGdxakVBWlpxcS1ESURhYXpjSlJqRTV6aTlMakJITm1FRENEMnJKdHZ1Q09LQXJJd3kxalZtbDcyUFVaUVBfUzlqWXlyeGQwV0tiX0l3Yw?oc=5",
-          "tanggal": "08 Dec 2026, 05:43 WIB",
-          "timestamp": 1796683421,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Presiden Prabowo Hadirkan Harapan Baru bagi Pasien Kanker di Palembang Kementerian Sekretariat Negara"
         },
         {
           "judul": "Presiden Prabowo Tekankan Semangat Pantang Menyerah kepada Wisudawan UKRI - Kementerian Sekretariat Negara",
@@ -13034,8 +13074,8 @@
       "kategori": "BUMN & Transportasi",
       "web": "https://www.kai.id/",
       "jumlah_rilis": 15,
-      "jumlah_hari_ini": 1,
-      "jumlah_kemarin": 1,
+      "jumlah_hari_ini": 0,
+      "jumlah_kemarin": 3,
       "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 0,
       "rilis": [
@@ -13074,12 +13114,27 @@
           "ringkasan": "Dengarkan Keluhan Pelanggan KRL, Dirut KAI Turun Langsung ke Lapangan www.kai.id"
         },
         {
+          "judul": "Jelang Libur Akhir Tahun, Penjualan Tiket KA Nataru Tembus 1,23 Juta - www.kai.id",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVNkR1RCeU9kZzJQUXRxU3pRVHZQMWNkRy1VMnh0ZmlkYzVBbldDNzJ0OEQtbmlqNmJzYWtJdjZ4bWdCQ3FvLTg5VDN4NjZZV2VVUVN4TDgxUy03MkRiRC05d0FsS1ppZGtXVmtTd1hEMFBqV19HTTNFZjhYQVQ3XzFaMDRETldMSmV2b01vVkdiajQ5bDUtVVNLWGlVT3UyUlUyZUotbk83MmM?oc=5",
+          "tanggal": "07 Dec 2026, 10:00 WIB",
+          "timestamp": 1796612400,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Jelang Libur Akhir Tahun, Penjualan Tiket KA Nataru Tembus 1,23 Juta www.kai.id"
+        },
+        {
           "judul": "Liburan Nataru Makin Dekat! 1,23 Juta Tiket Kereta Api Terjual, Diskon 30% Masih Tersedia - www.kai.id",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGY0WVhENHVDSU11UTBLWGcxNF9NZFk2c1ROS0hSMU5KTGtuWndla3k3MU42d3pPQzRYemV3dGtoQ2Q4UHktLThmNmpIOEs5b3gtYUlzZUdMWWtaM3Fnd0FfY2pqTmJxdjZFZDE3NFVBeUVLZFRCV1FWRHh6ZE1pOHVqQ1gzUmFRNmJLX3NPOWZhZktXeFVDWV9iMU1ybXpfdXRNUFhiNTNpdGZHV1BjYmdseGg0YmxmeFUtd0p3eXB4UTRDQ291SA?oc=5",
-          "tanggal": "08 Dec 2026, 10:25 WIB",
-          "timestamp": 1796700315,
-          "hari_ini": true,
-          "kemarin": false,
+          "tanggal": "07 Dec 2026, 10:00 WIB",
+          "timestamp": 1796612400,
+          "hari_ini": false,
+          "kemarin": true,
           "terpenting": false,
           "skor_prioritas": 0,
           "tag_isu": [],
@@ -13162,21 +13217,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Dirut KAI Percepat Penanganan Kepadatan Commuter Line Jabodetabek www.kai.id"
-        },
-        {
-          "judul": "KAI Tambah Perjalanan dan Kapasitas KRL untuk Atasi Kepadatan Commuter Line Jabodetabek - www.kai.id",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWZlaGdLc0dlVVdHTXg5WG0wOUVjWjM5WFFKWnpaUy03b1BnNU5lVEdLY1RRaEFVSC10dFpXZEk4b09GRHJSN2tMRkRHSGcyZWFPN2haRVd5eHZUcEJxSHlDN3VHcVp6ajkyZnBwaE5FRnRMQ240R2JWa3RqUG9GNFNPcUtDckt4SzN3UHpYRjI5ZzREby1nQ2ZIbm9zSjN2UHBFc0ZJb2hoTy04UVQ4OVdsa2ZEY2xSQVZERUQ3Z0JqOS1LalcwdHJtSQ?oc=5",
-          "tanggal": "05 Dec 2026, 10:00 WIB",
-          "timestamp": 1796439600,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "KAI Tambah Perjalanan dan Kapasitas KRL untuk Atasi Kepadatan Commuter Line Jabodetabek www.kai.id"
         },
         {
           "judul": "KAI Hadirkan enterTrain, Nikmati Film hingga Video Musik Selama Perjalanan Kereta Api - www.kai.id",
@@ -13276,10 +13316,10 @@
       "kategori": "BUMN & Investasi Negara",
       "web": "https://www.danantara.id/",
       "jumlah_rilis": 12,
-      "jumlah_hari_ini": 0,
-      "jumlah_kemarin": 3,
+      "jumlah_hari_ini": 1,
+      "jumlah_kemarin": 4,
       "jumlah_terpenting": 1,
-      "jumlah_luar_negeri": 0,
+      "jumlah_luar_negeri": 1,
       "rilis": [
         {
           "judul": "Populer: Pandu Sjahrir Mundur dari Danantara; Uji Coba Bansos Tunai Awal 2027 - kumparan.com - kumparan",
@@ -13298,6 +13338,23 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Populer: Pandu Sjahrir Mundur dari Danantara; Uji Coba Bansos Tunai Awal 2027 - kumparan.com kumparan"
+        },
+        {
+          "judul": "Danantara Gandeng Dana Investasi Azerbaijan, Jajaki Peluang Investasi Bersama - republika.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDdMdTd0bTMyc0FxYkExWWdnQnFtTG9vUWxrQjFHb2prWmdYTENFTVE4ajhSZnFIMmFPS0t5aGdPVGtlUm93Y1BvU3I4bDJWcHdITTl3cTJSOVhwVksyakxPeUVQTUFQVUlrSXF4VGVtZUVPVVdNMGtsSWtJUDF1bTlaZGNVWkMtMGVzUk1QWjVXaVYwYUtaZHFRNWpmZFAyUHNxM0RYeS1mU2ZIRVFqekIzLVgzNlVDX3ZGQnpseExjQlE?oc=5",
+          "tanggal": "07 Dec 2026, 17:30 WIB",
+          "timestamp": 1796639400,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "investasi"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Danantara Gandeng Dana Investasi Azerbaijan, Jajaki Peluang Investasi Bersama republika.co.id"
         },
         {
           "judul": "Danantara dan SOFAZ Jalin Kemitraan Investasi Strategis - Danantara Indonesia",
@@ -13334,10 +13391,10 @@
           "ringkasan": "Danantara Gandeng Sovereign Wealth Fund Azerbaijan, Bidik Peluang Investasi Bersama TradingView"
         },
         {
-          "judul": "Pandu Sjahrir Mundur, Rosan Roeslani Pastikan Investasi Danantara Tak Terganggu - diksi.co",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEpGd29KaExxRktybTIwNlIwNzJtQzE0YlVMSjRkcEdLVkF6X0hpLUlUVTdvSVI4aXEzTXVUa3hMS09SVHkwRHdZNktNRXpVOFNubTMxOEd6azJFd3ZnLThsSllIUkNIRC05OTlTblNtY3BiQ1BCaVdLenYwWnBnS2U0RXUxVHpYaHZSY2hWc1VPU202UmJ6eEF4dWM?oc=5",
-          "tanggal": "03 Dec 2026, 22:38 WIB",
-          "timestamp": 1796312300,
+          "judul": "Danantara Catat Peluang Investasi US$ 194 Miliar pada New Asia Forum - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmNrZ1p0Q3dMNkhLTzl6SnhTYkt3WTFuc0lMSzd3TFV1MEUydmJUYWNscUkyamxOVXlHMGtEZ19yS1BqclZMd19iWW4xT3VsTzc1QUtlR1lWRVllb0hiNUNRVHJEYnlJZjVBVkZYUGJzRFJEWlljbVR4ZEoyNE9JR1RuTWpSWU0zNE5IX0VWR2F0TUNCQVBXNzlMRm5uQTF2aDVEd2pyd1V1aHpxVEVj?oc=5",
+          "tanggal": "04 Dec 2026, 23:32 WIB",
+          "timestamp": 1796401937,
           "hari_ini": false,
           "kemarin": false,
           "terpenting": false,
@@ -13345,27 +13402,27 @@
           "tag_isu": [
             "investasi"
           ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Pandu Sjahrir Mundur, Rosan Roeslani Pastikan Investasi Danantara Tak Terganggu diksi.co"
+          "luar_negeri": true,
+          "skor_ln": 3,
+          "tag_ln": [
+            "Asia"
+          ],
+          "ringkasan": "Danantara Catat Peluang Investasi US$ 194 Miliar pada New Asia Forum BeritaSatu.com"
         },
         {
-          "judul": "Rosan Pastikan Proyek Investasi Danantara Tetap Berjalan - Demokratis.co.id",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IX1dtOVJRM2FKYnAzUVlza2ZQQ0lnN3ZZT3hydUVvc3ZlaUN4QmZzbnE0ZWx5bHZOZ3B5U3lfMlZtZGlhdzlNb2tYR0g0S0tBTi1OLTVYa2ZlNHZyZ0lHUjNYcmhBWDFza3pYazQwYXpUMGM?oc=5",
-          "tanggal": "03 Dec 2026, 16:43 WIB",
-          "timestamp": 1796291017,
-          "hari_ini": false,
+          "judul": "Danantara rilis Bait Jamaah tingkatkan akomodasi jamaah haji-umrah RI - ANTARA News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVhBMnNCMFRiRjZxblRKLVF5dGFoRTVjSjE0cE52MDBiS1JFUGpQVGRLY3p1UEhocHZzaG1UUkNQX253QmNhQmlZcHY3bTM0dEd4S3VXdndGWFphY2p2TkFid04tUGF3ejJPVkQ4TFVDRFp1VGJVLVRpNFpsSlM3cGdVZ1hIb1FtWG13WHpkWXBwQmx5V1puYWUwY1lxZ1duQ2dVQjdhOEpGWFFiQ29VX9IBswFBVV95cUxOQ0FyQVhkT3NySHhmWFVvZTFqYVgxVWtubndjc0JxZUZpY2kwcFZHdG1VY1dkUDltSllyRnMtUThVRlh2aE9EcTZsaE9LMEJubkZET2MyX1VtVzhVT1FlclRSZ1g3b1RsOFR5MzU4OFBuUmdPMVBDNHNyTGt2WC1qY05mcGxKZS0zTW9YbmhfdG9Dd3NmVDYybGlDM3c2RmlTbFBCanRBNEgtYUhPZzFNTEZIVQ?oc=5",
+          "tanggal": "08 Dec 2026, 16:09 WIB",
+          "timestamp": 1796720957,
+          "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "investasi"
-          ],
+          "skor_prioritas": 0,
+          "tag_isu": [],
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Rosan Pastikan Proyek Investasi Danantara Tetap Berjalan Demokratis.co.id"
+          "ringkasan": "Danantara rilis Bait Jamaah tingkatkan akomodasi jamaah haji-umrah RI ANTARA News"
         },
         {
           "judul": "Pemerintah Selaraskan Laporan Keuangan Danantara dan LKPP 20 - BorneoFlash.com",
@@ -13456,21 +13513,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Pandu Sjahrir Mundur dari Danantara, Anggota Komisi VI: Momentum Perbaikan detikNews"
-        },
-        {
-          "judul": "Pandu Sjahrir mundur dari Danantara Indonesia - ANTARA News Mataram",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0QzajAwaDRpWkFxYk12ZUZXU1ZFalZDckJQVGFPcEZzYmVaS2ZwOC1LOS04RjZhb2pWT05CSFVCbmdKZU1iYWwxMkZxLWwzOG5Ial80dm4wSXVNVjBkN2JKNDY1LW9tUFl2akxfcDRkV3ZPQk42TnBobmJKWkRTQ3NaOW41T09QWEJfNzJCMVl6NGJM?oc=5",
-          "tanggal": "01 Dec 2026, 16:01 WIB",
-          "timestamp": 1796115686,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Pandu Sjahrir mundur dari Danantara Indonesia ANTARA News Mataram"
         }
       ]
     },
@@ -13479,7 +13521,7 @@
       "nama": "PT Pertamina (Persero)",
       "kategori": "BUMN Energi & Tambang",
       "web": "https://www.pertamina.com/",
-      "jumlah_rilis": 3,
+      "jumlah_rilis": 4,
       "jumlah_hari_ini": 1,
       "jumlah_kemarin": 2,
       "jumlah_terpenting": 1,
@@ -13531,6 +13573,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Perkuat Kapasitas Desa, PT Pertamina Hulu Mahakam Gelar Pelatihan Tata Kelola 22 BUMDes Binaan dan Kontraktor Lokal Pertamina Hulu Indonesia"
+        },
+        {
+          "judul": "Menjaga Penyu Sisik dan Pesisir Sabira: Cerita Program Tiga Perisai di Pertamina Eco RunFest 2026 - PT. Pertamina Hulu Energi",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZTQwS19KdlhRTnpMcENOQVZ0dVpBUjFvVU9oRkFaZ3lsQlE1NXphSk93d2xJMTU5TlYtOW9ydkR1VEV3UVZyVkpXdjB3Z1NzUy1vOGo3UzQ0X2RzQ0lnZC13MElJMkczc0I2OE9rTVFDWmZPbGNOcDh3NWZSeW0tN2lOMEJJcFQwSmNxVktWWTRIRnVQSHZNR1FwLXhGcTVuSU5EdmF4NVowbG9UQkhJTGVGLXoydm1femctUDQxeEZkMnVZOE45WUN5VQ?oc=5",
+          "tanggal": "06 Dec 2026, 23:53 WIB",
+          "timestamp": 1796575980,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Menjaga Penyu Sisik dan Pesisir Sabira: Cerita Program Tiga Perisai di Pertamina Eco RunFest 2026 PT. Pertamina Hulu Energi"
         }
       ]
     },
@@ -13540,7 +13597,7 @@
       "kategori": "BUMN Energi & Tambang",
       "web": "https://web.pln.co.id/",
       "jumlah_rilis": 12,
-      "jumlah_hari_ini": 3,
+      "jumlah_hari_ini": 4,
       "jumlah_kemarin": 2,
       "jumlah_terpenting": 2,
       "jumlah_luar_negeri": 1,
@@ -13599,6 +13656,23 @@
           "ringkasan": "PLN dan Lanud J.A. Dimara Berhasil Datangkan Komponen Kritis PLTMG Merauke, Pemulihan Listrik Ditargetkan 15 Desember Suara Merauke"
         },
         {
+          "judul": "Perkuat Pengelolaan Lingkungan Proyek Ketenagalistrikan di NTB dan NTT, PLN UIP Nusra Gandeng Surveyor Indonesia - Grafika News",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQUFjbDBFYlZDWTBWLXBXd0RzdlB0aWp6eHNFSmNoSVp6ZWljZDNmNHJEdnhiNWRsZGtzd2ZaRHpCSTJnRW5TaHF6cVVqT2JSd1I0WVRfWDdFNnVVeFdxN0ZsODNTaWRBVjJ4cXRxU05SclFpaEh6ZkwtVlByd1lRQW5yT3VZR191M3RmR2VWTkJzanVwTjRJaDNjcGZVY3RhM0ZDOHZaVVZlMGthdFlMNUN2MHRzQW1takxYSGJSVTRQU1hKbExtWmczd1ByV2N2MUdXTW1iU1RPVHl0VjJiWA?oc=5",
+          "tanggal": "07 Dec 2026, 09:26 WIB",
+          "timestamp": 1796610391,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "listrik"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Perkuat Pengelolaan Lingkungan Proyek Ketenagalistrikan di NTB dan NTT, PLN UIP Nusra Gandeng Surveyor Indonesia Grafika News"
+        },
+        {
           "judul": "BCA Naikkan Biaya Administrasi Pembayaran Listrik Mulai 16 Desember 2026 - TradingView",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0c250QlFtcUZpWEVTVzVsdU9FMEhIZWVtd3J2QkpIWDlwb2NxczNzRmlwRnoyZHZhTERyU2h5YUphdTFRQW5zendTNms2LUMweTFTOVlQdjNNbXpHTHQwR1BYamltZw?oc=5",
           "tanggal": "06 Dec 2026, 12:34 WIB",
@@ -13614,40 +13688,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "BCA Naikkan Biaya Administrasi Pembayaran Listrik Mulai 16 Desember 2026 TradingView"
-        },
-        {
-          "judul": "Sambut Tahun Baru, PLN UP2B Kalselteng Hadirkan Edukasi Listrik Sejak Dini melalui PLN Mengajar - Rilis Kalimantan",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdCNml5WkIxNGNwVF9lSG1QWmZWNHNOME85N3JsTDN5U0hxaFlvMjhxLV9zVTJ4U1cxY3J6cUlvb1BISFpzSGZlYmNsYkRHY21YZlppXzdOSDkzWjRyWkxkNUVDNWU1aUctZHFGSFhJODJ1UEJieUhKMUpVbi1ZV1NnRmJGUDBkNFE?oc=5",
-          "tanggal": "06 Dec 2026, 11:18 WIB",
-          "timestamp": 1796530680,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "listrik"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Sambut Tahun Baru, PLN UP2B Kalselteng Hadirkan Edukasi Listrik Sejak Dini melalui PLN Mengajar Rilis Kalimantan"
-        },
-        {
-          "judul": "PLN Gandeng BRI dan BNI Perkuat Pembiayaan Transisi Energi - Listrik Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRE1uc0RVQnZ0WGUwRG1sQ2ZPQVVTTk9UU2hNa2dhLWtOLWZQMS0xQ1l0RW5HcjM2V3RWcDM0Znl3YTB6SjgzWFZ4aHRXbTJuMmZ1cDRHSnRXYlZMajhwSHh5V1VkYUplNVRlN3NwSWJCMW1fRDRyeG8zMXowRVZaTi0wV2Z2WTYxb2hLbTlKMnR3bGdOSzVXcmZsbG9hOTg2Y0E?oc=5",
-          "tanggal": "04 Dec 2026, 17:32 WIB",
-          "timestamp": 1796380328,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "listrik"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "PLN Gandeng BRI dan BNI Perkuat Pembiayaan Transisi Energi Listrik Indonesia"
         },
         {
           "judul": "PLN Perkuat Layanan Listrik Daerah, Melalui Kerjasama Pengelolaan Sistem Ketenagalistrikan dengan Pemkab Tambrauw - semuwaberita",
@@ -13669,8 +13709,8 @@
         {
           "judul": "Sinergi Pemprov Banten dan PLN Hadirkan Laboratorium Pengolahan Sampah Berbasis Vokasi di Kresek - Pemerintah Provinsi Banten",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRWhWd2tkMnNTWWo0RXRlaTJYNTJ1U1Rzbm9CMzU5alhsQm0teVV4TnR5Um9nQ09LeWplbFlrMlNmYms5TTVPYUxOQkx5WklRWGxSQ0VXVnJzS2VCVTFyQ0ZvLVA2WmFNYkluV3Y0c2NJVms3eUNfazR3OE5uSUZZR1djY25zeHdUdHlvU0tVQXl0XzE2NVRaT2RHVWZfQkgzcWtsLTgxVGtKbVUtdER2RUhSVkxCR1ZuTWVLdU5fVDU4ejBmdlZ3?oc=5",
-          "tanggal": "08 Dec 2026, 15:01 WIB",
-          "timestamp": 1796716863,
+          "tanggal": "08 Dec 2026, 15:00 WIB",
+          "timestamp": 1796716843,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -13697,19 +13737,19 @@
           "ringkasan": "Jelang Nataru, PLN Lampung Tanam Ratusan Pohon Produktif Lewat Program Roots of Energy Lampungpro"
         },
         {
-          "judul": "PLN Dorong Digitalisasi Sekolah di Halmahera Utara, Dukung Asta Cita Pemerintah - BeritaDetik.id",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGVISXlBSUFDLUMyRW1qcVpvc21yUk9ES2w0WlpZY2hjalhsZktUUVFOa2hydjA2WDBPMmUyenQ0a2lJelVwSVlJY3BNRlRzeUNHRkZWNzF0VWtCZm1ZRGVpTnhEVEpGOWVPYTQ2WE02cTE1YUIwZzJvYzFCWWZvN0ZpdWF4M2tfMzVJSkhSSXcyM0VpZHRPTml5dVlzQlh4SjhOWEFjSU5WaVAwUTlJdklVSQ?oc=5",
-          "tanggal": "07 Dec 2026, 08:46 WIB",
-          "timestamp": 1796607979,
-          "hari_ini": false,
-          "kemarin": true,
+          "judul": "Izin Jaringan WiFi Rizky Net di TMC Rajeg Dipertanyakan, Dugaan Gunakan Tiang PLN Disorot | NASIONAL XPOS - nasionalxpos",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxN3R3TEpzY1pGa1Ffd0hibkt2WFFDTUY2VVVkaUpfQnVHVDhkczd0TTYtc3dSN3cyZUJmVHVqakc5S1Q5eTQxQ01vRXZYRFg3MHUyT05hSkJIc0lTX2FJZ2JSWmxPZWZ0Nkk0SlBLTnEtRVpVdk9QejdfUdIBgAFBVV95cUxNSHIxZEdRSmhuSTBSekRXN1I5eGJmM1NJdFZqTE5fbkgzMmFFNUY0ZTVPcC1xSmNPVkVCUUJJTWhrbGtyenhyeWp6OFI4MG9GTXJyMWtZbjIzSFIzRTZYVHZWdHFuLUxlam5zejlVRGNUdERRVWdkazFlVHBYSGdwcw?oc=5",
+          "tanggal": "08 Dec 2026, 00:20 WIB",
+          "timestamp": 1796664019,
+          "hari_ini": true,
+          "kemarin": false,
           "terpenting": false,
           "skor_prioritas": 0,
           "tag_isu": [],
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "PLN Dorong Digitalisasi Sekolah di Halmahera Utara, Dukung Asta Cita Pemerintah BeritaDetik.id"
+          "ringkasan": "Izin Jaringan WiFi Rizky Net di TMC Rajeg Dipertanyakan, Dugaan Gunakan Tiang PLN Disorot | NASIONAL XPOS nasionalxpos"
         },
         {
           "judul": "Sinergi BUMN di NAF 2026: PLN Teken MoU Pembiayaan Program Transisi Energi dengan BRI dan BNI - Waspada.id",
@@ -13742,6 +13782,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Jelang Nataru, PLN UID Yogyakarta dukung kesiapan operasional Oase Malioboro ANTARA News Yogyakarta"
+        },
+        {
+          "judul": "PLN Kebut Perbaikan Pembangkit Menjelang Momen Lima Rajab di Martapura - Rilis Kalimantan",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0JsRTN4c1FBM0NKdzZaa2FNb3BMNkd6aVRUdlAwMjM2ZmtYMDQ5S1p6VHluYlg0Q2FHQkgwRURCQ0ZzRDFwd0JWMmhxenVrN0gwQUdYSEUxZk5KRnNHeUxvWFdoZEk2Z3VKOGRfbFV1SDM1MEVLUkdpc0Z1RnZtRg?oc=5",
+          "tanggal": "03 Dec 2026, 18:29 WIB",
+          "timestamp": 1796297340,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "PLN Kebut Perbaikan Pembangkit Menjelang Momen Lima Rajab di Martapura Rilis Kalimantan"
         }
       ]
     },
@@ -13753,26 +13808,9 @@
       "jumlah_rilis": 15,
       "jumlah_hari_ini": 2,
       "jumlah_kemarin": 3,
-      "jumlah_terpenting": 1,
+      "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 1,
       "rilis": [
-        {
-          "judul": "Cek Kuota IndiHome: Cara Mengetahui Penggunaan Internet - Telkom Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXg1blFTWHQwc3c1NHZpMGFlRXRTM05EenZLSFAzNW56THU5aS1wR3RCTU5wcGN6WU1tYlZwMTBMYTNtQUw0VVZZTkNHbWpZZFg0dDlXcUJac2czdjdQNkN2VGt6YWZqZXVfcnk3aFZtakI2RHlLallLdy1FRmZQX0xDc0ZVS09ibXVhYmVPWG5JVDB1WmoyQUJQOTVTN0JFWEg1c2gyNmxaNTJSRmFV?oc=5",
-          "tanggal": "01 Dec 2026, 15:26 WIB",
-          "timestamp": 1796113604,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": true,
-          "skor_prioritas": 3,
-          "tag_isu": [
-            "kuota"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Cek Kuota IndiHome: Cara Mengetahui Penggunaan Internet Telkom Indonesia"
-        },
         {
           "judul": "NAF 2026: InfraNexia Perkuat Infrastruktur Digital Nasional untuk Mendukung Pertumbuhan Investasi di Indonesia - Telkom Indonesia",
           "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQmNXOUN4R3R2UGgwb3lPUmVlVHJnZFZ5REFWYkt1NkQtMF9lRnJZeDdsVERJcnRUaTZmdlRsQm82c0xFc3JZZU1KSlZsVXpRcjZnMW9PcXpQWEhXQXYyN005MnFwRU9HdWo5QXBYcUV4Q1VNeU4teFNSV2FvaWhlM0ZIT051ZDROYUluMkhvUExfN2xvREJRX3Y4S2lEX3UwR1lZZXU4Z2VsajYzdWh5ZFZfN25Rall2U255TTdHRkRMSHVxWmpZYUZxTkhISkZNSFZKZDdZSjgyYThHZnppMGJuU053RmFNdEsxYTBpZHRUb0xINnc?oc=5",
@@ -13932,6 +13970,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Telkom Dorong UMKM Sumatera Manfaatkan AI lewat Rural Youth AI Facilitator Telkom Indonesia"
+        },
+        {
+          "judul": "Dunia Games Top Up: Cara dan Pilihan Metode Pembayaran - Telkom Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZXZmZkdpWXk1TUU3UG0taDJLSEtfdGF3a3dBSFFpeUcwaTE2UlE4c3N0QWIwaXgzSVFQa2VoMllkVGhtdWF5NTRmeE5oVWU4OVhENVJ5WEswZUd1YU03aUFZLThUci1ha29uTVhzQlRMR1U0Z09SR3VxSGZ1QzZtbUlpRm9JVHFXeG9mb3hfNTlmb21qUV96UnhIblZUejh1eHJZQk4xaTlNbkdPSVE?oc=5",
+          "tanggal": "04 Dec 2026, 11:29 WIB",
+          "timestamp": 1796358544,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Dunia Games Top Up: Cara dan Pilihan Metode Pembayaran Telkom Indonesia"
         },
         {
           "judul": "Paket Data Telkomsel: Pilihan dan Cara Memilihnya - Telkom Indonesia",
@@ -14224,7 +14277,7 @@
       "kategori": "BUMN Perbankan & Keuangan",
       "web": "https://bri.co.id/",
       "jumlah_rilis": 14,
-      "jumlah_hari_ini": 1,
+      "jumlah_hari_ini": 2,
       "jumlah_kemarin": 1,
       "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 2,
@@ -14254,6 +14307,21 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tRFdibTl3Q3lkS1Jnb1MzY0RZNTVmamZodVJ0aW83U3VuZzlKdlgySU9kczBRVDQwNDM3eWZucTdWNnc5SHVMZ0lINUt2WFhDbFdZX0JYaWFGX29nbUVLVEw0TGc3S3BQbG9PYVV4czhSZnM?oc=5",
           "tanggal": "08 Dec 2026, 06:36 WIB",
           "timestamp": 1796686588,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Promo Detail BRI.co.id"
+        },
+        {
+          "judul": "Promo Detail - BRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rRW5SWHp2T2R0aXR1b2VjcldKQzFpWWdENzNoLWg3MkRJTEE5aU53bGlGbUJWQzVpVlotek1xT1hnOFZ2Wmt2WEFvdlNZbE5fREFlMHZUQmRaaDhBTFpKR01aaExSZi1RWVU4RkxTUUxwNnM?oc=5",
+          "tanggal": "08 Dec 2026, 03:58 WIB",
+          "timestamp": 1796677104,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -14327,6 +14395,21 @@
           "ringkasan": "Perkuat Dukungan terhadap Agenda Strategis Nasional, BRI Dorong Transisi Energi, Pengembangan Bursa Komoditas, dan Pengelolaan Sampah Berkelanjutan pada New Asia Forum 2026 BRI.co.id"
         },
         {
+          "judul": "Promo Spesial BRI - Galeries Lafayette Enchanted Rewards - BRI",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkdZOXpZclptNWZmUVJPNjdZUEQzcGhfMXFMOTBjUFlVWmktQTNoODY5UTJyeUVYUFJNdV8zdXVzajNaV2pBWkpuU1VjdER3RExCTDg2S1hrRkkyTWF1NDF3UlBWQjZBNTNVMExzM2VHU1lEUktVUXROemthWnlVaQ?oc=5",
+          "tanggal": "04 Dec 2026, 02:25 WIB",
+          "timestamp": 1796325905,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Promo Spesial BRI - Galeries Lafayette Enchanted Rewards BRI"
+        },
+        {
           "judul": "Sobat BRI, siap-siap buat keseruan tanpa batas di Race Day Wilio Run! - BRI",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91WDlVSFhNSUY1elk5elJseFhhYjZuSWlqZTJvNjYteW1JdzU3QW1zMmJVdHlmRE50VGVzanVtdmc4MXBHbHZEUGc3N2ZiRTMtaXlaYy0xUQ?oc=5",
           "tanggal": "04 Dec 2026, 01:17 WIB",
@@ -14357,22 +14440,7 @@
           "ringkasan": "Program Loans Loyalty BRI"
         },
         {
-          "judul": "Mulai Langkah Besar Si Kecil dengan Belajar Menabung Sambil Bermain Bersama BRI Junio Playtopia - BRI",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZmdvVDB3d04zc2VpQXZLUXFGM3R1dDVGVHI5Y2I1c1VCa3hjcTdaN09wYVVNTk9ucDlwNGpZTWNZWkxNV0tYX1pYV3dwWlo0VFhUUUFITQ?oc=5",
-          "tanggal": "03 Dec 2026, 03:18 WIB",
-          "timestamp": 1796242714,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Mulai Langkah Besar Si Kecil dengan Belajar Menabung Sambil Bermain Bersama BRI Junio Playtopia BRI"
-        },
-        {
-          "judul": "BRI Imbau Masyarakat Waspadai Modus Penipuan Mengatasnamakan Pejabat BRI - BRI",
+          "judul": "BRI Imbau Masyarakat Waspadai Modus Penipuan Mengatasnamakan Pejabat BRI - BRI.co.id",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sSDUtU0QwajFTQW9ncWlhLWJwcUQ1ZmtJNlZWamRLaDBiR3MzR0ZtUXoyTnNlM2E3dmpWTW5RTkxKYllZdEQyY250dlIwUVNvWTNmZVZ5X2RBekxPNW5xOXRsTQ?oc=5",
           "tanggal": "03 Dec 2026, 01:21 WIB",
           "timestamp": 1796235709,
@@ -14384,7 +14452,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "BRI Imbau Masyarakat Waspadai Modus Penipuan Mengatasnamakan Pejabat BRI BRI"
+          "ringkasan": "BRI Imbau Masyarakat Waspadai Modus Penipuan Mengatasnamakan Pejabat BRI BRI.co.id"
         },
         {
           "judul": "Promo Spesial BRI - Farmers Market Blok M dan Botani - BRI",
@@ -14400,21 +14468,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Promo Spesial BRI - Farmers Market Blok M dan Botani BRI"
-        },
-        {
-          "judul": "Promo Spesial Sushi Tei HUT BRI ke-131 - BRI",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92Sl92S09TVW85SG16TndtcV9hbkQwb05TLWlTMmJYeFBuT3ZzM1k1dUt0aGs4dzAtR3BFM3BFQ19uMUhHanA2UzFFQXpUQVVVNFpRSzBuYw?oc=5",
-          "tanggal": "01 Dec 2026, 16:10 WIB",
-          "timestamp": 1796116239,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Promo Spesial Sushi Tei HUT BRI ke-131 BRI"
         },
         {
           "judul": "BRI KKB NASIONAL EXPO HUT KE-131 BRI - BRI.co.id",
@@ -14453,9 +14506,9 @@
       "nama": "PT Bank Negara Indonesia (BNI)",
       "kategori": "BUMN Perbankan & Keuangan",
       "web": "https://www.bni.co.id/",
-      "jumlah_rilis": 15,
+      "jumlah_rilis": 14,
       "jumlah_hari_ini": 0,
-      "jumlah_kemarin": 6,
+      "jumlah_kemarin": 5,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 4,
       "rilis": [
@@ -14526,21 +14579,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Detail Promotion | BNI Credit Card BNI"
-        },
-        {
-          "judul": "Promosi Detil | BNI Credit Card - BNI",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnF1MURaSlZtck50Y3hwX20wNU5vMVRObVdhRXAyd3NDTWdlbEluUTY1UXd4eVB0UE53OWtLbFptd05razdNaEJHYllwMEtPRy1EN1pKanFvbjdRUUxRajdEVFBHdU92YU9vaVpSYWJEZmxOZkNZc0dfbDBwWWdEeg?oc=5",
-          "tanggal": "07 Dec 2026, 20:00 WIB",
-          "timestamp": 1796648422,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Promosi Detil | BNI Credit Card BNI"
         },
         {
           "judul": "Promosi Detil | BNI Credit Card - BNI",
@@ -14993,21 +15031,6 @@
           "ringkasan": "Tiba-tiba Danantara Percepat Merger Garuda Indonesia dan Pelita Air Head Topics"
         },
         {
-          "judul": "Garuda Indonesia dan Pelita Air Segera Disatukan - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDZZX3JIWHB5UzlwZHRMM21YUEZBY1BqUFE2Tml3MEVRQWhJU25MVy12SkROZ0RVRUlhWC1xLU1PRER6U2QyNENINldUVmZidTFseUlfT3BOak1rcGZpSmxUVUc5elhTREpKQy1CYlpUWkpDSVA0bUZCYW8zamdwTTJOV2ZIN0RIVmNKem1QWjhNUzRaeGl0QllXRDJVWm1GT09YYk9uLVJFb0N2REo00gG0AUFVX3lxTE1GVDMycWgxck1haVYzTUlCX01SQWUxa3RtVnJ3bkRzdVEwTmttZmRsODM2dmlBekZWd2V3X2Y3a2kwUkJpbW9ocVVFb2VmRU5KM3RPYU96ZW4zbERNbUxRZEZSSTRHVmpiZlN0Z1ZqRFZxS1RadDJNUUxMcjduZWdmZzl1VG5yeHB3ZnQwWUZzUDVmR2xMYWM0V1E0bS0xcFlVRlBpRURYQXdJTjBFNHAwblptOA?oc=5",
-          "tanggal": "03 Dec 2026, 12:45 WIB",
-          "timestamp": 1796276758,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Garuda Indonesia dan Pelita Air Segera Disatukan CNBC Indonesia"
-        },
-        {
           "judul": "Presiden Prabowo Minta Garuda Indonesia Kembali Jadi Maskapai Kelas Dunia - Kompas.com",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamVKSGhwUS1yM2d6MHFyU0dWcFdSZGR1ZC1tcnhUQWJHVU5hSmJoYlJGZDJhb3ZmXzZsalRLdjBObXFTY0JXUXU1c2F6ZVkydENQUVF3NFp5WDVUUWh1SVI3QlhSdUNVS2JHcVUtM3doZk02VDJZOHU5LXlUakhTUnFKOFlWQmVPLXNXVWE3LXMtZ21rRnhuTmNIUGl4N01ObXZIeUNkRHZWQmdVZGJIUHJWWjFqUE0xYW90R1JpS2x4czQ?oc=5",
           "tanggal": "03 Dec 2026, 11:56 WIB",
@@ -15051,6 +15074,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Dare to Reform, Garuda Indonesia's Strategy for Improvement (2) Kompas.id"
+        },
+        {
+          "judul": "InJourney Airports Antar BUMN Perkuat Program TJSL di Kepulauan Banda - Koreri",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnFDN2luYXBUNjVTdW5fLWxhdXF1NXBvTk1GcnJhWURZbkxRVmVwU0c1UDhWRXk1d1ZsSVQ3WVpGY1NGOUt3Tko3UUE4U005WXVEb3ZCeExnMThoZ3RiaFdlUk1sWlY0Q1pyRkd6TmhQOEVFRGV0ZlBIRkxOYy1uajZoM2FMaTM4TEZTblZqTHowa0MzNnlUZ1V3eW1pT2JxLUE?oc=5",
+          "tanggal": "02 Dec 2026, 10:05 WIB",
+          "timestamp": 1796180721,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "InJourney Airports Antar BUMN Perkuat Program TJSL di Kepulauan Banda Koreri"
         }
       ]
     },
@@ -15099,10 +15137,10 @@
       "nama": "PT Pelabuhan Indonesia (Pelindo)",
       "kategori": "BUMN Transportasi & Logistik",
       "web": "https://pelindo.co.id/",
-      "jumlah_rilis": 8,
-      "jumlah_hari_ini": 2,
+      "jumlah_rilis": 7,
+      "jumlah_hari_ini": 3,
       "jumlah_kemarin": 3,
-      "jumlah_terpenting": 3,
+      "jumlah_terpenting": 2,
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
@@ -15140,23 +15178,6 @@
           "ringkasan": "Atasi Parkir Liar Kendaraan Berat di Semayang, Dishub Balikpapan Negosiasi Tarif dengan Pelindo Tribunkaltim.co"
         },
         {
-          "judul": "Sambut Nataru, Tanjung Perak Tambah 50 Troli dan 400 Kursi Tunggu - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFFuV0V1N3BqM2U1dkFyRm1STFVHa0pPM3FCclEwMlFyODlEZzRxOGhxd2xkOFVYUlBpLURMcUNCVE9iQWl6a2lVb0dTVThkeTY0VWV3bG96Sm9EeEUtSnBqZlZQU0JVdHVjQjNMd25OaUstYmlGV2l5M0otUTc2YTc0dWE3VGlNMmdjRGE5dmgtMmNVeHJEcGk3bkluYXVJRjFuSTZJVGk?oc=5",
-          "tanggal": "05 Dec 2026, 13:24 WIB",
-          "timestamp": 1796451852,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": true,
-          "skor_prioritas": 3,
-          "tag_isu": [
-            "kurs"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Sambut Nataru, Tanjung Perak Tambah 50 Troli dan 400 Kursi Tunggu BeritaSatu.com"
-        },
-        {
           "judul": "Puncak Arus Penumpang di Pelabuhan Tanjung Perak Diprediksi H-7 Natal - BeritaSatu.com",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMlM5ZVpPajJBbUJDVTRyUFZoNUt3cEwxVVlIWXp3Mlg3bHI3TmlQSWoyYkNpSmV0NGpvXzlfdkxWV1N6aHlrTURKZkhneTV0ZURQYlBBNmRHMkg0SmJ4WUdUc0ZxeWdqbVA2ZGdvV08xdjUxOGk5cWJPN05YVmhvVzZhek10ajB3X3Rkamk1Y3F1ZnFUXzBmR1pTcF9aeVVqNVZVbDlSWHhXbndxZkpB?oc=5",
           "tanggal": "06 Dec 2026, 13:01 WIB",
@@ -15174,8 +15195,23 @@
           "ringkasan": "Puncak Arus Penumpang di Pelabuhan Tanjung Perak Diprediksi H-7 Natal BeritaSatu.com"
         },
         {
+          "judul": "Hoaks Tautan Rekrutmen PT Pelindo 2026 Beredar di TikTok - RRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXQwbWZ4c2U1Mmk2U0wxLUo4enhWdFFJZVR1dHRhQU9VVG5IektjUW1WLUdRekJtWlc0UUhkMkF6V1lWNDVkWGtaSUJEdWpIdmF0MG5HeTh4U0pMbFhsQXA1bW5aWlBYaUc3elljRGtDanFneVBQU0lOQlowLUtkV2tzaXhtN0lCeUVEemZZTmVTRWZaeFc0OEhLWVM1VWlm?oc=5",
+          "tanggal": "08 Dec 2026, 15:24 WIB",
+          "timestamp": 1796718240,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Hoaks Tautan Rekrutmen PT Pelindo 2026 Beredar di TikTok RRI.co.id"
+        },
+        {
           "judul": "Pelindo gandeng LKBN Antara untuk penguatan fungsi kehumasan - ANTARA News",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMjJrZ18zVlBKb2c3eW9QdnNVLW51eWFDZ3NjTjB3aVZhSXQ0VjItQVNpU3Vja3ZDLVlNc2NHbS1tQy1xLWF3dFBsR1ZpWHp6QWxlZjdJcVdxMnIyY2xOSlBjYWlEOFlndTFYcmtKTTZXOGlNVTRYaGZMclVjUWFDQXZGX1VGQTNwZVJ5WGM1VU9FX0RCU3JidHF3X0I0UzljUEp5OUszbGktbUZ5WWVmdDdWclA5M3ZMUXVqWmVQckRWanpSZkpObTYzaDdqTVlKRjNIeVdWRlJOeDNoT25YNUFPWlQ0SGZnWUZLX1h2dUhPaWdETzEzN1gtOWkxaUnSAacBQVVfeXFMTXEtVVF1Y3M5RkhqdlQtOThoZ0I2UGMzTjdJQ0hwd1FSOGlQelFCdl9Qd19nbV9Od0NSd2NNMExQT0xzb0s1aGVqRmRsc3RuNWl3RlBZYlR2Wmp0eG5LOVdXT3R1YThmdTMyaC1xS3BoVWprMURHczBGbVk0QUZBcG9PeEFiM2Mtdzd4X3BRN3lQMWhJR0JmeHVmZWt0VEFWeGdMOW5PMHM?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdC1KSWltMkdhUlo1X3hXRU1ocGk2aHRqU2ZYX1FiRHpuMk82WGRCOFJ6N0lxRnJkbGw1U1hENjhoOUxQUUJyTXo5WkhrMVFzUzhPOTB3dUJLOEJPREdObHNrdm9wZS1UR1B6SGgzcUV1TzIwcU15TWtjWFpzSVdrRXc0el9lQ0YwRzBvc1dudkZMMlZRVF9ONEpJSG9QT25lSWdRYdIBpwFBVV95cUxNcS1VUXVjczlGSGp2VC05OGhnQjZQYzNON0lDSHB3UVI4aVB6UUJ2X1B3X2dtX053Q1J3Y00wTFBPTHNvSzVoZWpGZGxzdG41aXdGUFliVHZaanR4bks5V1dPdHVhOGZ1MzJoLXFLcGhVamsxREdzMEZtWTRBRkFwb094QWIzYy13N3hfcFE3eVAxaElHQmZ4dWZla3RUQVZ4Z0w5bk8wcw?oc=5",
           "tanggal": "08 Dec 2026, 13:29 WIB",
           "timestamp": 1796711341,
           "hari_ini": true,
@@ -15217,21 +15253,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Pelindo Pitches Five Strategic Port Projects to Global Investors RRI.co.id"
-        },
-        {
-          "judul": "[HOAKS] Tautan Pendaftaran Lowongan Kerja PT Pelindo 2026 - Kementerian Komunikasi dan Digital",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVhIaUxhRGdFUDctN1ktY3kySzNVM1VVRm5mdVpKVFQ5Y1NadnNZUVNmaS04OGE0dEg0V3lJSEp5M0tpMVBEeHM4MnA3cXFHdUhEb085RDk4bm8xeGRobzZsTG4zaFRXaVprSDVuTTBVVTNFczZpS1Z4TThyd21ObFJZaEczc0Zpc0pOVUZKdktHc1FTSU9QTVJGUGh1VVVOUU9jT2pVcExOYmNa?oc=5",
-          "tanggal": "06 Dec 2026, 23:00 WIB",
-          "timestamp": 1796572800,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "[HOAKS] Tautan Pendaftaran Lowongan Kerja PT Pelindo 2026 Kementerian Komunikasi dan Digital"
         }
       ]
     },
@@ -15243,7 +15264,7 @@
       "jumlah_rilis": 12,
       "jumlah_hari_ini": 3,
       "jumlah_kemarin": 1,
-      "jumlah_terpenting": 4,
+      "jumlah_terpenting": 3,
       "jumlah_luar_negeri": 0,
       "rilis": [
         {
@@ -15262,23 +15283,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Diskon Tarif Tol Jasa Marga 30 Persen Berlaku 21-22 Desember 2026 Kompas.com"
-        },
-        {
-          "judul": "Ada Diskon Tarif 30% saat Nataru di 9 Ruas Tol Jasa Marga - Liputan6.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlRyWGdvWjNxUVk5Z2JtYnpielRaMHo5bGVfcHNQdHZzbEU5TW85bVpqeHRNUUdDUWhWSk5qQ2xHbGZ5c2pkb2dTR3U4T0xYZDUwS09kUU5sWG80aDNMeTRBRG03N0xFam9jT0NOZDJLaV9RZFpKdUpfSnpJUjUyZmdCOHFsWGJ5a1E0Y1poSVp4N3pmMERRMWpGX3BJWmRkV2xV0gGYAUFVX3lxTE1COS1oOFZkRWdfUGREb0p0NEJfREdJNW1JVmwySXJFcnlTX0QwYXk0cW52SVVBMkcxWUZ0TXBjOGRtX2dlN1YyZENCcjRiUkJ4dWpRdGhxa21XbGlyZG1oVm95NGsyZDUyNGVvZmM5WUxkck9OUDVtLW45ZElBNnFNZmt2SGdDLUM2OWZmeFQ5YTBxN0pacVF3?oc=5",
-          "tanggal": "05 Dec 2026, 09:26 WIB",
-          "timestamp": 1796437601,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": true,
-          "skor_prioritas": 3,
-          "tag_isu": [
-            "tarif"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Ada Diskon Tarif 30% saat Nataru di 9 Ruas Tol Jasa Marga Liputan6.com"
         },
         {
           "judul": "Catat Tanggalnya, Jasa Marga Diskon Tarif Tol 30 Persen di 9 Ruas - Kompas.com",
@@ -15420,6 +15424,21 @@
           "ringkasan": "Transformasi Layanan Tol Jasa Marga, Empat Aspek Layanan Jadi Prioritas MerdekaNews.co"
         },
         {
+          "judul": "Jasa Marga Berbagi Kepemilikan Tol Layang MBZ - Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tem1JRXRhYTJTYWJvVW1iNlN2ck9KVHREWlVNY2c0OUloMDJDd084OUtVT0N1c1B2UUhReVpCMnlORmVjX210NGZqMlhSaHRyaW9pVU1JMWtPUEtncjBLMw?oc=5",
+          "tanggal": "03 Dec 2026, 09:17 WIB",
+          "timestamp": 1796264252,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Jasa Marga Berbagi Kepemilikan Tol Layang MBZ Demokratis.co.id"
+        },
+        {
           "judul": "Jasa Marga raih Platinum Rating dalam ajang ASRRAT 2026 - ANTARA News",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlMyRUJYbEF4a25idTk4X3ZpaThmbEEwWlVQLV9jcGtjQmhTc0czOWE5eU9VbEFZdTNFcTc2VVM2ZFQxb3FEbEhzZnNYcWhJV2tBcFdtSDJSdHJfTU1DNHRJSUV4dTJmcTZVdHdqLWcwNE4yYVc3bEdfdHdiRDFUejN3YmFZSVFYOUJWMmJfRFdibVhDbGJRdHF6MmRSdw?oc=5",
           "tanggal": "01 Dec 2026, 17:00 WIB",
@@ -15442,11 +15461,26 @@
       "kategori": "BUMN Infrastruktur & Karya",
       "web": "https://www.hutamakarya.com/",
       "jumlah_rilis": 12,
-      "jumlah_hari_ini": 3,
-      "jumlah_kemarin": 5,
+      "jumlah_hari_ini": 4,
+      "jumlah_kemarin": 3,
       "jumlah_terpenting": 0,
       "jumlah_luar_negeri": 0,
       "rilis": [
+        {
+          "judul": "2 Eks Pejabat KemenPU Didakwa Terima Gratifikasi Rp 2,3 M dan Mobil - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3ZaSjJObHVvcEU1MEJGSF9jd2szQnVtbW5VUy1xMHZtUkdzdlNLRTZQWlpuS0FnZVBzY0RQOVg1OW1sczRaX0NCTTNEUmdZbTZRVGt0X0NZYjB3TVZjWmRmVW1mSi1DdllBNGVlUmY4elFtUmp0Sl82M01zakRQbkotaXVDZldmWFUtOGxlN05XWjVzWDJMTzNxS3MwZnFlRDhzdXBGNFVkQ21XbU5jb9IBsAFBVV95cUxNN3ZaSjJObHVvcEU1MEJGSF9jd2szQnVtbW5VUy1xMHZtUkdzdlNLRTZQWlpuS0FnZVBzY0RQOVg1OW1sczRaX0NCTTNEUmdZbTZRVGt0X0NZYjB3TVZjWmRmVW1mSi1DdllBNGVlUmY4elFtUmp0Sl82M01zakRQbkotaXVDZldmWFUtOGxlN05XWjVzWDJMTzNxS3MwZnFlRDhzdXBGNFVkQ21XbU5jbw?oc=5",
+          "tanggal": "08 Dec 2026, 14:17 WIB",
+          "timestamp": 1796714245,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "2 Eks Pejabat KemenPU Didakwa Terima Gratifikasi Rp 2,3 M dan Mobil detikNews"
+        },
         {
           "judul": "Liburan Akhir Tahun Makin Nyaman, Hutama Karya Percepat Pemeliharaan Jalan Tol Trans Sumatera - ANTARA News Riau",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVm9NZkJYYWs0TGo2VDZFd0xZRnVISWc1SGZTQmZrQzR4QmJnSmNKTXVPMElyX1gwUDA5MkhPV28zRTJiTUlBZG04dVRHYzFPdjFEYWcwWXI2eXhZaTVsRE45Q0NsODlnODRTM2JSMkVsZjRld3poZDYwTTNocG80S3VWODlxbjRqVjBWSmEyTlczMkdiRnZkX0RiYXpzUDdQeEpxZU9qNk1rRTJ3bjZnUl82c0RvNmZGZUxTS3dRbHVYZk9GN1NCcW5tdl9Yc3c?oc=5",
@@ -15523,21 +15557,6 @@
           "ringkasan": "Hutama Karya Percepat Pemeliharaan Tol Trans Sumatra jelang Nataru RRI.co.id"
         },
         {
-          "judul": "Sambut Libur Nataru, Hutama Karya Kebut Pemeliharaan Jalan Tol Trans Sumatera dan Targetkan Rampung 14 Desember 2026 - VIVA Lampung",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNm4zT1hzTmF5U1hvNERXWFdIZEdJVFZmZ19yRVYxNUZvcDhDbXluM2lKOWQ5c3hjb2R5TGRBTDdtUHRkd0RfalA2azVjRkVya3FnUURacWRFWHFGcUxoSDN6V05GXzNVcEJGRC1GTk45cHQtZ1FjeU1wd3BTb3pvNXF4VERuNVFtc1dGUnhjQ1JGZWIzT2FsOUJCNVFLdWlxTkN0RS1nZjhZQnRZQVdwN2pNVzlwMVNVakhxRzVLTlZmcXdWYWtBU3lJcmdIdUF3bmVOYTVJSmk0S0RHakgxN0tKOGx0WkE3aGd30gHwAUFVX3lxTFBCOWYtUFQ0UUZHTjd2b3BaZmRBc0RjX29ScmFqaTN4Qk1acHh0OWNLQVVzZGwwcnZwVHBsRGRLX2ZuaG1KMDNHSzd0cG1QWjF4b2JFVm53WVpsQnk0MG9qNDhmVFZEcWhFQk9MSlpCU3FubDRObjF4Q3hDX1ZqRkw3WHRKVFhDNFZYckE1cnUzUnlsc1VsRzFVY1JQS3BZOE5VRXp3RmpSVGlQUHhwOF8tV0x3aWQ4TWVlbTF4enhkQ0RNNnMtWDZCZ1NpcXdKSkZlYTFzREhPNzlsWldlMGM1TVJmMFRJMktrUGZJTWVneA?oc=5",
-          "tanggal": "07 Dec 2026, 20:57 WIB",
-          "timestamp": 1796651820,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Sambut Libur Nataru, Hutama Karya Kebut Pemeliharaan Jalan Tol Trans Sumatera dan Targetkan Rampung 14 Desember 2026 VIVA Lampung"
-        },
-        {
           "judul": "Pastikan Pengendalian Proyek Berjalan Optimal, Dewan Komisaris Hutama Karya Tinjau Progres Candidasa - MerdekaNews.co",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbk1HVW5yQUF5WmhkbWRaV1lMQ0cyYnVtTjFYalBPN3E1MzBRZVU4T1dRMUVWZldTd084cERGWnVVTjNoOXk1d2U5d19PVS1UTDFSRUt5UDQ1UWRVeUxsdW1jQ1doTDUyelZWeDZET1dRY1BQNkc3Rk9odG5IUWhINUF2ZGlvWi13aGstSmdqU3d2NUFQaDI4ZnlNWTIzUFhnLU9IdUhzVE9uaV9RTF9GdFBtM1NnNFlrVUx4dXdzaUVqLW1ycDBZeElLWQ?oc=5",
           "tanggal": "07 Dec 2026, 18:50 WIB",
@@ -15551,21 +15570,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Pastikan Pengendalian Proyek Berjalan Optimal, Dewan Komisaris Hutama Karya Tinjau Progres Candidasa MerdekaNews.co"
-        },
-        {
-          "judul": "Pembukaan Fungsional Tol Musi Landas–Betung Dipercepat, Bantu Urai Kepadatan Jalintim - Padangkita.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM29vdGVNWDZPYmttajAzc2xWb1BnaWtVWWhrcG02ZVd6ekZQVDdqOFFTcjJ5X2JOcjEyb1hXUmlWTkJYY3dhNnZPNDFGUVAzQjNucEJic3VybkpHa0MwYzdXTVBUem1NWEM4ZTE2UThuX05BdlZwenVNekp5ZHJtbDdGb3pYdTNITGhncWNNTXppbTJpTGpZWjdoTUl1OVRBN1F2b0l1U2VQT1ll?oc=5",
-          "tanggal": "07 Dec 2026, 13:23 WIB",
-          "timestamp": 1796624630,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Pembukaan Fungsional Tol Musi Landas–Betung Dipercepat, Bantu Urai Kepadatan Jalintim Padangkita.com"
         },
         {
           "judul": "Hutama Karya Percepat Pembukaan Fungsional Tol Musi Landas–Betung - Head Topics",
@@ -15596,6 +15600,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Percepatan Pembangunan Flyover Sitinjau Lauik Butuh Optimalisasi Dukungan Ekosistem BUMN Padangkita.com"
+        },
+        {
+          "judul": "Bantu Mobilitas Masyarakat dengan Rute Alternatif saat Jalintim Padat, Hutama Karya Buka Jalan Tol Fungsional Musi Landas–Betung Lebih Awal - Berita Kajang",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTnBPVTVWYWg5R1BiUXg0QnpTV2hPY1JCcDlaN3R0R3pfU2xpN3JTQjVmZngyNXNmSm9kUVdVV05nbzFDTGo3cjN3clc2ZWtXSVcwUzZPNm1kcm5NQVl3Y2N0N3JFNS0wenRjSVMyT3hzRDEyY1FDWTh0c0x4aVdYal85bTdfc1YzeUhHTXRBMk5NNlZXYkpMeFFNdmZ4NldKZy1OT25MQVJmTmhTQzJmSVpYQlVhNzZLSUUwdnNOeGdHeFcwRmZjMVNsTEpBeFNRVHJWQjV6WS1ra1p2S1g0MmFUMUM2RG5HdHRBMUtyWm9qRElEVjhHR3ZjU3RBMUxKbVJ5WktR?oc=5",
+          "tanggal": "05 Dec 2026, 17:19 WIB",
+          "timestamp": 1796465966,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bantu Mobilitas Masyarakat dengan Rute Alternatif saat Jalintim Padat, Hutama Karya Buka Jalan Tol Fungsional Musi Landas–Betung Lebih Awal Berita Kajang"
         },
         {
           "judul": "Flyover Sitinjau Lauik I Ditarget Rampung Maret 2028, Tahap II Dimulai Tahun Depan - Padangkita.com",
@@ -15634,12 +15653,29 @@
       "nama": "PT Wijaya Karya (WIKA)",
       "kategori": "BUMN Infrastruktur & Karya",
       "web": "https://www.wika.co.id/",
-      "jumlah_rilis": 8,
-      "jumlah_hari_ini": 0,
+      "jumlah_rilis": 9,
+      "jumlah_hari_ini": 1,
       "jumlah_kemarin": 1,
-      "jumlah_terpenting": 0,
+      "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 0,
       "rilis": [
+        {
+          "judul": "Kortastipidkor Polri Geledah Kantor WIKA, Usut Dugaan Korupsi Proyek Modernisasi Pabrik Gula Asembagus Rp645 Miliar - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUGFuckdJaXkwOWR6dk1ORjFEajhMR1ExejduWF8zLXF4TWhHV2VBUEp4Y2NfQWZFMlB6cURjQkVJMWU1NDNJbjBvX0JQcHRXVXhjTHNsSURPd2ZaTG12WUxzRnNuNF9ac1NoX05TNzFJX2o2ZmJiUm5oOW95dE1kbzNXWERhSHdzcXJwSXpLX0d4RzFQZFRSY25Qck1HU3RCUHRQbm96dEJpT0k3SW90cjl5V2prQUdtT3VSM1lZWXBvOXQ2dS1WdEhEUWNoUDUxcERLMkx2eUF2WDVZWDhGS0dVT2J1ZEJjY1hR?oc=5",
+          "tanggal": "08 Dec 2026, 02:52 WIB",
+          "timestamp": 1796673146,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": true,
+          "skor_prioritas": 3,
+          "tag_isu": [
+            "korupsi"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Kortastipidkor Polri Geledah Kantor WIKA, Usut Dugaan Korupsi Proyek Modernisasi Pabrik Gula Asembagus Rp645 Miliar Tribratanews"
+        },
         {
           "judul": "AHY Ungkap Kelanjutan Utang Whoosh: Sudah Rapat Bareng Menkeu-Danantara - kumparan.com - kumparan",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEdTcVhFdHYtekdzT0dLUFZvOXNlcEdybE5Sb2I1ajJ6WW9FUFJxUHVOODZGOXFrbXdIbkdBMVZmcmR1LUNzSS14YlBoSUFFNTFGR2NpS0Z6b2N4Q0oyLTdCRmZMalBhUlBLc1FmVElUMlltczhOdWhxRUpfWk5FLVpWTXc4WEdIUEZ2NHdZcFNQaWllMnJwQ0Rxamx0WWg3YVRzT21OZms1ai1HX05VUlQ0WlJjQWxXSVHSAcIBQVVfeXFMTXRCc3VXbmJZMG1HRTlYTzJDbTI0Tmc2MVZHVXpjUE04MTlfQTBKT196U3cyS3JRaEZnb2kwZGFyRUc5bllXZUk5RWp4YTBLV1l4c2Jfb2Z3bnFGVzVQeGszekswcjZLRlhmS2o5ZWVKTDcyQVpSYTNRT2JZZEpwa2FMR19qREk2QlJjcFE4QXNfVno3eE94d2FmVGJTZXVoWGVNMW5XNmpHb1FKc2JuVmRMbnRMNEZxVDdyZ1FmNFJrRVE?oc=5",
@@ -16020,6 +16056,23 @@
           "ringkasan": "Harga Emas Antam Turun ke Rp2.495.000, Melemah Dua Hari Beruntun Berita Moneter"
         },
         {
+          "judul": "Ikuti Emas, Harga Perak Antam Hari Ini Naik Jadi Rp 30.150 - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnQ0OTRPNkgzc0xZbVItUUZwN1FBZXhwYjFUQV94QWtWdGhHelE1ZXBYUHJIVDc0U1dMQVBhbnlCVGFmVEg5SXFDZWU4MTJ1clhLSVhtdXpjREN2d1QybkItVUJkLW11c3pwZ2N2MmpoLVZzT3ItUWZyT3VVcXptMjQ4RTlUVllLM1V4MURrV0VINFRjZ1RLMTIzVkFiMmxH?oc=5",
+          "tanggal": "03 Dec 2026, 09:07 WIB",
+          "timestamp": 1796263671,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "harga"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Ikuti Emas, Harga Perak Antam Hari Ini Naik Jadi Rp 30.150 BeritaSatu.com"
+        },
+        {
           "judul": "Harga Emas Antam Hari Ini Rabu 2 Desember 2026 Stagnan di Rp2.480.000 per Gram - TIMES Network AI",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzRBbFJDYUw5YjBNRVNBOVFteDhkb0tLYlZsdW1HWWRKelRZcTRqbU5HRW1tdkhjTEx2ajAzM0FWQ1lGM253U3ZLcmJ1a2Zjc0o2MGdGZ3Z3cVd4NC03Smt3UjhOOFVYUjZaUk8wbktDWi1NMXdRWlBpY0JKMW5iZm1oTXdxNWNpX254WXdPVTJVYzlBWXJjR1pXWVc?oc=5",
           "tanggal": "02 Dec 2026, 09:30 WIB",
@@ -16035,23 +16088,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Harga Emas Antam Hari Ini Rabu 2 Desember 2026 Stagnan di Rp2.480.000 per Gram TIMES Network AI"
-        },
-        {
-          "judul": "Harga Emas Anjlok Lagi: Antam Rp2,4 Juta per Gram, Terendah Sejak Januari 2026 - Riau24.com",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1NGaTIwU0xrZVhBUDNQUTVxMFFJUENkeEtRcGJub1lZRWZpTFVOcnc5bkEybURSbks5dXBVdUFYM2RmRlVIUnAzQjRLeVliSGlWQl91endtS3VmcUxQYnlIRERTQnowWVViM3JOM2NBdmEtamhBd1l3aTc1dWc1SzQwcDJPamVRZGZ2Q0JZaHVXQnJMNkJkdWpWWVFFaF83QVF2Vlc0NUtYak9mZ0xmUk5zRTJTMWttMG9EUXhFYnlORDg?oc=5",
-          "tanggal": "01 Dec 2026, 15:57 WIB",
-          "timestamp": 1796115420,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "harga"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Harga Emas Anjlok Lagi: Antam Rp2,4 Juta per Gram, Terendah Sejak Januari 2026 Riau24.com"
         }
       ]
     },
@@ -16177,7 +16213,7 @@
       "kategori": "BUMN Pangan & Pupuk",
       "web": "https://www.bulog.co.id/",
       "jumlah_rilis": 12,
-      "jumlah_hari_ini": 2,
+      "jumlah_hari_ini": 3,
       "jumlah_kemarin": 0,
       "jumlah_terpenting": 1,
       "jumlah_luar_negeri": 0,
@@ -16201,40 +16237,6 @@
           "ringkasan": "Kendalikan Inflasi, Bulog Salurkan Bantuan Beras 10 Kg Kepada 22 Juta Keluarga Tribratanews"
         },
         {
-          "judul": "Bulog Sumut salurkan satu ton beras premium untuk mahasiswa Papua - ANTARA News Sumatera Utara",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDQyZFJXZmhUdmZCc0hVOFZTSG5CX19sLXVoMlJzSzllVzA1MEtkbXJ2cmJfd0kzVDFmRmZzbnkwc01KUHFwU2lFS0E3TFYzeExBNmFGUXVDOEtPVG1GcUd3QUxoVUVabVhlQi1xUjBBMURmREMzYnV3VnlVVUJ6ZnhobXdheEZvS3c0Q0hIZ2ItOUJERTVDUUgxQ2ZmNlVDRnpMMmRIdGZudUpi0gGyAUFVX3lxTE1BWmVxaTFVeEZjUXI4UEVyMkc0bDI4Z0JhanYxSmM3c3F0cUJUY3U0ZndLRTVONEpZTnRXX3l1RmJOZ1NqWGNZamRiU0x1b1ZnYVBqNEpPZ0ZCUmlHeExEV1V3WndVTEtKamZiSDhvU2hCcUdsb2pmdTBiWG85ZVBEX2F6d3VXdHJ4WWcxRjdra3A0TkxLRHBkaHIzdGVYbS1EQUpvX2pBak9ac09CZGlvd1E?oc=5",
-          "tanggal": "04 Dec 2026, 18:40 WIB",
-          "timestamp": 1796384440,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "beras"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "Bulog Sumut salurkan satu ton beras premium untuk mahasiswa Papua ANTARA News Sumatera Utara"
-        },
-        {
-          "judul": "BULOG Sumut Salurkan 1 Ton Beras Premium untuk Mahasiswa Papua di Medan, Perkuat Solidaritas dan Persaudaraan - Waspada.id",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlNKb0F2c2l0VENqaU01dVp0ZDBvZGZXY2V2RGpWOEMwbjNOVUEzNzhjVkxIZEdjdjdBRU9XUEFOLWJtZVhWTFVLZzFudk1LVnhPclVVbGgydzJsVnlwVjhJU0NCbTFWSHlYUjV0NFViNHNjaWF2WnlPRWk2cWRhUlJvTVZINXZkenlsYVdpNkN5OFRCWW14aGVhOW10cUE1OGhZeEFTVmw2UGlYbkYwR0dkRWJwWE5FVlJhcmtaTWZScEprekc4cXZGLV9IY2l1NXg2aQ?oc=5",
-          "tanggal": "04 Dec 2026, 17:32 WIB",
-          "timestamp": 1796380320,
-          "hari_ini": false,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": 2,
-          "tag_isu": [
-            "beras"
-          ],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "BULOG Sumut Salurkan 1 Ton Beras Premium untuk Mahasiswa Papua di Medan, Perkuat Solidaritas dan Persaudaraan Waspada.id"
-        },
-        {
           "judul": "Bulog Kalteng Genjot Pasokan Pangan Jelang Natal - borneonews",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmVQc2pBdkRpX2NQYndTeEZYaHlPSTNvdUg2MmJ6MDBjME9XUlN1MzVpalpsUnNGbkhaaFlvRHJDYWFiQkpvdDd1RmlweDBwTjB6UWJlWUdLWnBUeEkxWmo5RDhPbDY5bFVpQ0JDN05ncFNmcUNUYXZpWEJzSW1ka1ROWlpOZjhjTHdMWjZOMEdsUVE?oc=5",
           "tanggal": "04 Dec 2026, 17:15 WIB",
@@ -16250,6 +16252,23 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Bulog Kalteng Genjot Pasokan Pangan Jelang Natal borneonews"
+        },
+        {
+          "judul": "BULOG Salurkan 14 Ton Beras & Sembako untuk Masyarakat Papua di 9 Kota - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMExSWFF3N0NEWUp4aDRKR3ZjNzhkN04zMlBzMVltOVVjRUI2LVlrUlBPME94X25EaVdzMU80WjcxdTdwMHFCUlA1ejl2V2haOExfT2MxbXVsVFVDcG9iUzlhOEF3eUNKbGZCbHZqSmttMzVobFktSVVzMURPR1hDMVpqTW1lVmc5c1ljRmp2OWxGLUxmMVJGLXB2cm52ZlM5cFpnNncxa1BlRVpO0gGyAUFVX3lxTE9Tb0hMaE1BbWRONDhvcFZoOTgxV2dPZkhkVmpyZkFFOF9lNm1YeTRvRVY1QTg3a0tZWXBNOENnN1B4OUVnckt3aU1rX0s3MWhvZS0zaWRtWHE2alVtOF80WThoOEJZYll4Qm9PTVhfMXZBckg5OG1iWWRKajFwbXhCZGR6YWRpUnVaYnR1VUJRVFkzWlJEazZDU2sycjFJQnFpMjQ2NUJWdklTazlqYzB4MHc?oc=5",
+          "tanggal": "04 Dec 2026, 16:00 WIB",
+          "timestamp": 1796374816,
+          "hari_ini": false,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 2,
+          "tag_isu": [
+            "beras"
+          ],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "BULOG Salurkan 14 Ton Beras & Sembako untuk Masyarakat Papua di 9 Kota detikNews"
         },
         {
           "judul": "Dirut BULOG dan Mentan Kirim 15 Ton Bahan Pangan untuk Warga Papua - detikNews",
@@ -16335,6 +16354,21 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Perpanjang Penugasan Karyawan, PT GMM Apresiasi Dukungan Perum BULOG detikNews"
+        },
+        {
+          "judul": "Bulog NTT memperkuat serapan hasil panen petani lokal jaga stabilitas - ANTARA News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekFDV2dqU3FCVk5FTVdnbWdUaXJMWWstWFRZOGNqcE12eF9hOVRUNE5DRTFydXlQVlhWcGdsMXdSZ0dwVGN4bE9RT09kQnFock5qZnNTRGRiaDlMckhjUFBpZnA3dkpXUFg1c1hka1FmY0Nta2pBd0xfNnpFemxwZm9KTW84VHE2YkZSWDVJX1o5Q2JTekpNVnBYY1pJUTJ5X3FFanVNN0VDSEpTRmg2NUpESQ?oc=5",
+          "tanggal": "08 Dec 2026, 14:00 WIB",
+          "timestamp": 1796713251,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Bulog NTT memperkuat serapan hasil panen petani lokal jaga stabilitas ANTARA News"
         },
         {
           "judul": "Bulog Catat Penyaluran Minyakita Capai 356,18 Juta Liter, Pasar Rakyat Jadi Jalur Utama dan Stok Nasional Aman di 26 Kanwil - Sawit Indonesia",
@@ -17049,6 +17083,21 @@
           "ringkasan": "Polri Tangkap 14 Pemilik Akun Medsos Penyebar Hoaks dan Provokasi Kerusuhan Malang-Papua Tribratanews"
         },
         {
+          "judul": "Polda Jatim Ungkap Prostitusi Online Anak di Bawah Umur - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjVlS3VseUhHSktzWTRReGxZajNEUHluRnhtdVNJQnhzejc0TDFZOC1FM2hrdl81QzJQR1UtODRDZGwtR2xINWhnRDl4Z3pWN0xNaWo2dEVWcklia2hmSDJkdnZaNXZsVkJQOVNUNWlSUGlQTmxNX0duVURoY0syUnc3QzdXNmlQbk01bWhINVM5bWRId3YxZ212Z3Y1NkpwZWNuMw?oc=5",
+          "tanggal": "07 Dec 2026, 17:12 WIB",
+          "timestamp": 1796638320,
+          "hari_ini": false,
+          "kemarin": true,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 0,
+          "tag_ln": [],
+          "ringkasan": "Polda Jatim Ungkap Prostitusi Online Anak di Bawah Umur Tribratanews"
+        },
+        {
           "judul": "Polisi Turun Tangan Tangani Pertikaian Antar Suku di Nabire - Tribratanews",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObU9ZQ2xoOW8xbGtBQVo1d21XbFlObUpVSUp2Q240dzFrUTRBdWIwN05sZEgxVDRVV1BnenhWWW45VVNhcVlSTzd6OVpueFRZcnFUWWMxZlRKNTJBYUY3X2Zuc1VWVmVNbXJyNU50RVRlejk3eDVhRmU5RHVRay05Wk9wR29YYjRGdmpnVE9HNWFUbGp0N2VwVlJlQ2pfNU8yU3c?oc=5",
           "tanggal": "07 Dec 2026, 11:44 WIB",
@@ -17062,21 +17111,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Polisi Turun Tangan Tangani Pertikaian Antar Suku di Nabire Tribratanews"
-        },
-        {
-          "judul": "[HOAKS] Razia Gabungan Polres dan Dishub Se-Indonesia - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVNTTS1pb1BiTHB0b1VpM2RDTHZBdXdJMEVCTUlCQUNSeWg1WXNXWlVEdXhaeG8xSFdxTWwyOVlmN2M5M1dGcnh0WEx4Z0g4Q25LSzVwODVPNXFuSzV0WUZRMXgxbXYwand4a2N5Y1czYVlYWWJNRWR1WHFOTzNxVkJSYmtyODNmbG1HZmtYMWt3UElJcC1J?oc=5",
-          "tanggal": "07 Dec 2026, 03:28 WIB",
-          "timestamp": 1796588910,
-          "hari_ini": false,
-          "kemarin": true,
-          "terpenting": false,
-          "skor_prioritas": 0,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "[HOAKS] Razia Gabungan Polres dan Dishub Se-Indonesia Tribratanews"
         }
       ]
     },
@@ -17128,8 +17162,8 @@
         {
           "judul": "Pastikan Kesiapan Pengamanan Nataru, Kapolres Metro Bekasi Hadiri Supervisi dan Asistensi Operasi Raksha Kasih 2026 - Tribratanews Polda Metro Jaya",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYVVvVC0xcGVNODMwaTlQakRvTkNxcm9FeEdxeUhNZ3REeHhQRWFhY0NWT0hlZ0g0b1JucmxweTlZekF0V1UwTlhrWDhRVHQ5d2picUQtdjZpcFMxdVVmVDVhWWZWUlE4R2g0RUFuUW9ReTVXOVgzNWR0aWNQOFZIbjFBaE1ZU0NZR1ZRWVNwd1NZdkRIS053d0hHZTlucVBwT0xMaHZDbzlpMWF4anpyRmR1bnAwb09wUnQ4aHU3bDNWcm40RlZMaVBtNEJxMHhEYXVQa25WRDlpazhnSG1BUWhudmdwcTVMbGc?oc=5",
-          "tanggal": "08 Dec 2026, 14:29 WIB",
-          "timestamp": 1796714947,
+          "tanggal": "08 Dec 2026, 15:05 WIB",
+          "timestamp": 1796717100,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -17143,8 +17177,8 @@
         {
           "judul": "Polri Tangkap 14 Pemilik Akun Medsos Penyebar Hoaks dan Provokasi Kerusuhan Malang-Papua - Tribratanews Polda Metro Jaya",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdTBIUWRSRXBxSGo3VFFOek9jeERreGJXLUVqSGxfdi1zT2lDU0xTWnBUNmFlRXJVTU9ycjU5bU42LWhtWmVTSUpYSk1RZS1VeFNQdDl4RnZWTzlDWHMxZ0RnMVY5czlZa3M4RjMwdE1CeXZLVmRUSnhjam9abDljR2JzVnpTWmV1bHBNVHNBS0ZzbXdTdFlFeHVRNE56Y2FqZG1iZThZMkozRXV2c3hCalpLOFFMQ2Z0Y2d0XzZjM09namR3b09J?oc=5",
-          "tanggal": "08 Dec 2026, 14:29 WIB",
-          "timestamp": 1796714946,
+          "tanggal": "08 Dec 2026, 15:04 WIB",
+          "timestamp": 1796717094,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -17248,8 +17282,8 @@
         {
           "judul": "Forkopimda Sultra dan 4 Pilar Sepakat Jaga Kondusivitas Pasca Bentrok di Kendari, Keamanan Seluruh Warga Dijamin - Tribratanews Polda Metro Jaya",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlBvemJ5OUxkcnhlejFGLVhMbmlpZnNhN0FoYzA5cVdSejJjbDVQRGNuemVXZGNXVFVTWjVOaEMzdEVuOElaRlp5WkFLTE9xV2xVSVpRakFZS1N6UzIxb0RyMXJjVnpUR3dIcWVma0pzTHBtdnJzSmdwTWc0elZlcHZpYWQ2Qnp3N2lnbFBGVGN0YXN0N0hhT0V1WFFuS25mU0dMVEV0eGtmT1VuWDE0WWlhcndCUkRHZzhFSkJ4YlE3Q19kdHhBeWRycmlsUXNSTXB2U0hna1FXQ1hKTzJob2w4WWpSQQ?oc=5",
-          "tanggal": "08 Dec 2026, 09:44 WIB",
-          "timestamp": 1796697846,
+          "tanggal": "08 Dec 2026, 09:48 WIB",
+          "timestamp": 1796698133,
           "hari_ini": true,
           "kemarin": false,
           "terpenting": false,
@@ -17261,8 +17295,25 @@
           "ringkasan": "Forkopimda Sultra dan 4 Pilar Sepakat Jaga Kondusivitas Pasca Bentrok di Kendari, Keamanan Seluruh Warga Dijamin Tribratanews Polda Metro Jaya"
         },
         {
-          "judul": "Jangan Tunggu Anak Jadi Korban, Cegah Perundungan Sejak Dini - Tribratanews Polda Metro Jaya",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVhxbGtqb0tfMXpmdzFwMEg2UF9vN2x3LVczUDNaYUxUWGpRSEVmNnJpVEE2QzdlRzNzeTI0RVQyejBXM3F1YnRIOHRfeHhWclVTTjdrTEttaDI1c1AtaS1PZWdkcEJuRFlZRE1xelRUaDVrM2swU2hEalRwZ1QtaDRPY0pfaGZXd2d5bDEzR3dfU3FFSTVvT25QWGRrcmds?oc=5",
+          "judul": "Polisi Peduli Pengangguran, Polda Bali Bekali 60 Calon Pekerja Migran ke Jepang - Tribratanews Polda Metro Jaya",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXJLTkEteTdoTGF3U3RJRmF5dHREbXZlM3hORGNtdVM1UmRqRmpFVk82NkFzTlJpRjFnQXJGMEhsazJzc3hDMEtDVGhzWkZsb1U2cjc1d2xQYXZBSk1lQnhJM3ZZaGRNTDlWUFNUTXg3bzZjMnF4andmYlpNVlFGVFEwUGVFZWlocksyQUtNeWRROFJFNmRQV3VPdTdfaWE2M0tuTlNHOHcza2otRFdSNmVtWXU0Sm1zeGc?oc=5",
+          "tanggal": "08 Dec 2026, 09:48 WIB",
+          "timestamp": 1796698133,
+          "hari_ini": true,
+          "kemarin": false,
+          "terpenting": false,
+          "skor_prioritas": 0,
+          "tag_isu": [],
+          "luar_negeri": false,
+          "skor_ln": 2,
+          "tag_ln": [
+            "Jepang"
+          ],
+          "ringkasan": "Polisi Peduli Pengangguran, Polda Bali Bekali 60 Calon Pekerja Migran ke Jepang Tribratanews Polda Metro Jaya"
+        },
+        {
+          "judul": "Buka Pintu Masa Depan Pencari Kerja, Polres Metro Bekasi Gelar Job Fair Program \"Poliran\" Bersama Pemkab Bekasi dan Lippo Cikarang - Tribratanews Polda Metro Jaya",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZVRDdWVVdlpUdDhjNEhPQTVMYW9PVUVTSnB0N3BGaVhHemFTaHhiUm8tRHZrbHJBMHdLUVRPMjZ0cDkwdDJyNHdIeUtoQzJFZTNLQ3RER2tmcmlKMTcybmlKSE1sNmJpS0Zyc2t3aEhzMHJDS3JKY2YySGVWY2duejdtazhGQzlfdi1kdURXSlBqOVlnTTQ5aXhsbjBIQ056WFFWUGpfanJ5cWw1d1pkbWw2Q2FwdkdHR1ZQNEFyYndZVDZ6dm54RVV6X3A1WW9FbGwtVXVrVWlyQWhHTF96LWRHWkhTak5fSFNFNjQ5NF9SUExSU1ZmWW9DQQ?oc=5",
           "tanggal": "08 Dec 2026, 09:43 WIB",
           "timestamp": 1796697831,
           "hari_ini": true,
@@ -17273,7 +17324,7 @@
           "luar_negeri": false,
           "skor_ln": 0,
           "tag_ln": [],
-          "ringkasan": "Jangan Tunggu Anak Jadi Korban, Cegah Perundungan Sejak Dini Tribratanews Polda Metro Jaya"
+          "ringkasan": "Buka Pintu Masa Depan Pencari Kerja, Polres Metro Bekasi Gelar Job Fair Program \"Poliran\" Bersama Pemkab Bekasi dan Lippo Cikarang Tribratanews Polda Metro Jaya"
         },
         {
           "judul": "Gerebek Sarang Narkoba di Puntun, Polda Kalteng Bersama BNNP dan GDAN Berhasil Amankan 28 Orang dan 130 Paket Sabu - Tribratanews Polda Metro Jaya",
@@ -17304,21 +17355,6 @@
           "skor_ln": 0,
           "tag_ln": [],
           "ringkasan": "Polres Metro Jakut bersama Forkopimko Jakarta Utara Matangkan Sispamkota, Antisipasi Gangguan Keamanan hingga Cuaca Ekstrem Tribratanews Polda Metro Jaya"
-        },
-        {
-          "judul": "HUT ke-77, Polda Metro Jaya Perkuat Komitmen Pelayanan Masyarakat - Tribratanews Polda Metro Jaya",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnRJODF3TWctMzc2cXdRc3lESVFWZXk2ZEdzSzRGejh6MjBWTVhTcjUtV1V0ZnJCS1NwakdsVkRCelNMMUFSdlV4azRxWEE4ckVTaVJWUEJDRjZSUlo1bnYyZ0hYUjFrUzY3RF9yemdqSEwxYndWcVNDTDVveVc1eFN1VlNLdy1qNndsdnc4enZ2M19uMXkxVXFieFJwcHlpSHNsTW1COA?oc=5",
-          "tanggal": "08 Dec 2026, 14:28 WIB",
-          "timestamp": 1796714939,
-          "hari_ini": true,
-          "kemarin": false,
-          "terpenting": false,
-          "skor_prioritas": -2,
-          "tag_isu": [],
-          "luar_negeri": false,
-          "skor_ln": 0,
-          "tag_ln": [],
-          "ringkasan": "HUT ke-77, Polda Metro Jaya Perkuat Komitmen Pelayanan Masyarakat Tribratanews Polda Metro Jaya"
         }
       ]
     }
